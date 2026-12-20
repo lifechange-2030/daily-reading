@@ -1,0 +1,18 @@
+<!-- 10분 글 표지: 늘어선 문 가운데 하나가 열려 빛이 새어 나온다 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f6f7a"/><stop offset="1" stop-color="#2a333a"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b8"/><stop offset="1" stop-color="#f0b765"/></linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b765" stop-opacity=".75"/><stop offset="1" stop-color="#f0b765" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#w)"/>
+  <rect y="320" width="640" height="140" fill="#1d2327"/>
+  <g fill="#394650" stroke="#1f282e" stroke-width="5">
+    <path d="M30 80h100v240H30zM170 80h100v240H170zM510 80h100v240H510z"/>
+  </g>
+  <g fill="none" stroke="#2a353d" stroke-width="4"><path d="M48 98h64v84H48zM48 202h64v98H48zM188 98h64v84h-64zM188 202h64v98h-64zM528 98h64v84h-64zM528 202h64v98h-64z"/></g>
+  <g fill="#c9a66b"><circle cx="120" cy="206" r="5"/><circle cx="260" cy="206" r="5"/><circle cx="600" cy="206" r="5"/></g>
+  <path d="M320 80h120v240H320z" fill="url(#l)"/>
+  <path d="M440 80l52 26v246l-52-32z" fill="#4c5c67" stroke="#1f282e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M320 320h120l120 140H230z" fill="url(#f)"/>
+</svg>

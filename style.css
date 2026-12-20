@@ -93,6 +93,7 @@ section + section, .stats + section { margin-top: 40px; }
 .body { font-size: 18px; }
 .body.small { font-size: 16px; } .body.large { font-size: 21px; }
 .body p { font: 400 1em/1.9 var(--book); letter-spacing: .015em; margin-top: 28px; }
+.body h2 { font: 700 1.2em/1.5 var(--book); letter-spacing: -.02em; margin: 48px 0 -8px; }
 .body p.marked span { background: var(--mark); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 2px 0; }
 .body.marking p { cursor: pointer; outline: 1px dashed var(--line); outline-offset: 6px; border-radius: 4px; }
 .body p.flash { outline: 2px solid var(--green); outline-offset: 6px; border-radius: 4px; }

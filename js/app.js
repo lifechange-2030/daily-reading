@@ -67,7 +67,7 @@
 
   const route = () => location.hash.replace(/^#\/?/, "").split("/");
   const isDone = (id) => Boolean((Store.records()[id] || {}).date);
-  const metaLine = (m) => `${m.field[lang]} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
+  const metaLine = (m) => `${m.field[lang]} · ${t().minutes(m.minutes)} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
 
   function langButtons() {
     return el("div", { className: "langs", role: "group", "aria-label": t().langLabel },
@@ -133,9 +133,8 @@
   }
 
   function home() {
-    const first = INDEX[0];
-    const card = (cls, href, name, title, sub) => el("a", { className: "choice-card " + cls, href }, icon(name),
-      el("span", {}, el("small", {}, t().challenge), el("strong", {}, title), el("em", {}, sub)), icon("arrow"));
+    const card = (cls, name, m) => el("a", { className: "choice-card " + cls, href: "#/read/" + m.id }, icon(name),
+      el("span", {}, el("small", {}, t().challenge), el("strong", {}, t().minutesText(m.minutes)), el("em", {}, m.title[lang])), icon("arrow"));
     const fields = [...new Map(INDEX.map((m) => [m.field.en, m.field])).values()];
     const tab = (value, label) => el("button", {
       type: "button", "aria-pressed": String(field === value), onclick: () => { field = value; draw(); }
@@ -146,8 +145,8 @@
     return [
       el("h1", {}, t().heading),
       el("div", { className: "cards" },
-        card("", "#/read/" + first.id, "page", t().three, first.title[lang]),
-        card("two", "#/words", "book", t().wordsCard, t().wordsHint)),
+        card("", "page", INDEX.find((m) => m.minutes < 10)),
+        card("two", "book", INDEX.find((m) => m.minutes >= 10))),
       el("section", { style: "margin-top: 40px" },
         el("div", { className: "tabs" }, tab(null, t().all), ...fields.map((f) => tab(f.en, f[lang]))),
         el("ul", { className: "tiles" }, ...INDEX.filter((m) => !field || m.field.en === field).map(tile)))
@@ -179,6 +178,7 @@
     const s = session;
 
     const body = el("div", { className: "body " + size + (s.marking ? " marking" : "") }, ...a.body[lang].map((text, i) => {
+      if (text.startsWith("## ")) return el("h2", {}, text.slice(3));
       const p = el("p", {}, el("span", {}, text));
       const paint = () => p.classList.toggle("marked", ((Store.records()[id] || {}).marks || []).includes(i));
       const toggle = () => {
@@ -195,7 +195,7 @@
     }));
 
     return [el("article", { className: "read" },
-      el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : "")),
+      el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), `${t().minutes(m.minutes)} · ${m.date}` + (isDone(id) ? " · " + t().done : "")),
       el("h1", {}, m.title[lang]),
       el("p", { className: "meta" }, a.source.publisher),
       body,

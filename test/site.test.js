@@ -22,14 +22,16 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
     for (const l of LANGS) {
       assert.ok(meta.title[l] && meta.field[l], `${l} 제목·분야`);
       assert.equal(a.body[l].length, a.body.en.length, `${l} 문단 수`);
+      a.body[l].forEach((p, i) => assert.equal(p.startsWith("## "), a.body.en[i].startsWith("## "), `${l} 소제목 위치 ${i}`));
       for (const q of a.quiz) {
+        assert.ok(!a.body[l][q.paragraph].startsWith("## "), "근거가 소제목을 가리킴");
         assert.ok(q[l].q && q[l].why, `${l} 퀴즈`);
         assert.equal(q[l].choices.length, 4);
         assert.ok(q.answer >= 0 && q.answer < 4 && q.paragraph < a.body.en.length);
       }
     }
     const ko = a.body.ko.join("").length;
-    assert.ok(ko >= 1500 && ko <= 2600, `한국어 분량 ${ko}자`);
+    assert.ok(ko >= meta.minutes * 500 && ko <= meta.minutes * 870, `${meta.minutes}분 글인데 한국어 ${ko}자`);
     for (const w of a.words) {
       assert.ok(w.term && w.de && w.ko && w.en, w.term);
       assert.ok(Core.sentenceWith(a.body.en, w.inText), `본문에 없음: ${w.inText}`);

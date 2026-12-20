@@ -1,9 +1,9 @@
 // 화면 문구 3개 언어(한국어·영어·독일어)
 window.UI = {
   ko: {
-    heading: "오늘의 독서", challenge: "오늘 도전할", three: "3분 글", wordsCard: "영어 단어장", wordsHint: "글마다 모은 어려운 표현",
+    heading: "오늘의 독서", challenge: "오늘 도전할", minutes: (n) => `${n}분`, minutesText: (n) => `${n}분 글`,
     all: "전체", back: "뒤로", textTools: "글자 크기와 읽기 도구", sizes: ["작게", "기본", "크게"], theme: "화면 밝기 전환", progress: "본문", fold: "독서 바 접기·펴기",
-    name: "3분 독해", home: "읽기", words: "단어장", me: "내 기록", langLabel: "언어 선택",
+    name: "오늘의 독해", home: "읽기", words: "단어장", me: "내 기록", langLabel: "언어 선택",
     today: "오늘의 글", done: "읽음",
     mark: "형광펜", markHint: "문단을 누르면 칠해집니다.", finish: "다 읽었어요", source: "출처",
     sourceNote: "원문을 바탕으로 새로 쓴 글입니다.", quiz: "이해 확인", check: "채점하기", again: "다시 풀기",
@@ -25,9 +25,9 @@ window.UI = {
     }
   },
   en: {
-    heading: "Today’s reading", challenge: "Today’s challenge", three: "3-minute text", wordsCard: "Vocabulary", wordsHint: "Difficult expressions from each text",
+    heading: "Today’s reading", challenge: "Today’s challenge", minutes: (n) => `${n} min`, minutesText: (n) => `${n}-minute text`,
     all: "All", back: "Back", textTools: "Text size and reading tools", sizes: ["Small", "Normal", "Large"], theme: "Switch light or dark", progress: "Text", fold: "Fold or unfold the reading bar",
-    name: "3-Minute Read", home: "Read", words: "Vocabulary", me: "My record", langLabel: "Choose language",
+    name: "Daily Reading", home: "Read", words: "Vocabulary", me: "My record", langLabel: "Choose language",
     today: "Today’s read", done: "Read",
     mark: "Highlighter", markHint: "Tap a paragraph to highlight it.", finish: "I’ve finished", source: "Source",
     sourceNote: "This text was newly written, based on the source.", quiz: "Check your understanding", check: "Check answers", again: "Try again",
@@ -49,9 +49,9 @@ window.UI = {
     }
   },
   de: {
-    heading: "Heute lesen", challenge: "Für heute", three: "3-Minuten-Text", wordsCard: "Wortschatz", wordsHint: "Schwierige Ausdrücke aus jedem Text",
+    heading: "Heute lesen", challenge: "Für heute", minutes: (n) => `${n} Min.`, minutesText: (n) => `${n}-Minuten-Text`,
     all: "Alle", back: "Zurück", textTools: "Schriftgröße und Lesewerkzeuge", sizes: ["Klein", "Normal", "Groß"], theme: "Hell oder dunkel", progress: "Text", fold: "Leseleiste ein- oder ausklappen",
-    name: "3 Minuten Lesen", home: "Lesen", words: "Wortschatz", me: "Mein Verlauf", langLabel: "Sprache wählen",
+    name: "Täglich lesen", home: "Lesen", words: "Wortschatz", me: "Mein Verlauf", langLabel: "Sprache wählen",
     today: "Text des Tages", done: "Gelesen",
     mark: "Textmarker", markHint: "Tippen Sie auf einen Absatz, um ihn zu markieren.", finish: "Fertig gelesen", source: "Quelle",
     sourceNote: "Dieser Text wurde auf Grundlage der Quelle neu geschrieben.", quiz: "Verständnis prüfen", check: "Antworten prüfen", again: "Noch einmal",
