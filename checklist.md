@@ -5,7 +5,7 @@
 - [x] 읽기 화면, 단어장, 내 기록 화면
 - [x] Firebase 로그인과 기록 저장 코드
 - [x] 자동 시험과 화면 확인
-- [ ] (JD님) GitHub 저장소와 Firebase 프로젝트 만들기
+- [x] GitHub 저장소와 Firebase 프로젝트 만들기
 - [ ] Firebase 설정값 넣고 규칙 게시, 계정 2개로 기록 분리 확인
-- [ ] GitHub Pages 공개
+- [x] GitHub Pages 공개
 - [ ] 매일 글 만드는 예약 작업

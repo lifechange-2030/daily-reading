@@ -17,6 +17,7 @@ const LANGS = ["ko", "en", "de"];
 for (const meta of ctx.window.ARTICLE_INDEX) {
   test(meta.id, () => {
     run(`articles/${meta.id}.js`);
+    assert.ok(fs.existsSync(path.join(root, `articles/${meta.id}.svg`)), "표지 그림");
     const a = ctx.window.ARTICLES[meta.id];
     for (const l of LANGS) {
       assert.ok(meta.title[l] && meta.field[l], `${l} 제목·분야`);

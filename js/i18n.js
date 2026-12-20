@@ -1,8 +1,10 @@
 // 화면 문구 3개 언어(한국어·영어·독일어)
 window.UI = {
   ko: {
-    name: "3분 독해", home: "글", words: "단어장", me: "내 기록", langLabel: "언어 선택",
-    today: "오늘의 글", start: "읽기 시작", archive: "지난 글", done: "읽음",
+    heading: "오늘의 독서", challenge: "오늘 도전할", three: "3분 글", wordsCard: "영어 단어장", wordsHint: "글마다 모은 어려운 표현",
+    all: "전체", back: "뒤로", textTools: "글자 크기와 읽기 도구", sizes: ["작게", "기본", "크게"], theme: "화면 밝기 전환", progress: "본문", fold: "독서 바 접기·펴기",
+    name: "3분 독해", home: "읽기", words: "단어장", me: "내 기록", langLabel: "언어 선택",
+    today: "오늘의 글", done: "읽음",
     mark: "형광펜", markHint: "문단을 누르면 칠해집니다.", finish: "다 읽었어요", source: "출처",
     sourceNote: "원문을 바탕으로 새로 쓴 글입니다.", quiz: "이해 확인", check: "채점하기", again: "다시 풀기",
     right: "정답", wrong: "내 답", evidence: "근거 문단 보기", score: (s, t) => `${t}문제 중 ${s}문제 맞음`,
@@ -23,8 +25,10 @@ window.UI = {
     }
   },
   en: {
+    heading: "Today’s reading", challenge: "Today’s challenge", three: "3-minute text", wordsCard: "Vocabulary", wordsHint: "Difficult expressions from each text",
+    all: "All", back: "Back", textTools: "Text size and reading tools", sizes: ["Small", "Normal", "Large"], theme: "Switch light or dark", progress: "Text", fold: "Fold or unfold the reading bar",
     name: "3-Minute Read", home: "Read", words: "Vocabulary", me: "My record", langLabel: "Choose language",
-    today: "Today’s read", start: "Start reading", archive: "Earlier reads", done: "Read",
+    today: "Today’s read", done: "Read",
     mark: "Highlighter", markHint: "Tap a paragraph to highlight it.", finish: "I’ve finished", source: "Source",
     sourceNote: "This text was newly written, based on the source.", quiz: "Check your understanding", check: "Check answers", again: "Try again",
     right: "Correct", wrong: "Your answer", evidence: "Show the paragraph", score: (s, t) => `${s} of ${t} correct`,
@@ -45,8 +49,10 @@ window.UI = {
     }
   },
   de: {
+    heading: "Heute lesen", challenge: "Für heute", three: "3-Minuten-Text", wordsCard: "Wortschatz", wordsHint: "Schwierige Ausdrücke aus jedem Text",
+    all: "Alle", back: "Zurück", textTools: "Schriftgröße und Lesewerkzeuge", sizes: ["Klein", "Normal", "Groß"], theme: "Hell oder dunkel", progress: "Text", fold: "Leseleiste ein- oder ausklappen",
     name: "3 Minuten Lesen", home: "Lesen", words: "Wortschatz", me: "Mein Verlauf", langLabel: "Sprache wählen",
-    today: "Text des Tages", start: "Jetzt lesen", archive: "Frühere Texte", done: "Gelesen",
+    today: "Text des Tages", done: "Gelesen",
     mark: "Textmarker", markHint: "Tippen Sie auf einen Absatz, um ihn zu markieren.", finish: "Fertig gelesen", source: "Quelle",
     sourceNote: "Dieser Text wurde auf Grundlage der Quelle neu geschrieben.", quiz: "Verständnis prüfen", check: "Antworten prüfen", again: "Noch einmal",
     right: "Richtig", wrong: "Ihre Antwort", evidence: "Absatz anzeigen", score: (s, t) => `${s} von ${t} richtig`,

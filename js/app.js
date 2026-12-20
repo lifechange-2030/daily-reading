@@ -8,6 +8,28 @@
   let lang = LANGS.includes(saved) ? saved : "ko";
   let session = null; // 지금 읽는 글의 시간·퀴즈 상태. 언어를 바꿔도 유지된다
   let drawId = 0;
+  let field = null; // 홈에서 고른 분야(null이면 전체)
+  let size = localStorage.getItem("daily-reading:size") || "normal";
+  document.documentElement.dataset.theme = localStorage.getItem("daily-reading:theme") || "dark";
+
+  const ICONS = {
+    logo: '<path d="M5 6h14M5 12h14M5 18h8"/>',
+    page: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8"/>',
+    book: '<path d="M12 6v14M2 4h6a4 4 0 0 1 4 4 4 4 0 0 1 4-4h6v14h-7a3 3 0 0 0-3 3 3 3 0 0 0-3-3H2z"/>',
+    words: '<path d="M4 20 10 5l6 15M6 15h8M17 9h5M17 13h5M19 17h3"/>',
+    log: '<path d="M6 3h13v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 17h15M9 8h6"/>',
+    user: '<circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>',
+    moon: '<path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z"/>',
+    arrow: '<path d="M4 12h16M14 6l6 6-6 6"/>',
+    back: '<path d="m15 5-7 7 7 7"/>',
+    down: '<path d="m6 9 6 6 6-6"/>'
+  };
+  function icon(name) {
+    const box = document.createElement("template");
+    box.innerHTML = `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name]}</svg>`;
+    return box.content.firstChild;
+  }
 
   const t = () => window.UI[lang];
 
@@ -47,21 +69,61 @@
   const isDone = (id) => Boolean((Store.records()[id] || {}).date);
   const metaLine = (m) => `${m.field[lang]} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
 
-  function drawTop() {
-    const here = route()[0] || "home";
-    const link = (key, href) => {
-      const a = el("a", { href }, t()[key]);
-      if (here === key || (key === "home" && here === "read")) a.setAttribute("aria-current", "page");
+  function langButtons() {
+    return el("div", { className: "langs", role: "group", "aria-label": t().langLabel },
+      ...LANGS.map((l) => el("button", {
+        type: "button", "aria-pressed": String(l === lang), onclick: () => setLang(l)
+      }, l.toUpperCase())));
+  }
+
+  function themeButton(props, ...kids) {
+    const dark = document.documentElement.dataset.theme === "dark";
+    return el("button", { type: "button", title: t().theme, "aria-label": t().theme, ...props, onclick: () => {
+      const next = dark ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem("daily-reading:theme", next);
+      draw();
+    } }, ...(kids.length ? kids : [icon(dark ? "sun" : "moon")]));
+  }
+
+  function drawTop(page) {
+    const reading = page === "read";
+    document.body.classList.toggle("reading", reading);
+    const link = (key, href, name) => {
+      const a = el("a", { href }, icon(name), t()[key]);
+      if ((page || "home") === key) a.setAttribute("aria-current", "page");
       return a;
     };
-    document.getElementById("top").replaceChildren(el("div", { className: "bar" },
-      el("a", { className: "brand", href: "#/" }, t().name),
-      el("nav", {}, link("home", "#/"), link("words", "#/words"), link("me", "#/me")),
-      el("div", { className: "langs", role: "group", "aria-label": t().langLabel },
-        ...LANGS.map((l) => el("button", {
-          type: "button", "aria-pressed": String(l === lang), onclick: () => setLang(l)
-        }, l.toUpperCase())))
-    ));
+    document.getElementById("nav").replaceChildren(
+      link("home", "#/", "book"), link("words", "#/words", "words"), link("me", "#/me", "log"));
+    document.getElementById("top").replaceChildren(...(reading ? readerTop() : [el("div", { className: "bar" },
+      el("a", { className: "brand", href: "#/" }, el("b", {}, icon("logo")), t().name),
+      langButtons(),
+      el("a", { className: "round", href: "#/me", title: t().me, "aria-label": t().me }, icon("user")),
+      themeButton({ className: "round" }))]));
+  }
+
+  function readerTop() {
+    const s = session || {};
+    const tools = el("div", { className: "tools", hidden: !s.tools },
+      el("select", { "aria-label": t().textTools, onchange: (e) => {
+        size = e.target.value;
+        localStorage.setItem("daily-reading:size", size);
+        draw();
+      } }, ...["small", "normal", "large"].map((v, i) => el("option", { value: v, selected: v === size }, t().sizes[i]))),
+      el("button", { type: "button", "aria-pressed": String(Boolean(s.marking)), onclick: () => { s.marking = !s.marking; draw(); } }, t().mark),
+      themeButton({}, t().theme),
+      s.marking ? el("span", { className: "meta" }, t().markHint) : "");
+    return [
+      el("div", { className: "bar" },
+        el("a", { className: "round", href: "#/", "aria-label": t().back }, icon("back")),
+        el("strong", {}, t().today),
+        langButtons(),
+        el("button", { type: "button", className: "round size", "aria-label": t().textTools, "aria-expanded": String(Boolean(s.tools)),
+          onclick: () => { s.tools = !s.tools; draw(); } }, lang === "ko" ? "가가" : "Aa")),
+      el("div", { className: "track" }, el("i")),
+      tools
+    ];
   }
 
   function setLang(l) {
@@ -71,15 +133,24 @@
   }
 
   function home() {
-    const [first, ...rest] = INDEX;
-    const item = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },
-      el("strong", {}, m.title[lang]), el("span", { className: "meta" }, metaLine(m))));
+    const first = INDEX[0];
+    const card = (cls, href, name, title, sub) => el("a", { className: "choice-card " + cls, href }, icon(name),
+      el("span", {}, el("small", {}, t().challenge), el("strong", {}, title), el("em", {}, sub)), icon("arrow"));
+    const fields = [...new Map(INDEX.map((m) => [m.field.en, m.field])).values()];
+    const tab = (value, label) => el("button", {
+      type: "button", "aria-pressed": String(field === value), onclick: () => { field = value; draw(); }
+    }, label);
+    const tile = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },
+      el("img", { src: "articles/" + m.id + ".svg", alt: "" }),
+      el("div", {}, el("strong", {}, m.title[lang]), el("span", {}, metaLine(m)))));
     return [
-      el("section", { className: "lead" },
-        el("p", { className: "meta" }, `${t().today} · ${metaLine(first)}`),
-        el("h1", {}, first.title[lang]),
-        el("a", { className: "btn", href: "#/read/" + first.id }, t().start)),
-      rest.length ? el("section", {}, el("h2", {}, t().archive), el("ul", { className: "list" }, ...rest.map(item))) : null
+      el("h1", {}, t().heading),
+      el("div", { className: "cards" },
+        card("", "#/read/" + first.id, "page", t().three, first.title[lang]),
+        card("two", "#/words", "book", t().wordsCard, t().wordsHint)),
+      el("section", { style: "margin-top: 40px" },
+        el("div", { className: "tabs" }, tab(null, t().all), ...fields.map((f) => tab(f.en, f[lang]))),
+        el("ul", { className: "tiles" }, ...INDEX.filter((m) => !field || m.field.en === field).map(tile)))
     ];
   }
 
@@ -107,7 +178,7 @@
     if (!session || session.id !== id) session = { id, seconds: 0, running: true, marking: false, picks: [], checked: false };
     const s = session;
 
-    const body = el("div", { className: "body" + (s.marking ? " marking" : "") }, ...a.body[lang].map((text, i) => {
+    const body = el("div", { className: "body " + size + (s.marking ? " marking" : "") }, ...a.body[lang].map((text, i) => {
       const p = el("p", {}, el("span", {}, text));
       const paint = () => p.classList.toggle("marked", ((Store.records()[id] || {}).marks || []).includes(i));
       const toggle = () => {
@@ -124,13 +195,11 @@
     }));
 
     return [el("article", { className: "read" },
-      el("p", { className: "meta" }, metaLine(m)),
+      el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : "")),
       el("h1", {}, m.title[lang]),
-      el("div", { className: "tools" },
-        el("button", { type: "button", "aria-pressed": String(s.marking), onclick: () => { s.marking = !s.marking; draw(); } }, t().mark),
-        s.marking ? el("span", { className: "meta" }, t().markHint) : null),
+      el("p", { className: "meta" }, a.source.publisher),
       body,
-      el("p", { className: "source" }, t().source + ": ",
+      el("p", { className: "source meta" }, t().source + ": ",
         el("a", { href: a.source.url, target: "_blank", rel: "noopener" }, a.source.title),
         ` · ${a.source.publisher} · ${a.source.date}. ${t().sourceNote}`),
       s.running ? dock(m) : null,
@@ -139,10 +208,14 @@
   }
 
   function dock(m) {
-    return el("div", { className: "dock" },
-      el("span", { className: "time" }, Core.formatTime(session.seconds)),
-      el("progress", { max: 1, value: 0, "aria-label": m.title[lang] }),
+    const box = el("div", { className: "dock" + (session.folded ? " folded" : "") },
+      el("button", { type: "button", className: "round", "aria-label": t().fold, onclick: () => {
+        session.folded = !session.folded;
+        box.classList.toggle("folded", session.folded);
+      } }, icon("down")),
+      el("div", {}, el("span", { className: "percent" }), el("span", { className: "time" }, Core.formatTime(session.seconds))),
       el("button", { type: "button", className: "btn", onclick: () => finish(m.id) }, t().finish));
+    return box;
   }
 
   async function finish(id) {
@@ -197,7 +270,7 @@
     return el("section", { id: "quiz" }, el("h2", {}, t().quiz),
       el("form", { onsubmit: submit },
         s.checked ? el("p", { className: "score" }, t().score(score(), total)) : null,
-        ...a.quiz.flatMap((q, i) => (s.checked ? [question(q, i), why(q)] : [question(q, i)])),
+        ...a.quiz.map((q, i) => el("div", { className: "q" }, question(q, i), s.checked ? why(q) : null)),
         button));
   }
 
@@ -263,7 +336,6 @@
     const [page, id] = route();
     document.documentElement.lang = lang;
     document.title = t().name;
-    drawTop();
     if (page !== "read") session = null;
     let nodes;
     try {
@@ -273,15 +345,19 @@
       nodes = [el("p", {}, t().articleError)];
     }
     if (mine !== drawId) return; // 그리는 사이 다른 화면으로 옮겨 감
+    drawTop(page);
     main.replaceChildren(...nodes.filter(Boolean));
     updateProgress();
   }
 
   function updateProgress() {
-    const bar = main.querySelector(".dock progress");
-    if (!bar) return;
-    const r = main.querySelector(".body").getBoundingClientRect();
-    bar.value = Math.min(1, Math.max(0, (innerHeight - r.top) / r.height));
+    const body = main.querySelector(".body");
+    if (!body) return;
+    const r = body.getBoundingClientRect();
+    const done = Math.round(Math.min(1, Math.max(0, (innerHeight - r.top) / r.height)) * 100) + "%";
+    document.querySelector(".track i").style.width = done;
+    const label = main.querySelector(".dock .percent");
+    if (label) label.textContent = t().progress + " " + done;
   }
 
   setInterval(() => {
