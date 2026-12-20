@@ -1,0 +1,13 @@
+// 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
+window.ARTICLE_INDEX = [
+  {
+    id: "20261220-golden-algorithm",
+    date: "2026-12-20",
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "피하려던 감정은 왜 자꾸 다시 찾아올까?",
+      en: "Why do we keep recreating the feeling we are running from?",
+      de: "Warum holen uns gerade die Gefühle ein, vor denen wir fliehen?"
+    }
+  }
+];
