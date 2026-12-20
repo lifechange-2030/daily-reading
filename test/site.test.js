@@ -56,3 +56,11 @@ test("연속 읽은 날", () => {
 });
 
 test("시간 표시", () => assert.equal(Core.formatTime(185), "03:05"));
+
+test("홈 화면 아이콘", () => {
+  const m = JSON.parse(fs.readFileSync(path.join(root, "manifest.webmanifest"), "utf8"));
+  const width = (f) => fs.readFileSync(path.join(root, f)).readUInt32BE(16);
+  assert.equal(m.short_name, "Daily Reading");
+  for (const i of m.icons) assert.equal(width(i.src), parseInt(i.sizes), i.src);
+  assert.equal(width("icons/apple-touch-icon.png"), 180);
+});

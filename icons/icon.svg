@@ -1,0 +1,12 @@
+<!-- 홈 화면 아이콘 원본(책 돛단배). PNG는 이 그림을 512·192·180으로 뽑은 것 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b267"/><stop offset=".62" stop-color="#f4845f"/><stop offset="1" stop-color="#d9574f"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#d1)"/>
+  <circle cx="372" cy="150" r="50" fill="#fff0cf"/>
+  <path d="M264 84c86 52 116 126 112 214H264z" fill="#fffaf0"/>
+  <path d="M240 130c-62 46-88 104-90 168h90z" fill="#ffe3bf"/>
+  <path d="M252 72v262" stroke="#5a2430" stroke-width="13" stroke-linecap="round"/>
+  <path d="M256 360c-44-32-100-40-172-34 18 60 58 92 172 98z" fill="#7c2f3f"/>
+  <path d="M256 360c44-32 100-40 172-34-18 60-58 92-172 98z" fill="#5a2430"/>
+  <path d="M0 428q43-28 86 0t85 0 85 0 85 0 86 0 85 0v84H0z" fill="#1e5563"/>
+</svg>
