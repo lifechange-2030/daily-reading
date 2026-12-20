@@ -107,9 +107,9 @@ window.ARTICLES["20261220-make-your-own-luck"] = {
     {
       answer: 0,
       paragraph: 10,
-      ko: { q: "‘실패 이력서’를 쓰는 까닭으로 알맞은 것은?", choices: ["실패를 배울 거리로 바꾸어 다시 도전하기 쉽게 하려고", "면접에서 겸손한 사람으로 보이려고", "잘못한 일을 잊지 않고 자신을 엄하게 다스리려고", "실패할 만한 일을 미리 피하려고"], why: "망친 일과 함께 배운 점, 다음에 달리할 점을 적습니다. 그러면 실패가 나에 대한 판결이 아니라 쓸 수 있는 자료가 됩니다." },
-      en: { q: "What is the purpose of a “failure résumé”?", choices: ["To turn failures into lessons, which makes it easier to try again", "To appear modest in job interviews", "To remember your mistakes and be strict with yourself", "To avoid anything that might go wrong"], why: "Besides the failure, she writes down what she learned and what she will change. The failure becomes usable material rather than a verdict on her." },
-      de: { q: "Wozu dient der „Lebenslauf des Scheiterns“?", choices: ["Misserfolge in Lehren zu verwandeln, damit man es leichter wieder versucht", "In Vorstellungsgesprächen bescheiden zu wirken", "Fehler nicht zu vergessen und streng mit sich zu sein", "Alles zu vermeiden, was schiefgehen könnte"], why: "Neben dem Misserfolg notiert sie, was sie gelernt hat und ändern will. So wird er zu brauchbarem Material statt zu einem Urteil über sie." }
+      ko: { q: "‘실패 이력서’를 쓰는 까닭으로 알맞은 것은?", choices: ["실패를 배울 거리로 바꾸어 다시 도전하기 쉽게 하려고", "바닥을 끓는 용암처럼 무섭게 느끼게 하려고", "실패를 자신에 대한 판결로 받아들이게 하려고", "실패할 만한 일을 미리 피하려고"], why: "망친 일과 함께 배운 점, 다음에 달리할 점을 적습니다. 그러면 실패가 나에 대한 판결이 아니라 쓸 수 있는 자료가 됩니다." },
+      en: { q: "What is the purpose of a “failure résumé”?", choices: ["To turn failures into lessons, which makes it easier to try again", "To make rock bottom feel as frightening as burning lava", "To make you accept failure as a verdict on yourself", "To avoid anything that might go wrong"], why: "Besides the failure, she writes down what she learned and what she will change. The failure becomes usable material rather than a verdict on her." },
+      de: { q: "Wozu dient der „Lebenslauf des Scheiterns“?", choices: ["Misserfolge in Lehren zu verwandeln, damit man es leichter wieder versucht", "Den Tiefpunkt so bedrohlich wie glühende Lava wirken zu lassen", "Misserfolge als Urteil über sich selbst anzunehmen", "Alles zu vermeiden, was schiefgehen könnte"], why: "Neben dem Misserfolg notiert sie, was sie gelernt hat und ändern will. So wird er zu brauchbarem Material statt zu einem Urteil über sie." }
     },
     {
       answer: 3,
@@ -121,9 +121,9 @@ window.ARTICLES["20261220-make-your-own-luck"] = {
     {
       answer: 1,
       paragraph: 23,
-      ko: { q: "글쓴이가 팁 실험의 ‘14%’를 조심해서 보라고 한 까닭은?", choices: ["실험이 실제로는 이루어지지 않았기 때문에", "팁 비율이 18.95%에서 21.62%로 오른 것을 비율로 다시 나타내 커 보이기 때문에", "사탕 값을 빼면 식당이 손해를 보기 때문에", "사탕을 하나만 준 경우가 더 효과적이었기 때문에"], why: "14%는 원래 팁 비율에 견준 증가율입니다. 음식값을 기준으로 하면 3%포인트도 오르지 않았습니다." },
-      en: { q: "Why does the writer warn us about the “14%” in the tipping experiment?", choices: ["Because the experiment never actually took place", "Because a rise from 18.95% to 21.62% sounds bigger when expressed as a percentage of a percentage", "Because restaurants lose money once the sweets are paid for", "Because a single sweet had a greater effect"], why: "The 14% is measured against the original tip rate. Measured against the bill, the rise was less than three percentage points." },
-      de: { q: "Warum mahnt der Text bei den „14 %“ im Trinkgeldexperiment zur Vorsicht?", choices: ["Weil das Experiment nie stattgefunden hat", "Weil der Anstieg von 18,95 % auf 21,62 % als Prozentsatz eines Prozentsatzes größer klingt", "Weil Restaurants nach Abzug der Süßigkeiten Verlust machen", "Weil eine einzelne Süßigkeit stärker wirkte"], why: "Die 14 % beziehen sich auf den ursprünglichen Trinkgeldsatz. Gemessen an der Rechnung waren es weniger als drei Prozentpunkte." }
+      ko: { q: "글쓴이가 팁 실험의 ‘14%’를 조심해서 보라고 한 까닭은?", choices: ["사탕을 받은 손님들의 팁이 오히려 줄었기 때문에", "팁 비율이 18.95%에서 21.62%로 오른 것을 비율로 다시 나타내 커 보이기 때문에", "늘어난 폭이 음식값의 14%를 훨씬 넘었기 때문에", "원래 팁이 음식값의 14%밖에 되지 않았기 때문에"], why: "14%는 원래 팁 비율에 견준 증가율입니다. 음식값을 기준으로 하면 3%포인트도 오르지 않았습니다." },
+      en: { q: "Why does the writer warn us about the “14%” in the tipping experiment?", choices: ["Because guests who were given sweets actually tipped less", "Because a rise from 18.95% to 21.62% sounds bigger when expressed as a percentage of a percentage", "Because the rise was far more than 14% of the bill", "Because the original tip was only 14% of the bill"], why: "The 14% is measured against the original tip rate. Measured against the bill, the rise was less than three percentage points." },
+      de: { q: "Warum mahnt der Text bei den „14 %“ im Trinkgeldexperiment zur Vorsicht?", choices: ["Weil Gäste mit Süßigkeiten in Wahrheit weniger Trinkgeld gaben", "Weil der Anstieg von 18,95 % auf 21,62 % als Prozentsatz eines Prozentsatzes größer klingt", "Weil der Anstieg weit mehr als 14 % der Rechnung betrug", "Weil das Trinkgeld vorher nur 14 % der Rechnung ausmachte"], why: "Die 14 % beziehen sich auf den ursprünglichen Trinkgeldsatz. Gemessen an der Rechnung waren es weniger als drei Prozentpunkte." }
     },
     {
       answer: 2,

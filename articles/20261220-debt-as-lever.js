@@ -112,9 +112,9 @@ window.ARTICLES["20261220-debt-as-lever"] = {
     {
       answer: 1,
       paragraph: 5,
-      ko: { q: "그가 2010년 무렵에 큰돈을 잃은 직접적인 까닭은?", choices: ["은행이 갑자기 대출을 모두 거두어들여서", "싼값에 끌려 확인하지 않고 한꺼번에 돈을 내서", "구매자 27명이 계약을 한날에 취소해서", "땅값이 떨어져 손해를 보고 팔아야 해서"], why: "공사가 진행되는 만큼 나누어 내는 것이 보통입니다. 그는 30% 할인에 마음이 급해 확인 없이 전부 보냈습니다." },
-      en: { q: "What was the direct reason for his heavy loss around 2010?", choices: ["The bank suddenly called in all of his loans", "He was tempted by a discount and paid at once without checking", "The 27 buyers cancelled their contracts on the same day", "The price of land fell and he had to sell at a loss"], why: "Payment in instalments is normal as the work proceeds. The 30% discount made him send the whole sum without checking." },
-      de: { q: "Wodurch verlor er um 2010 unmittelbar so viel Geld?", choices: ["Die Bank forderte plötzlich alle Kredite zurück", "Ein Rabatt lockte ihn, und er zahlte alles sofort und ungeprüft", "Die 27 Käufer kündigten ihre Verträge am selben Tag", "Der Bodenpreis fiel, und er musste mit Verlust verkaufen"], why: "Üblich sind Raten nach Baufortschritt. Wegen der 30 % Nachlass überwies er alles, ohne zu prüfen." }
+      ko: { q: "그가 2010년 무렵에 큰돈을 잃은 직접적인 까닭은?", choices: ["공사가 진행되는 만큼 돈을 조금씩 나누어 내서", "싼값에 끌려 확인하지 않고 한꺼번에 돈을 내서", "구매자 27명이 계약을 한날에 취소해서", "개발업자가 남은 땅의 값을 30% 올려 받아서"], why: "공사가 진행되는 만큼 나누어 내는 것이 보통입니다. 그는 30% 할인에 마음이 급해 확인 없이 전부 보냈습니다." },
+      en: { q: "What was the direct reason for his heavy loss around 2010?", choices: ["He paid in instalments as the building work proceeded", "He was tempted by a discount and paid at once without checking", "The 27 buyers cancelled their contracts on the same day", "The developer raised the price of the remaining land by 30%"], why: "Payment in instalments is normal as the work proceeds. The 30% discount made him send the whole sum without checking." },
+      de: { q: "Wodurch verlor er um 2010 unmittelbar so viel Geld?", choices: ["Er zahlte in Raten, so wie der Bau voranging", "Ein Rabatt lockte ihn, und er zahlte alles sofort und ungeprüft", "Die 27 Käufer kündigten ihre Verträge am selben Tag", "Der Bauträger erhöhte den Preis der restlichen Grundstücke um 30 %"], why: "Üblich sind Raten nach Baufortschritt. Wegen der 30 % Nachlass überwies er alles, ohne zu prüfen." }
     },
     {
       answer: 3,
@@ -133,16 +133,16 @@ window.ARTICLES["20261220-debt-as-lever"] = {
     {
       answer: 2,
       paragraph: 17,
-      ko: { q: "세관 이야기에 글쓴이가 덧붙이는 생각은?", choices: ["관청은 민간인의 건물을 빌려서는 안 된다", "베어바움의 계약은 법을 어긴 것이어서 무효다", "공무원에 대한 지적은 옳지만, 값은 시민이 치른다", "실수한 공무원이 오른 월세를 직접 내야 한다"], why: "글은 자기 돈이 아니면 덜 꼼꼼해진다는 관찰을 인정합니다. 다만 오른 월세는 세금을 내는 시민이 부담한다고 덧붙입니다." },
-      en: { q: "What does the writer add to the story of the customs office?", choices: ["Public offices should never rent buildings from private owners", "Beerbaum’s contract broke the law and is therefore invalid", "His point about officials is fair, but citizens pay the bill", "The officials who blundered should pay the higher rent"], why: "The text accepts that people are less careful with money that is not theirs. But it adds that taxpayers cover the higher rent." },
-      de: { q: "Was ergänzt der Text zur Geschichte mit dem Zoll?", choices: ["Ämter sollten nie von privaten Eigentümern mieten", "Beerbaums Vertrag war gesetzwidrig und daher ungültig", "Seine Kritik trifft etwas, aber zahlen müssen die Bürger", "Die schuldigen Beamten müssten die höhere Miete zahlen"], why: "Der Text gibt zu, dass man mit fremdem Geld weniger sorgfältig umgeht. Er fügt aber hinzu, dass die Steuerzahler die höhere Miete tragen." }
+      ko: { q: "세관 이야기에 글쓴이가 덧붙이는 생각은?", choices: ["늘어난 월세는 시민에게 아무런 부담도 되지 않는다", "공무원은 건물을 비싸게 팔수록 월급을 더 많이 받는다", "공무원에 대한 지적은 옳지만, 값은 시민이 치른다", "늘어난 월세는 관청 직원들이 자기 돈으로 낸다"], why: "글은 자기 돈이 아니면 덜 꼼꼼해진다는 관찰을 인정합니다. 다만 오른 월세는 세금을 내는 시민이 부담한다고 덧붙입니다." },
+      en: { q: "What does the writer add to the story of the customs office?", choices: ["The higher rent costs ordinary citizens nothing at all", "Officials earn more when they sell a building at a high price", "His point about officials is fair, but citizens pay the bill", "The officials pay the higher rent out of their own pockets"], why: "The text accepts that people are less careful with money that is not theirs. But it adds that taxpayers cover the higher rent." },
+      de: { q: "Was ergänzt der Text zur Geschichte mit dem Zoll?", choices: ["Die höhere Miete belastet die Bürger überhaupt nicht", "Beamte verdienen mehr, wenn sie ein Gebäude teuer verkaufen", "Seine Kritik trifft etwas, aber zahlen müssen die Bürger", "Die Beamten zahlen die höhere Miete aus eigener Tasche"], why: "Der Text gibt zu, dass man mit fremdem Geld weniger sorgfältig umgeht. Er fügt aber hinzu, dass die Steuerzahler die höhere Miete tragen." }
     },
     {
       answer: 1,
       paragraph: 23,
-      ko: { q: "‘빈 의자’라는 표현은 무엇을 가리키는가?", choices: ["독일 동부에 비어 있는 많은 집과 공장", "같은 일을 하고도 실패해 눈에 띄지 않는 사람들", "인터뷰를 거절한 이름난 부동산 투자자들", "사업을 시작할 용기가 없었던 학교 친구들"], why: "인터뷰에는 살아남은 사람만 나옵니다. 비슷하게 노력하고도 망한 사람을 보지 못하면 성공이 실제보다 쉬워 보입니다." },
-      en: { q: "What do the “empty chairs” stand for?", choices: ["The many vacant flats and factories in eastern Germany", "People who did much the same, failed, and stay out of sight", "Well-known property investors who refused an interview", "School friends who lacked the courage to start a business"], why: "Only survivors are interviewed. If we do not see those who tried as hard and failed, success looks easier than it is." },
-      de: { q: "Wofür stehen die „leeren Stühle“?", choices: ["Für die vielen leeren Wohnungen und Werke im Osten", "Für Menschen, die Ähnliches taten, scheiterten und unsichtbar bleiben", "Für bekannte Investoren, die ein Interview abgelehnt haben", "Für Schulfreunde, denen der Mut zur Selbstständigkeit fehlte"], why: "Interviewt werden nur die Überlebenden. Wer die Gescheiterten nicht sieht, hält Erfolg für leichter, als er ist." }
+      ko: { q: "‘빈 의자’라는 표현은 무엇을 가리키는가?", choices: ["통일 뒤에 시작한 사업을 잘 키워 낸 부모들", "같은 일을 하고도 실패해 눈에 띄지 않는 사람들", "그에게 대출을 내주지 않은 여러 은행의 직원들", "인터뷰에 나와 성공 비결을 들려주는 사람들"], why: "인터뷰에는 살아남은 사람만 나옵니다. 비슷하게 노력하고도 망한 사람을 보지 못하면 성공이 실제보다 쉬워 보입니다." },
+      en: { q: "What do the “empty chairs” stand for?", choices: ["Parents whose businesses flourished after reunification", "People who did much the same, failed, and stay out of sight", "Staff at the many banks that refused to lend to him", "People who reveal the secret of their success in interviews"], why: "Only survivors are interviewed. If we do not see those who tried as hard and failed, success looks easier than it is." },
+      de: { q: "Wofür stehen die „leeren Stühle“?", choices: ["Für Eltern, deren Betriebe nach der Wiedervereinigung aufblühten", "Für Menschen, die Ähnliches taten, scheiterten und unsichtbar bleiben", "Für Angestellte der Banken, die ihm keinen Kredit gaben", "Für Menschen, die in Interviews ihr Erfolgsgeheimnis verraten"], why: "Interviewt werden nur die Überlebenden. Wer die Gescheiterten nicht sieht, hält Erfolg für leichter, als er ist." }
     }
   ],
   words: [

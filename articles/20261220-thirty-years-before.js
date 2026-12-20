@@ -109,9 +109,9 @@ window.ARTICLES["20261220-thirty-years-before"] = {
     {
       answer: 1,
       paragraph: 3,
-      ko: { q: "아밀로이드가 있는 65세 여성의 예로 글이 보여 주려는 것은?", choices: ["검사를 받으면 치매를 확실히 막을 수 있다", "이른 변화가 있어도 많은 사람은 치매를 겪지 않는다", "65세가 지나면 치매 위험이 사라진다", "여성은 모두 30대부터 병을 앓는다"], why: "평생 치매를 겪을 확률은 약 29%로 추정됩니다. 이른 흔적이 곧 병을 뜻하지는 않습니다." },
-      en: { q: "What is the example of the 65-year-old woman with amyloid meant to show?", choices: ["That a test makes it possible to prevent dementia", "That many people with early changes never get dementia", "That the risk of dementia disappears after the age of 65", "That all women are ill from their thirties onwards"], why: "Her lifetime risk is estimated at about 29%. An early trace is not the same as the illness." },
-      de: { q: "Was soll das Beispiel der 65-jährigen Frau mit Amyloid zeigen?", choices: ["Dass sich Demenz durch einen Test sicher verhindern lässt", "Dass viele Menschen mit frühen Veränderungen nie dement werden", "Dass das Demenzrisiko nach dem 65. Geburtstag verschwindet", "Dass alle Frauen schon mit über dreißig krank sind"], why: "Ihr Lebenszeitrisiko wird auf etwa 29 % geschätzt. Eine frühe Spur ist noch keine Krankheit." }
+      ko: { q: "아밀로이드가 있는 65세 여성의 예로 글이 보여 주려는 것은?", choices: ["아밀로이드가 쌓이면 반드시 치매에 걸린다", "이른 변화가 있어도 많은 사람은 치매를 겪지 않는다", "65세가 지나면 치매 위험이 사라진다", "여성은 모두 30대부터 병을 앓는다"], why: "평생 치매를 겪을 확률은 약 29%로 추정됩니다. 이른 흔적이 곧 병을 뜻하지는 않습니다." },
+      en: { q: "What is the example of the 65-year-old woman with amyloid meant to show?", choices: ["That anyone with amyloid is certain to get dementia", "That many people with early changes never get dementia", "That the risk of dementia disappears after the age of 65", "That all women are ill from their thirties onwards"], why: "Her lifetime risk is estimated at about 29%. An early trace is not the same as the illness." },
+      de: { q: "Was soll das Beispiel der 65-jährigen Frau mit Amyloid zeigen?", choices: ["Dass jeder Mensch mit Amyloid sicher dement wird", "Dass viele Menschen mit frühen Veränderungen nie dement werden", "Dass das Demenzrisiko nach dem 65. Geburtstag verschwindet", "Dass alle Frauen schon mit über dreißig krank sind"], why: "Ihr Lebenszeitrisiko wird auf etwa 29 % geschätzt. Eine frühe Spur ist noch keine Krankheit." }
     },
     {
       answer: 3,
