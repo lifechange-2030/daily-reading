@@ -1,0 +1,21 @@
+<!-- 뱃속 정원 글 표지: 땅속 미생물이 사는 정원에서 언덕 위 집으로 난 길 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#cfe3dc"/>
+  <circle cx="105" cy="90" r="38" fill="#f2c96b"/>
+  <path d="M0 290q180-10 330-80t310-40v290H0z" fill="#7fa97a"/>
+  <path d="M0 330q320-30 640 0v130H0z" fill="#5b4036"/>
+  <path d="M270 332q150-20 110-62t110-76h24q-120 46-84 80t-84 62z" fill="#ecd9b0"/>
+  <path d="M452 110h110v86H452z" fill="#f7efe2"/>
+  <path d="M438 114l69-56 69 56z" fill="#b4533f"/>
+  <path d="M492 150h30v46h-30z" fill="#4a5f73"/>
+  <path d="M466 128h18v18h-18zM530 128h18v18h-18z" fill="#f2c96b"/>
+  <g fill="none" stroke="#2f5d43" stroke-width="7" stroke-linecap="round"><path d="M70 328v-66M140 325v-92M210 322v-58"/></g>
+  <g fill="#2f5d43"><ellipse cx="54" cy="288" rx="18" ry="8" transform="rotate(25 54 288)"/><ellipse cx="86" cy="276" rx="18" ry="8" transform="rotate(-25 86 276)"/><ellipse cx="122" cy="276" rx="20" ry="9" transform="rotate(25 122 276)"/><ellipse cx="158" cy="258" rx="20" ry="9" transform="rotate(-25 158 258)"/><ellipse cx="194" cy="290" rx="18" ry="8" transform="rotate(25 194 290)"/><ellipse cx="226" cy="278" rx="18" ry="8" transform="rotate(-25 226 278)"/></g>
+  <circle cx="70" cy="252" r="18" fill="#c8553d"/>
+  <circle cx="140" cy="222" r="22" fill="#7a4e8a"/>
+  <circle cx="210" cy="254" r="17" fill="#e7a33e"/>
+  <g fill="none" stroke="#a98570" stroke-width="4" stroke-linecap="round"><path d="M70 332q-6 30-26 48M70 332q8 34 24 52M140 330v66M140 350q18 18 34 28M210 328q-6 28-18 44M210 328q10 30 30 44"/></g>
+  <g fill="#e9c46a"><rect x="268" y="372" width="40" height="17" rx="8.5" transform="rotate(-18 288 380)"/><rect x="430" y="408" width="40" height="17" rx="8.5" transform="rotate(14 450 416)"/><rect x="76" y="414" width="38" height="16" rx="8" transform="rotate(12 95 422)"/></g>
+  <g fill="#8fc1b5"><circle cx="350" cy="412" r="11"/><circle cx="366" cy="402" r="11"/><circle cx="380" cy="414" r="11"/><circle cx="546" cy="378" r="11"/><circle cx="562" cy="388" r="11"/></g>
+  <g fill="none" stroke="#e58f7b" stroke-width="10" stroke-linecap="round"><path d="M180 424q14-16 28 0t28 0M486 372q12-14 24 0M578 428q12-14 24 0"/></g>
+</svg>

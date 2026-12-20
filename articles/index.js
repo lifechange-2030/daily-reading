@@ -1,6 +1,58 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261220-thirty-years-before",
+    video: "0t_DD5568RA",
+    published: "2026-02-05",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "증상보다 훨씬 먼저 시작되는 병",
+      en: "The Disease That Starts Long Before Its Symptoms",
+      de: "Die Krankheit, die lange vor den Symptomen beginnt"
+    }
+  },
+  {
+    id: "20261220-garden-in-the-gut",
+    video: "w3dTmyZq4Qk",
+    published: "2026-01-26",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "뱃속 정원이 뇌까지 지켜 줄까",
+      en: "The Garden in Your Gut: Can It Protect Your Brain?",
+      de: "Der Garten im Bauch: Schützt er auch das Gehirn?"
+    }
+  },
+  {
+    id: "20261220-rent-or-buy-freedom",
+    video: "FoeQUNASmTU",
+    published: "2026-01-12",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "집을 살까, 자유를 살까",
+      en: "Buy a House or Buy Your Freedom?",
+      de: "Ein Haus kaufen oder die Freiheit?"
+    }
+  },
+  {
+    id: "20261220-insulin-and-fat",
+    video: "C7LL7VwP8Nc",
+    published: "2026-01-08",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "살은 인슐린 탓일까, 열량 탓일까",
+      en: "Is Insulin to Blame for Body Fat, or Are Calories?",
+      de: "Macht Insulin dick, oder sind es die Kalorien?"
+    }
+  },
+  {
     id: "20261220-debt-as-lever",
     video: "ohHNqhi52VQ",
     published: "2026-07-22",

@@ -1,0 +1,13 @@
+<!-- 오래전에 떠난 별빛 글 표지: 먼 별에서 온 빛이 언덕 위 사람에게 이제야 닿는 밤 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#26365a"/>
+  <path d="M0 250q320-70 640 10v200H0z" fill="#34507a"/>
+  <g fill="#c9d4ea"><circle cx="70" cy="70" r="3"/><circle cx="160" cy="130" r="2.5"/><circle cx="235" cy="55" r="3"/><circle cx="330" cy="105" r="2.5"/><circle cx="420" cy="45" r="3"/><circle cx="590" cy="190" r="3"/><circle cx="95" cy="215" r="2.5"/><circle cx="610" cy="50" r="2.5"/></g>
+  <path d="M516 92L196 322l8 10z" fill="#f4d58a" opacity=".55"/>
+  <path d="M516 46l11 33 35 1-28 21 10 34-28-20-28 20 10-34-28-21 35-1z" fill="#f4d58a"/>
+  <path d="M0 400q170-60 340-20t300 10v70H0z" fill="#3f6552"/>
+  <g fill="#e9dcc3"><circle cx="182" cy="326" r="17"/></g>
+  <path d="M158 388q2-42 24-42t24 42z" fill="#d98b5f"/>
+  <path d="M196 356l20-22" stroke="#d98b5f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M165 326a17 17 0 0 1 30-11q-4 13-13 28a17 17 0 0 1-17-17z" fill="#4a3a36"/>
+</svg>
