@@ -112,6 +112,16 @@ section + section, .stats + section { margin-top: 40px; }
 .btn:disabled { opacity: .45; cursor: default; filter: none; }
 .btn.quiet { background: none; color: var(--green); }
 
+/* 영상 요약 */
+#summary { padding: 24px; border-radius: 20px; background: var(--paper); }
+#summary h3 { margin: 28px 0 8px; color: var(--green); font-size: 17px; }
+#summary ul { padding-left: 20px; }
+#summary li { margin-top: 8px; line-height: 1.75; }
+.part { display: grid; grid-template-columns: 64px 1fr; gap: 4px 12px; padding: 18px 0; border-top: 1px solid var(--line); }
+.part a { color: var(--green); font-weight: 700; line-height: 1.6; font-variant-numeric: tabular-nums; text-decoration: underline; }
+.part h4 { margin: 0; font-size: 17px; line-height: 1.5; }
+.part p { grid-column: 2; line-height: 1.8; }
+
 /* 퀴즈 */
 #quiz, .read > section { margin-top: 48px; }
 #quiz form > .btn { width: 100%; }
@@ -157,6 +167,8 @@ legend { padding: 0; margin-bottom: 12px; font-size: 16px; font-weight: 700; }
 #toast:empty { display: none; }
 
 @media (max-width: 640px) {
+  #summary { padding: 20px 16px; }
+  .part p { grid-column: 1 / -1; }
   .bar { height: 56px; padding: 0 16px; }
   .brand { font-size: 18px; }
   a.round[href="#/me"] { display: none; }

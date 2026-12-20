@@ -163,3 +163,131 @@ window.ARTICLES["20261220-change-without-shame"] = {
     { term: "take someone's word for it", inText: "taking Hudson’s word for it", de: "jemandem einfach glauben", ko: "(확인 없이) ~의 말을 그대로 믿다", en: "to believe what someone says without checking it" }
   ]
 };
+
+// 글 아래에 붙는 쉬운 영상 요약. gist는 한눈에 보기, parts는 영상 순서(at = 시작 초)
+window.ARTICLES["20261220-change-without-shame"].summary = {
+  gist: {
+    ko: [
+      "자신을 몰아세우면 잠깐은 움직이지만 오래 바뀌지는 못합니다. ‘해야 한다’보다 ‘하고 싶다’에서 출발하는 편이 낫습니다.",
+      "피하려는 감정은 같은 문제를 되풀이하게 합니다. 없애려 하지 말고 잠시 느껴 보면 되풀이가 줄어듭니다.",
+      "큰 결심 하나보다 작고 재미있는 실험 여러 개가 낫습니다. 해 보기만 하면 실패가 아닙니다.",
+      "일과 관계의 많은 문제는 연결이 끊긴 데서 옵니다. 나 자신과의 연결도 여기에 들어갑니다."
+    ],
+    en: [
+      "Being hard on yourself gets you moving for a while, but it does not change you for long. It is better to start from “I want to” than from “I should”.",
+      "The feelings we avoid make the same problems come back. If we stop fighting a feeling and stay with it for a moment, the pattern gets weaker.",
+      "Many small, enjoyable experiments work better than one big resolution. As long as you try them, you have not failed.",
+      "Many problems at work and in relationships come from a lack of connection. That includes the connection with yourself."
+    ],
+    de: [
+      "Wer hart zu sich ist, kommt kurz in Bewegung, ändert sich aber nicht auf Dauer. Besser ist es, mit „Ich will“ statt mit „Ich sollte“ anzufangen.",
+      "Gefühle, die wir meiden, bringen dieselben Probleme immer wieder zurück. Wenn wir ein Gefühl nicht bekämpfen, sondern kurz dabei bleiben, wird das Muster schwächer.",
+      "Viele kleine Experimente, die Spaß machen, sind besser als ein großer Vorsatz. Wer sie ausprobiert, ist nicht gescheitert.",
+      "Viele Probleme bei der Arbeit und in Beziehungen entstehen, weil Verbundenheit fehlt. Dazu gehört auch die Verbindung zu sich selbst."
+    ]
+  },
+  parts: [
+    {
+      at: 125,
+      ko: { h: "새해 결심은 왜 실패하나", p: "허드슨은 이유를 두 가지로 봅니다. 첫째, 결심이 ‘나는 부족하다’는 수치심에서 나옵니다. 그래서 ‘해야 한다’는 말이 되고, 마음은 오히려 버팁니다. 둘째, 뇌에는 실패한 일을 다시 하지 않게 만드는 부위(고삐핵)가 있습니다. 다이어트 중에 케이크를 한 번 먹으면 ‘이제 틀렸다’며 그만두는 것도 이런 작용이라고 그는 설명합니다." },
+      en: { h: "Why New Year’s resolutions fail", p: "Hudson gives two reasons. First, the resolution comes from shame: “I am not good enough.” It turns into “I should”, and part of us resists. Second, the brain has an area called the habenula that stops us repeating things that failed. He says this is why one slice of cake can make a person give up a whole diet." },
+      de: { h: "Warum gute Vorsätze scheitern", p: "Hudson nennt zwei Gründe. Erstens entsteht der Vorsatz aus Scham: „Ich bin nicht gut genug.“ Daraus wird ein „Ich sollte“, und ein Teil von uns wehrt sich. Zweitens hat das Gehirn einen Bereich, die Habenula, der uns davon abhält, Misslungenes zu wiederholen. Deshalb, sagt er, gibt mancher nach einem einzigen Stück Kuchen die ganze Diät auf." }
+    },
+    {
+      at: 431,
+      ko: { h: "우는 법을 다시 배운 사람", p: "허드슨이 어릴 때 울면 부모는 놀리며 사진까지 찍었습니다. 그는 14년 동안 울지 못했습니다. 어른이 된 뒤 산에 올라가 석 달쯤 우는 시늉을 하자 진짜 눈물이 터졌고, 나흘 동안 울고 나서 삶이 달라졌다고 합니다. 감정을 막고 살면 어떻게 되는지를 보여 주는 이야기입니다." },
+      en: { h: "The man who learned to cry again", p: "When Hudson cried as a child, his parents made fun of him and even took a photo. He did not cry for fourteen years. As an adult he went up into the hills and pretended to cry for about three months, until real tears came. He cried for four days and says his life was different afterwards. The story shows what happens when we shut our feelings away." },
+      de: { h: "Der Mann, der wieder weinen lernte", p: "Wenn Hudson als Kind weinte, machten sich seine Eltern über ihn lustig und fotografierten ihn sogar. Vierzehn Jahre lang weinte er nicht. Als Erwachsener ging er in die Berge und tat etwa drei Monate lang so, als würde er weinen, bis echte Tränen kamen. Er weinte vier Tage, und danach, sagt er, war sein Leben anders. Die Geschichte zeigt, was passiert, wenn wir Gefühle wegsperren." }
+    },
+    {
+      at: 641,
+      ko: { h: "‘원한다’ 밑에 있는 진짜 필요", p: "진행자 바틀렛은 젊을 때 월급을 받자마자 900파운드짜리 텔레비전을 사고, 사흘 뒤 먹을 것을 사려고 되팔았습니다. 허드슨이 ‘돈을 모으고 싶은 마음 밑에는 무엇이 필요한가요?’라고 묻자 그는 ‘인정’, 다시 묻자 ‘받아들여지는 느낌이나 연결’이라고 답합니다. 진짜 필요를 알아야 돈 문제도 풀리기 시작한다는 뜻입니다." },
+      en: { h: "The real need under the want", p: "As a young man, the host, Bartlett, bought a £900 television as soon as he was paid, then sold it three days later to buy food. Hudson asks, “What need is behind your wish to save money?” Bartlett says “validation”. Asked again, he says “acceptance or connection”. The point is that the money problem only begins to clear up when you know the real need." },
+      de: { h: "Das echte Bedürfnis hinter dem Wunsch", p: "Als junger Mann kaufte der Gastgeber Bartlett gleich nach der Lohnzahlung einen Fernseher für 900 Pfund und verkaufte ihn drei Tage später, um Essen zu kaufen. Hudson fragt: „Welches Bedürfnis steckt hinter deinem Wunsch zu sparen?“ Bartlett sagt: „Bestätigung“, und auf Nachfrage: „Akzeptanz oder Verbundenheit“. Gemeint ist: Das Geldproblem löst sich erst, wenn man das echte Bedürfnis kennt." }
+    },
+    {
+      at: 857,
+      ko: { h: "황금 알고리즘: 피하면 되돌아온다", p: "이 영상에서 가장 중요한 생각입니다. 어떤 감정을 피하려고 하는 행동이 바로 그 감정을 다시 불러옵니다. 버림받을까 두려워 화를 내거나 매달리면 사람들은 정말로 떠납니다. 부족한 느낌을 비싼 물건으로 덮으면 며칠 뒤 더 부족하게 느낍니다. 허드슨은 이 되풀이를 ‘황금 알고리즘’이라고 부릅니다." },
+      en: { h: "The golden algorithm: what you avoid comes back", p: "This is the key idea of the video. What we do to avoid a feeling brings back that same feeling. If you are afraid of being left and react with anger or by clinging, people really do leave. If you cover a feeling of “not enough” with something expensive, you feel it even more a few days later. Hudson calls this loop the “golden algorithm”." },
+      de: { h: "Der goldene Algorithmus: Was man meidet, kommt zurück", p: "Das ist der wichtigste Gedanke des Videos. Was wir tun, um ein Gefühl zu vermeiden, bringt genau dieses Gefühl zurück. Wer Angst hat, verlassen zu werden, und deshalb wütend wird oder klammert, wird wirklich verlassen. Wer das Gefühl, nicht zu genügen, mit etwas Teurem überdeckt, spürt es ein paar Tage später noch stärker. Hudson nennt diesen Kreislauf den „goldenen Algorithmus“." }
+    },
+    {
+      at: 1208,
+      ko: { h: "피하는 감정을 찾고 느끼는 법", p: "신호는 세 가지입니다. 같은 생각이 맴돌 때, 남을 헐뜯을 때, 나를 부끄러워할 때입니다. 그럴 때는 그 감정이 몸의 어디에 있는지, 어떻게 움직이는지 1분쯤 살펴봅니다. 없애려는 것이 아니라 ‘이건 어떤 느낌이지?’ 하고 바라보는 것입니다. 운동할 때의 뻐근함처럼, 익숙해지면 생각보다 괜찮다고 합니다." },
+      en: { h: "How to find and feel an avoided emotion", p: "There are three signs: your thoughts go round in circles, you judge someone else, or you shame yourself. When that happens, look for the feeling in your body for about a minute. Where is it? How does it move? You are not trying to get rid of it, only asking, “What is this like?” Like sore muscles after exercise, he says, it turns out to be less bad than you feared." },
+      de: { h: "Wie man ein gemiedenes Gefühl findet und spürt", p: "Es gibt drei Zeichen: Die Gedanken drehen sich im Kreis, man verurteilt jemanden, oder man schämt sich für sich selbst. Dann sucht man das Gefühl etwa eine Minute lang im Körper. Wo sitzt es? Wie bewegt es sich? Man will es nicht loswerden, sondern nur fragen: „Wie fühlt sich das an?“ Wie beim Muskelbrennen im Training, sagt er, ist es weniger schlimm als befürchtet." }
+    },
+    {
+      at: 1376,
+      ko: { h: "좋은 결정은 감정에서 나온다", p: "허드슨은 뇌에서 감정을 맡은 부분을 다친 사람들의 예를 듭니다. 지능은 그대로였지만 간단한 일도 결정하지 못했다고 합니다. 우리는 논리로 정한다고 믿지만, 사실은 ‘어떤 기분이 될까’를 따진다는 것입니다. 실패한 기분을 견디지 못하면 실패할 수 있는 선택은 아예 고르지 못합니다. 감정을 견딜 수 있으면 고를 수 있는 길이 늘어납니다." },
+      en: { h: "Good decisions need feelings", p: "Hudson describes people with damage to the emotional part of the brain. Their intelligence stayed the same, he says, but they could hardly decide even simple things. We think we choose by logic, but we are really asking, “How will this make me feel?” If you cannot bear to feel like a failure, you cannot choose anything that might fail. If you can bear the feeling, you have more options." },
+      de: { h: "Gute Entscheidungen brauchen Gefühle", p: "Hudson erzählt von Menschen, bei denen der Gefühlsbereich des Gehirns verletzt war. Ihre Intelligenz blieb gleich, sagt er, aber sie konnten selbst Einfaches kaum entscheiden. Wir glauben, logisch zu wählen, fragen aber eigentlich: „Wie werde ich mich damit fühlen?“ Wer das Gefühl des Scheiterns nicht erträgt, kann nichts wählen, was scheitern könnte. Wer es erträgt, hat mehr Möglichkeiten." }
+    },
+    {
+      at: 1578,
+      ko: { h: "감정은 조절하는 것이 아니라 흐르게 하는 것", p: "바틀렛의 새해 결심은 ‘일과 삶과 관계에서 감정을 통제하기’였습니다. 허드슨은 그 결심은 안 된다고 웃으며 말합니다. 감정은 생각처럼 멈추라고 해서 멈추지 않기 때문입니다. 그는 감정을 호스 속의 물에 비유합니다. 호스를 꺾으면 화가 비꼬는 말이나 폭발로 새어 나옵니다. 막지 않으면 같은 화가 ‘그건 안 됩니다’라는 분명한 말이 됩니다." },
+      en: { h: "Don’t control emotions, let them flow", p: "Bartlett’s resolution was to gain emotional control in business, life and relationships. Hudson laughs and says it will not work, because you cannot switch feelings off, just as you cannot stop thinking on command. He compares emotion to water in a hose. If you bend the hose, anger comes out as sarcasm or an explosion. If you leave it open, the same anger becomes a clear “No, we are not doing that.”" },
+      de: { h: "Gefühle nicht kontrollieren, sondern fließen lassen", p: "Bartletts Vorsatz lautete, seine Gefühle im Beruf, im Leben und in Beziehungen zu kontrollieren. Hudson lacht und sagt, das werde nicht klappen, denn Gefühle lassen sich ebenso wenig abstellen wie Gedanken. Er vergleicht sie mit Wasser in einem Schlauch. Knickt man ihn, kommt Wut als Spott oder Explosion heraus. Bleibt er offen, wird aus derselben Wut ein klares „Nein, das machen wir nicht.“" }
+    },
+    {
+      at: 1987,
+      ko: { h: "VIEW: 연결을 만드는 네 가지 태도", p: "허드슨이 쓰는 네 낱말의 첫 글자입니다. V(Vulnerability)는 조금 겁나는 말도 솔직하게 하기, I(Impartiality)는 결과를 정해 놓지 않기, E(Empathy)는 감정을 고치려 들지 않고 곁에 있기, W(Wonder)는 답을 찾기보다 신기해하며 보기입니다. 내 감정을 대할 때도, 남과 이야기할 때도 씁니다. 문제가 생기면 ‘더 연결되려면 어떻게 할까?’라고 물어보라고 권합니다." },
+      en: { h: "VIEW: four attitudes that create connection", p: "VIEW is made from four words. Vulnerability: say something honest even if it is a little scary. Impartiality: do not push for a certain result. Empathy: stay with a feeling instead of fixing it. Wonder: look with interest without needing an answer. It works with your own feelings and with other people. When there is a problem, he suggests asking, “What would I do if I wanted more connection?”" },
+      de: { h: "VIEW: vier Haltungen, die verbinden", p: "VIEW besteht aus den Anfangsbuchstaben von vier englischen Wörtern. Vulnerability: etwas Ehrliches sagen, auch wenn es ein wenig Angst macht. Impartiality: kein bestimmtes Ergebnis erzwingen. Empathy: bei einem Gefühl bleiben, statt es zu reparieren. Wonder: staunend hinschauen, ohne eine Antwort zu brauchen. Das gilt für eigene Gefühle und für andere Menschen. Bei Problemen rät er zu der Frage: „Was würde ich tun, wenn ich mehr Verbundenheit wollte?“" }
+    },
+    {
+      at: 2304,
+      ko: { h: "더러운 연료와 깨끗한 연료", p: "‘넌 왜 그 모양이야’ 같은 자기 비난은 더러운 연료입니다. 차는 달리지만 엔진이 상합니다. 하고 싶은 마음, 호기심, 삶의 목적은 깨끗한 연료입니다. 자신을 몰아붙여 성공한 창업자들이 회사를 판 뒤 우울해지는 일이 많다고 합니다. 이기고 싶은 마음 자체는 나쁘지 않습니다. 무엇으로 달리느냐가 문제입니다." },
+      en: { h: "Dirty fuel and clean fuel", p: "Attacking yourself with “What’s wrong with you?” is dirty fuel. The car moves, but the engine is damaged. Wanting something, being curious and having a purpose are clean fuel. Hudson says many founders who pushed themselves this way become depressed after selling their company. Wanting to win is not bad in itself. What matters is the fuel you run on." },
+      de: { h: "Schmutziger und sauberer Treibstoff", p: "Sich mit „Was stimmt nicht mit dir?“ anzutreiben, ist schmutziger Treibstoff. Das Auto fährt, aber der Motor leidet. Lust auf etwas, Neugier und ein Sinn sind sauberer Treibstoff. Hudson sagt, viele Gründer, die sich so antrieben, würden nach dem Verkauf ihrer Firma depressiv. Gewinnen zu wollen ist nicht schlecht. Entscheidend ist, womit man fährt." }
+    },
+    {
+      at: 2737,
+      ko: { h: "머릿속 비난에 대답하는 법", p: "비난하는 목소리를 없애려 해도, 긍정적인 말로 덮어도 잘 되지 않는다고 합니다. 그 대신 대답을 여러 가지로 바꿔 봅니다. 며칠은 ‘아야’, 며칠은 ‘무섭구나, 내가 옆에 있어’라고 해 보는 것입니다. 이 목소리는 남에게 비난받기 전에 나를 지키려고 생겼습니다. 하지만 그 일을 아주 못합니다. 다르게 대하면 점점 느려지고 조용해집니다." },
+      en: { h: "How to answer the critic in your head", p: "Trying to silence the voice does not work, he says, and neither does covering it with positive words. Instead, try different answers. For a few days say “Ouch”. For a few days say “I see you are scared, and I’m here.” The voice began as protection: it criticises you before others can. It is just very bad at the job. When you treat it differently, it slows down and gets quieter." },
+      de: { h: "Wie man dem Kritiker im Kopf antwortet", p: "Die Stimme zum Schweigen zu bringen, klappt nicht, sagt er, und sie mit positiven Sätzen zu überdecken auch nicht. Besser probiert man verschiedene Antworten aus. Ein paar Tage sagt man „Aua“, ein paar Tage „Ich sehe, dass du Angst hast, und ich bin da.“ Die Stimme entstand als Schutz: Sie kritisiert uns, bevor es andere tun. Nur macht sie das sehr schlecht. Behandelt man sie anders, wird sie langsamer und leiser." }
+    },
+    {
+      at: 3123,
+      ko: { h: "사랑에는 경계가 필요하다", p: "바틀렛은 어릴 때 또래와 같은 옷을 입고 같은 음악을 들었지만, 진짜 친구는 남지 않았습니다. 가면을 쓰면 아무도 나를 알 수 없기 때문입니다. 허드슨은 싫은데도 ‘그래’라고 하면 사랑이 가짜가 된다고 말합니다. 좋은 부모가 안 되는 일은 안 된다고 하듯, 거절할 수 있어야 사랑도 진짜입니다." },
+      en: { h: "Love needs boundaries", p: "As a boy, Bartlett wore the same clothes and heard the same music as the others, but no real friends remained. Behind a mask, nobody can know you. Hudson says that if you say “yes” when you mean “no”, the love becomes fake. Good parents say no when they have to. In the same way, love is only real if you are able to refuse." },
+      de: { h: "Liebe braucht Grenzen", p: "Als Junge trug Bartlett dieselbe Kleidung und hörte dieselbe Musik wie die anderen, doch echte Freunde blieben nicht. Hinter einer Maske kann einen niemand kennen. Hudson sagt: Wer Ja sagt und Nein meint, macht die Liebe unecht. Gute Eltern sagen Nein, wenn es nötig ist. Ebenso ist Liebe nur echt, wenn man auch ablehnen kann." }
+    },
+    {
+      at: 3379,
+      ko: { h: "오래가는 부부, 잘되는 회사", p: "허드슨이 20년 넘게 산 부부들에게 비결을 묻자 절반이 ‘그래, 여보’라고 답했습니다. 그는 나쁜 조언이라고 봅니다. 참기만 하면 원망이 쌓이기 때문입니다. 대신 상대의 요구 밑에 있는 필요를 묻습니다. 도저히 풀리지 않으면 헤어졌다고 생각하고 먼저 슬퍼한 뒤, 어떤 관계를 원하는지 다시 이야기합니다. 회사도 어려운 대화를 빨리 하고 빨리 풀수록 강합니다." },
+      en: { h: "Lasting marriages and strong companies", p: "Hudson asked couples married for over twenty years for their secret. Half answered, “Yes, dear.” He thinks this is bad advice, because giving in again and again builds resentment. Instead, ask about the need behind the request. When he and his wife are truly stuck, they grieve as if the relationship were over and then talk about what they want now. Companies, too, are strong when they have hard conversations quickly and settle them quickly." },
+      de: { h: "Ehen, die halten, und starke Firmen", p: "Hudson fragte Paare, die über zwanzig Jahre verheiratet waren, nach ihrem Geheimnis. Die Hälfte sagte: „Ja, Schatz.“ Er hält das für einen schlechten Rat, denn ständiges Nachgeben erzeugt Groll. Besser fragt man nach dem Bedürfnis hinter der Bitte. Wenn er und seine Frau völlig feststecken, trauern sie, als wäre die Beziehung vorbei, und sprechen dann darüber, was sie jetzt wollen. Auch Firmen sind stark, wenn sie schwierige Gespräche schnell führen und schnell klären." }
+    },
+    {
+      at: 4176,
+      ko: { h: "실험하는 순서", p: "먼저 불편하거나 궁금한 점을 하나 고릅니다. 그다음 평소와 다른 행동을 정합니다. 아주 단순하고, 실패해도 잃을 것이 적고, 기간이 정해져 있어야 합니다. 재미있게 하되 불편한 순간을 피하지 않고, 끝나면 돌아봅니다. 허드슨은 일주일 동안 즐거운 일만 하기로 했다가, 쓰레기 버리기를 즐기는 법까지 찾게 됐습니다. 그는 ‘즐거움이 곧 효율’이라고 말합니다." },
+      en: { h: "How to run an experiment", p: "First pick one thing that hurts or makes you curious. Then choose something different to do. It should be very simple, cost little if it goes wrong, and have an end date. Make it fun, stay with the uncomfortable moment, and look back afterwards. Hudson once decided to do only what he enjoyed for a week, and ended up finding a way to enjoy taking out the trash. “Enjoyment is efficiency,” he says." },
+      de: { h: "So führt man ein Experiment durch", p: "Zuerst wählt man etwas, das schmerzt oder neugierig macht. Dann überlegt man, was man anders machen will. Es soll sehr einfach sein, bei einem Fehlschlag wenig kosten und ein Enddatum haben. Es darf Spaß machen, unangenehme Momente hält man aus, und am Ende blickt man zurück. Hudson wollte einmal eine Woche lang nur tun, was ihm Freude macht, und fand so sogar einen Weg, gern den Müll hinauszubringen. Für ihn ist Freude ein Maß für Effizienz." }
+    },
+    {
+      at: 4759,
+      ko: { h: "거절 50번 받기 내기", p: "화랑에서 거절만 당하던 미용사에게 허드슨은 석 달 안에 거절 50번을 받아 오면 2,000달러를 주겠다고 했습니다. 스무 번쯤 거절당했을 때 화랑 한 곳이 그림을 받아 주었고, 곧 세 곳이 되었습니다. 거절이 ‘실패’에서 ‘점수’로 바뀌자 계속할 수 있었던 것입니다. 작가 스티븐 킹도 거절 편지를 벽의 못에 꽂아 모으며 계속 썼습니다." },
+      en: { h: "The bet: fifty rejections", p: "Galleries kept rejecting the paintings of Hudson’s hairdresser. Hudson offered him $2,000 for fifty rejections in three months. After about twenty, one gallery said yes, and soon there were three. Rejection had changed from a failure into a point scored, so he could keep going. The writer Stephen King also collected his rejection letters on a nail in the wall and went on writing." },
+      de: { h: "Die Wette: fünfzig Absagen", p: "Die Bilder von Hudsons Friseur wurden von Galerien immer wieder abgelehnt. Hudson bot ihm 2.000 Dollar für fünfzig Absagen in drei Monaten. Nach etwa zwanzig sagte eine Galerie zu, bald waren es drei. Aus der Absage als Niederlage war ein Punktgewinn geworden, und so konnte er weitermachen. Auch der Schriftsteller Stephen King sammelte seine Absagen an einem Nagel in der Wand und schrieb weiter." }
+    },
+    {
+      at: 5102,
+      ko: { h: "바꾸면 좋은 일곱 가지", p: "완벽함 대신 연결, 관리 대신 즐거움, 자기 계발 대신 나답게 살기, ‘해야 한다’ 대신 ‘하고 싶다’, 머리로 풀기 대신 느끼기, 힘 대신 내면의 당당함, 방어 대신 사랑입니다. 남에게서 얻은 힘은 빼앗길 수 있지만, ‘결과가 어떻든 나는 내가 되고 싶은 사람으로 살겠다’는 마음은 빼앗기지 않는다고 설명합니다." },
+      en: { h: "Seven helpful swaps", p: "Connection instead of perfection. Enjoyment instead of managing yourself. Authenticity instead of self-improvement. “I want” instead of “I should”. Feeling it instead of figuring it out. Empowerment instead of power. Love instead of defence. Power can be taken away from you, he explains. Nobody can take away the decision to be the person you want to be, whatever happens." },
+      de: { h: "Sieben hilfreiche Wechsel", p: "Verbundenheit statt Perfektion. Freude statt Selbstverwaltung. Echtheit statt Selbstoptimierung. „Ich will“ statt „Ich sollte“. Fühlen statt Grübeln. Innere Stärke statt Macht. Liebe statt Abwehr. Macht kann einem genommen werden, erklärt er. Die Entscheidung, der Mensch zu sein, der man sein will, egal was passiert, kann einem niemand nehmen." }
+    },
+    {
+      at: 5657,
+      ko: { h: "혼자 다 하는 사람과 스트레스", p: "어릴 때 돌봄을 받지 못해 일찍 자립한 사람은 부탁을 잘 못합니다. 원하는 것을 분명히 말하지 않고는 ‘나 말고는 할 사람이 없다’고 느낍니다. 창업자에게 흔하다고 합니다. 허드슨은 스트레스가 오는 곳도 나눕니다. 머리에서는 자기 비난, 가슴에서는 막힌 감정, 배(신경계)에서는 안전하지 않다는 느낌이고, 여기에 외로움이 더해집니다. 바뀌려면 세 곳을 모두 돌봐야 합니다." },
+      en: { h: "People who do it all alone, and stress", p: "People who were not cared for as children learn early to rely on themselves, and they find it hard to ask for help. They do not say clearly what they want and then feel, “Nobody does it but me.” Hudson says this is common among founders. He also names the sources of stress: self-criticism in the head, blocked feelings in the heart, and a lack of safety in the gut, meaning the nervous system. Loneliness adds to it. To change, you need to look after all three." },
+      de: { h: "Menschen, die alles allein machen, und Stress", p: "Wer als Kind nicht umsorgt wurde, verlässt sich früh auf sich selbst und bittet ungern um Hilfe. Solche Menschen sagen nicht klar, was sie wollen, und denken dann: „Außer mir macht es keiner.“ Laut Hudson ist das bei Gründern häufig. Er nennt auch die Quellen von Stress: Selbstkritik im Kopf, blockierte Gefühle im Herzen und fehlende Sicherheit im Bauch, also im Nervensystem. Einsamkeit kommt hinzu. Wer sich ändern will, muss sich um alle drei kümmern." }
+    },
+    {
+      at: 6209,
+      ko: { h: "AI가 두려울 때, 그리고 마무리", p: "허드슨은 AI의 앞날을 제대로 맞힌 사람을 보지 못했다고 합니다. 큰 변화 앞에서는 두려움을 느끼고, 직접 써 보며 행동하고, 사라질 것을 슬퍼하는 세 단계가 필요합니다. 걱정만 하면 제자리를 맴돕니다. 또 회사의 문제는 집에서, 그리고 자신과의 관계에서 겪는 문제와 닮았다고 말합니다. 끝에는 아내가 쓴 편지를 읽으며 눈물을 흘립니다. 우는 법을 다시 배웠다는 앞의 이야기와 이어지는 장면입니다." },
+      en: { h: "Fear of AI, and the ending", p: "Hudson says he has not seen anyone predict AI successfully. When a big change comes, we need three things: feel the fear, act by trying things out, and grieve for what will be lost. If we only worry, we go round in circles. He adds that problems at work often look like the problems we have at home and with ourselves. At the end he reads a letter from his wife and cries, which links back to the story of how he learned to cry again." },
+      de: { h: "Angst vor KI und der Schluss", p: "Hudson sagt, er habe noch niemanden gesehen, der die KI richtig vorhergesagt hat. Bei einem großen Wandel braucht es drei Dinge: die Angst spüren, durch Ausprobieren handeln und um das trauern, was verloren geht. Wer sich nur sorgt, dreht sich im Kreis. Außerdem ähneln Probleme in der Firma oft denen zu Hause und mit sich selbst. Am Ende liest er einen Brief seiner Frau und weint. Das knüpft an die Geschichte an, wie er wieder weinen lernte." }
+    }
+  ]
+};

@@ -30,6 +30,13 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
         assert.ok(q.answer >= 0 && q.answer < 4 && q.paragraph < a.body.en.length);
       }
     }
+    if (a.summary) {
+      for (const l of LANGS) {
+        assert.equal(a.summary.gist[l].length, a.summary.gist.en.length, `${l} 한눈에 보기`);
+        for (const p of a.summary.parts) assert.ok(p[l].h && p[l].p, `${l} 요약 ${p.at}`);
+      }
+      a.summary.parts.forEach((p, i, all) => assert.ok(i === 0 || p.at > all[i - 1].at, "요약 시각 순서"));
+    }
     const ko = a.body.ko.join("").length;
     assert.ok(ko >= meta.minutes * 500 && ko <= meta.minutes * 870, `${meta.minutes}분 글인데 한국어 ${ko}자`);
     for (const w of a.words) {

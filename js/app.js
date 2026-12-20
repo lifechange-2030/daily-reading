@@ -204,7 +204,21 @@
         ` · ${a.source.publisher} · ${a.source.date}. ${t().sourceNote}`),
       s.running ? dock(m) : null,
       s.running ? null : quiz(a, body),
+      a.summary ? summary(a) : null,
       el("section", {}, el("h2", {}, t().wordsIn), wordList(a)))];
+  }
+
+  function summary(a) {
+    const clock = (s) => (s >= 3600 ? Math.floor(s / 3600) + ":" : "") + Core.formatTime(s % 3600);
+    return el("section", { id: "summary" }, el("h2", {}, t().summary),
+      el("p", { className: "meta" }, t().summaryNote),
+      el("h3", {}, t().gist),
+      el("ul", {}, ...a.summary.gist[lang].map((x) => el("li", {}, x))),
+      el("h3", {}, t().flow),
+      ...a.summary.parts.map((p) => el("div", { className: "part" },
+        el("a", { href: `${a.source.url}&t=${p.at}s`, target: "_blank", rel: "noopener", "aria-label": t().watchFrom(clock(p.at)) }, clock(p.at)),
+        el("h4", {}, p[lang].h),
+        el("p", {}, p[lang].p))));
   }
 
   function dock(m) {
