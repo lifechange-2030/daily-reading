@@ -1,0 +1,20 @@
+<!-- AI 투자 글 표지: 가느다란 동전 기둥 위에 올라선 데이터센터 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2440"/><stop offset="1" stop-color="#5a4a6b"/></linearGradient>
+  </defs>
+  <rect width="640" height="460" fill="url(#n)"/>
+  <rect y="410" width="640" height="50" fill="#141a2c"/>
+  <g fill="#33415f" stroke="#0f1526" stroke-width="5">
+    <path d="M130 70h110v160H130zM265 40h110v190H265zM400 70h110v160H400z"/>
+  </g>
+  <g stroke="#7fd4e0" stroke-width="6" stroke-linecap="round">
+    <path d="M150 100h50M150 130h50M150 160h50M150 190h50M285 72h50M285 102h50M285 132h50M285 162h50M285 192h50M420 100h50M420 130h50M420 160h50M420 190h50"/>
+  </g>
+  <g fill="#f2a65a"><circle cx="222" cy="100" r="5"/><circle cx="222" cy="160" r="5"/><circle cx="357" cy="102" r="5"/><circle cx="357" cy="192" r="5"/><circle cx="492" cy="130" r="5"/></g>
+  <path d="M105 230h430v20H105z" fill="#8793ad"/>
+  <g fill="#e8b94f" stroke="#8a6420" stroke-width="3">
+    <path d="M150 250h64v20h-64zM154 270h64v20h-64zM147 290h64v20h-64zM152 310h64v20h-64zM149 330h64v20h-64zM155 350h64v20h-64zM150 370h64v20h-64zM152 390h64v20h-64z"/>
+    <path d="M426 250h64v20h-64zM432 270h64v20h-64zM440 290h64v20h-64zM434 310h64v20h-64zM424 330h64v20h-64zM416 350h64v20h-64zM424 370h64v20h-64zM430 390h64v20h-64z"/>
+  </g>
+</svg>

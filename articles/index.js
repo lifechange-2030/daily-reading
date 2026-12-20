@@ -1,6 +1,28 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261220-make-your-own-luck",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "운은 정말 우연일까? 스탠퍼드에서 가르치는 운 만드는 법",
+      en: "Is luck really chance? How to make more of your own",
+      de: "Ist Glück wirklich Zufall? Wie man mehr davon schafft"
+    }
+  },
+  {
+    id: "20261220-ai-boom-borrowed-money",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "AI 투자 붐은 무너질까? 남의 돈으로 짓는 미래",
+      en: "Will the AI boom collapse? A future built with other people’s money",
+      de: "Bricht der KI-Boom zusammen? Eine Zukunft, gebaut mit fremdem Geld"
+    }
+  },
+  {
     id: "20261220-change-without-shame",
     date: "2026-12-20",
     minutes: 10,

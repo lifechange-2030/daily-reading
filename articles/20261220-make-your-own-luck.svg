@@ -1,0 +1,20 @@
+<!-- 운 만들기 글 표지: 바람을 받아 수평선으로 나아가는 돛단배 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5f73"/><stop offset="1" stop-color="#f3c58b"/></linearGradient>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f7e"/><stop offset="1" stop-color="#0f2c38"/></linearGradient>
+  </defs>
+  <rect width="640" height="310" fill="url(#s)"/>
+  <circle cx="500" cy="262" r="46" fill="#fff0cf"/>
+  <rect y="300" width="640" height="160" fill="url(#o)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round">
+    <path d="M30 110h130c36 0 36-44 6-44M60 150h170M20 190h110c30 0 30 36 4 36"/>
+  </g>
+  <path d="M318 70v258" stroke="#4a3524" stroke-width="8"/>
+  <path d="M328 78c96 54 124 140 112 222H328z" fill="#fff6e4"/>
+  <path d="M308 112c-60 60-78 126-76 188h76z" fill="#e2763f"/>
+  <path d="M206 322h260c-16 44-40 60-70 60H272c-32 0-54-20-66-60z" fill="#7a3f24"/>
+  <g fill="none" stroke="#bfe0df" stroke-opacity=".5" stroke-width="5" stroke-linecap="round">
+    <path d="M40 372q30-16 60 0t60 0M420 410q30-16 60 0t60 0M150 424q30-16 60 0t60 0"/>
+  </g>
+</svg>
