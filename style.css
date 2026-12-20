@@ -73,6 +73,7 @@ section + section, .stats + section { margin-top: 40px; }
 .tiles img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .tiles div { padding: 14px 16px 18px; }
 .tiles strong { display: block; font: 400 20px/1.4 var(--book); text-wrap: balance; }
+.tiles small { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 .tiles span { font-size: 13px; font-weight: 700; color: var(--green); }
 
 /* 글 읽기 */

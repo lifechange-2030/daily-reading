@@ -148,12 +148,12 @@
     };
     const tile = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },
       cover(m),
-      el("div", {}, el("strong", {}, m.title[lang]), el("span", {}, metaLine(m)))));
+      el("div", {}, el("strong", {}, m.title[lang]), m.published ? el("small", {}, t().published(m.published)) : null, el("span", {}, metaLine(m)))));
     return [
       el("h1", {}, t().heading),
       el("div", { className: "cards" },
-        card("", "page", INDEX.find((m) => m.minutes < 10)),
-        card("two", "book", INDEX.find((m) => m.minutes >= 10))),
+        card("", "page", INDEX[0]),
+        card("two", "book", INDEX[1])),
       el("section", { style: "margin-top: 40px" },
         el("div", { className: "tabs" }, tab(null, t().all), ...fields.map((f) => tab(f.en, f[lang]))),
         el("ul", { className: "tiles" }, ...INDEX.filter((m) => !field || m.field.en === field).map(tile)))
@@ -204,7 +204,7 @@
     return [el("article", { className: "read" },
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), `${t().minutes(m.minutes)} · ${m.date}` + (isDone(id) ? " · " + t().done : "")),
       el("h1", {}, m.title[lang]),
-      el("p", { className: "meta" }, a.source.publisher),
+      el("p", { className: "meta" }, a.source.publisher + (m.published ? " · " + t().published(m.published) : "")),
       body,
       el("p", { className: "source meta" }, t().source + ": ",
         el("a", { href: a.source.url, target: "_blank", rel: "noopener" }, a.source.title),
@@ -313,7 +313,7 @@
       el("h1", {}, uid ? t().hello(uid) : t().me),
       el("div", { className: "stats" },
         stat(t().streak, Core.streak(dates, new Date())),
-        stat(t().count, dates.length),
+        stat(t().count, done.length),
         stat(t().accuracy, quizzes.length ? Math.round((sum("score") / sum("total")) * 100) + "%" : "–")),
       el("section", {}, el("h2", {}, t().history),
         done.length ? el("ul", { className: "list" }, ...done.map(line)) : el("p", {}, t().historyEmpty)),

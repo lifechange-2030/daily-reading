@@ -45,6 +45,7 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
     }
     assert.match(a.source.url, /^https:\/\//);
     if (a.source.url.includes("youtube.com")) assert.equal(meta.video, new URL(a.source.url).searchParams.get("v"), "썸네일 영상 번호");
+    if (meta.video) assert.equal(meta.published, a.source.date, "유튜브 공개 날짜");
   });
 }
 
