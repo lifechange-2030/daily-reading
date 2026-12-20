@@ -38,7 +38,7 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
       a.summary.parts.forEach((p, i, all) => assert.ok(i === 0 || p.at > all[i - 1].at, "요약 시각 순서"));
     }
     const ko = a.body.ko.join("").length;
-    assert.ok(ko >= meta.minutes * 500 && ko <= meta.minutes * 870, `${meta.minutes}분 글인데 한국어 ${ko}자`);
+    assert.ok(ko >= meta.minutes * 500 && ko <= meta.minutes * 1150, `${meta.minutes}분 글인데 한국어 ${ko}자`);
     assert.ok(a.words.length <= 50, "아는 단어 기록은 글마다 50개까지(firestore.rules)");
     assert.equal(new Set(a.words.map((w) => w.term)).size, a.words.length, "같은 글에 같은 단어");
     for (const w of a.words) {

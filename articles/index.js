@@ -5,7 +5,7 @@ window.ARTICLE_INDEX = [
     video: "ll9x3zY9qZY",
     published: "2024-04-28",
     date: "2026-12-21",
-    minutes: 10,
+    minutes: 15,
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "시험지를 멧돼지로 읽는 몸, 그냥 있는 연습",
