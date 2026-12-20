@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261221-just-being",
+    video: "ll9x3zY9qZY",
+    published: "2024-04-28",
+    date: "2026-12-21",
+    minutes: 10,
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "시험지를 멧돼지로 읽는 몸, 그냥 있는 연습",
+      en: "When Your Body Mistakes an Exam for a Wild Boar",
+      de: "Wenn der Körper die Prüfung für ein Wildschwein hält"
+    }
+  },
+  {
     id: "20261220-thirty-years-before",
     video: "0t_DD5568RA",
     published: "2026-02-05",

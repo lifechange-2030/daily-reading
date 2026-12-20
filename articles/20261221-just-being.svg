@@ -1,0 +1,19 @@
+<!-- 그냥 있기 글 표지: 조용히 앉은 사람과 벽에 멧돼지로 비친 그림자 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9dcc3"/>
+  <path d="M0 365h640v95H0z" fill="#b98d62"/>
+  <g fill="#8d8a86">
+    <path d="M300 365c-12-60-6-128 42-160 46-32 112-36 158-12 26 4 48 22 62 46l48 36c10 8 8 22-4 26l-44 8c-10 22-24 36-42 42l4 14h-34l-6-20h-78l-8 20z"/>
+    <path d="M488 200l22-44 26 58zM350 206l10-26 14 18 12-28 14 22 14-28 14 24 16-26 12 26 16-20 8 28z"/>
+  </g>
+  <path d="M590 303q16-8 14-28" fill="none" stroke="#e9dcc3" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="538" cy="246" r="5" fill="#e9dcc3"/>
+  <ellipse cx="180" cy="402" rx="122" ry="18" fill="#7d4f3a"/>
+  <path d="M84 386c10-34 48-44 96-44s86 10 96 44c2 12-10 16-24 16H108c-14 0-26-4-24-16z" fill="#2f5d62"/>
+  <path d="M134 354c-6-52 4-98 46-98s52 46 46 98z" fill="#3f7b80"/>
+  <path d="M138 290c-18 30-30 56-26 84M222 290c18 30 30 56 26 84" fill="none" stroke="#3f7b80" stroke-width="20" stroke-linecap="round"/>
+  <path d="M168 232h24v30h-24z" fill="#d9a47c"/>
+  <circle cx="180" cy="206" r="36" fill="#e6b48c"/>
+  <path d="M144 206c-4-30 14-46 36-46s40 16 36 46c-8-14-20-20-36-20s-28 6-36 20z" fill="#3a2f2a"/>
+  <g fill="none" stroke="#3a2f2a" stroke-width="3" stroke-linecap="round"><path d="M160 209q6 5 12 0M188 209q6 5 12 0M173 225q7 4 14 0"/></g>
+</svg>
