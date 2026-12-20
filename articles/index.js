@@ -2,6 +2,7 @@
 window.ARTICLE_INDEX = [
   {
     id: "20261220-make-your-own-luck",
+    video: "9UfsMYCzwuQ",
     date: "2026-12-20",
     minutes: 10,
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
@@ -13,6 +14,7 @@ window.ARTICLE_INDEX = [
   },
   {
     id: "20261220-ai-boom-borrowed-money",
+    video: "H09zz0PMOIQ",
     date: "2026-12-20",
     minutes: 10,
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
@@ -24,6 +26,7 @@ window.ARTICLE_INDEX = [
   },
   {
     id: "20261220-change-without-shame",
+    video: "mdYvVIWqg_8",
     date: "2026-12-20",
     minutes: 10,
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
@@ -35,6 +38,7 @@ window.ARTICLE_INDEX = [
   },
   {
     id: "20261220-golden-algorithm",
+    video: "mdYvVIWqg_8",
     date: "2026-12-20",
     minutes: 3,
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },

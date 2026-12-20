@@ -139,8 +139,15 @@
     const tab = (value, label) => el("button", {
       type: "button", "aria-pressed": String(field === value), onclick: () => { field = value; draw(); }
     }, label);
+    // 유튜브 글은 영상 썸네일, 나머지 글이나 썸네일을 못 받은 때는 직접 그린 표지
+    const cover = (m) => {
+      const drawn = "articles/" + m.id + ".svg";
+      const img = el("img", { src: m.video ? `https://i.ytimg.com/vi/${m.video}/hq720.jpg` : drawn, alt: "" });
+      if (m.video) img.addEventListener("error", () => { img.src = drawn; }, { once: true });
+      return img;
+    };
     const tile = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },
-      el("img", { src: "articles/" + m.id + ".svg", alt: "" }),
+      cover(m),
       el("div", {}, el("strong", {}, m.title[lang]), el("span", {}, metaLine(m)))));
     return [
       el("h1", {}, t().heading),
