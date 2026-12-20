@@ -1,0 +1,14 @@
+<!-- 쓰러지지 말자 글 표지: 조명 아래 똑바로 선 사람과 이미 쓰러지고 있는 그림자 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#2b2f4a"/>
+  <path d="M0 0h90q-10 180-50 340H0zM640 0h-90q10 180 50 340h40z" fill="#8c3b45"/>
+  <path d="M215 0h70l150 345H130z" fill="#f4d58a" opacity=".28"/>
+  <path d="M0 340h640v120H0z" fill="#b98a5e"/>
+  <ellipse cx="282" cy="372" rx="165" ry="30" fill="#f4d58a" opacity=".6"/>
+  <g fill="#2b2f4a" opacity=".6"><path d="M284 364q70-18 124 14l-12 26q-56-26-110-26z"/><path d="M400 380l48 14-12 30-50-22z"/><circle cx="462" cy="418" r="19"/><path d="M396 396l-20 42" stroke="#2b2f4a" stroke-width="11" stroke-linecap="round"/></g>
+  <path d="M262 272h44l-4 98h-14l-4-76-4 76h-14z" fill="#22263b"/>
+  <path d="M256 186q28-16 56 0l-4 92h-48z" fill="#d9664f"/>
+  <path d="M259 194l-14 72M309 194l14 72" stroke="#d9664f" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="284" cy="151" r="22" fill="#f0c7a4"/>
+  <path d="M260 158q-4-34 24-34t24 34q-8-18-24-18t-24 18z" fill="#4a2f2a"/>
+</svg>

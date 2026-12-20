@@ -1,0 +1,12 @@
+<!-- 뇌 건강 조언 글 표지: 증거의 계단을 올라가는 작은 뇌 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#2f5d62"/>
+  <circle cx="530" cy="92" r="44" fill="#f4d58a"/>
+  <path d="M0 400h160v-60h130v-60h130v-60h130v-60h90v300H0z" fill="#e8dcc4"/>
+  <path d="M160 340h130v14H160zM290 280h130v14H290zM420 220h130v14H420zM550 160h90v14h-90zM0 400h160v14H0z" fill="#c9b48c"/>
+  <g stroke="#1d2a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M205 262l-8 38-22 36h18M240 262l30 22 32-8v0M302 276h14"/>
+  </g>
+  <path d="M160 226c-18-26 0-58 28-56 8-26 46-32 62-12 28-8 52 16 44 42 16 20 4 50-22 50-10 18-38 22-52 8-24 10-54-4-60-32z" fill="#e8998d"/>
+  <path d="M188 170c4 16 16 22 30 18M250 158c-8 14-4 28 10 34M294 200c-16-4-28 4-30 18M160 226c14 4 28-2 32-16M220 258c-2-16 6-26 20-28M212 216c8-8 20-8 26 0" fill="none" stroke="#b5635a" stroke-width="6" stroke-linecap="round"/>
+</svg>

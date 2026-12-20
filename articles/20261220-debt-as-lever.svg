@@ -1,0 +1,15 @@
+<!-- 빚이라는 지렛대 글 표지: 동전 하나로 집을 들어 올린 지렛대 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9d9bd"/>
+  <circle cx="120" cy="100" r="40" fill="#e08a4f"/>
+  <path d="M0 372h640v88H0z" fill="#3f5f5a"/>
+  <path d="M252 372l38-74 38 74z" fill="#22333b"/>
+  <path d="M60 361L560 226" stroke="#22333b" stroke-width="14" stroke-linecap="round"/>
+  <g transform="rotate(-15.1 90 340)"><rect x="70" y="322" width="62" height="13" rx="6" fill="#b98a2f"/><rect x="70" y="308" width="62" height="13" rx="6" fill="#d9a941"/></g>
+  <g transform="translate(476 241) rotate(-15.1)">
+    <path d="M-68-120h136V0H-68z" fill="#f7f1e5"/>
+    <path d="M-84-118L0-178l84 60z" fill="#a8453a"/>
+    <path d="M-50-100h24v28h-24zM-12-100h24v28h-24zM26-100h24v28H26zM-50-52h24v28h-24zM26-52h24v28H26z" fill="#4d7f93"/>
+    <path d="M-12-52h24V0h-24z" fill="#5b4034"/>
+  </g>
+</svg>

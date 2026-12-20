@@ -1,0 +1,15 @@
+<!-- 나라는 재산 글 표지: 작은 동전 더미 앞에 선 사람과, 거울에 비친 큰 동전 더미 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9dcc3"/>
+  <rect y="372" width="640" height="88" fill="#b98f63"/>
+  <rect x="316" y="46" width="250" height="338" rx="18" fill="#7a4f34"/>
+  <rect x="334" y="64" width="214" height="302" rx="8" fill="#a9cfd0"/>
+  <path d="M334 250L520 64h28v34L334 312z" fill="#bddcdc"/>
+  <g fill="#e6b23c" stroke="#a9741c" stroke-width="3">
+    <path d="M440 338h44v18h-44zM440 318h44v18h-44zM440 298h44v18h-44zM440 278h44v18h-44zM440 258h44v18h-44zM440 238h44v18h-44z"/>
+    <path d="M492 338h44v18h-44zM492 318h44v18h-44zM492 298h44v18h-44zM492 278h44v18h-44zM492 258h44v18h-44zM492 238h44v18h-44zM492 218h44v18h-44zM492 198h44v18h-44zM492 178h44v18h-44z"/>
+  </g>
+  <g><circle cx="388" cy="180" r="25" fill="#d9a27c"/><path d="M362 178a26 26 0 0 1 52 0q-26-16-52 0z" fill="#3b2b26"/><path d="M352 366v-112q0-38 36-38t36 38v112z" fill="#4c7f86"/></g>
+  <g><circle cx="196" cy="168" r="32" fill="#d9a27c"/><path d="M163 176a33 35 0 0 1 66-12q-12 22-30 22-20 0-36-10z" fill="#3b2b26"/><path d="M150 316v-60q0-46 46-46t46 46v60z" fill="#2f6068"/><path d="M158 312h34v96h-34zM200 312h34v96h-34z" fill="#2b3640"/><path d="M152 404h42v12h-42zM198 404h42v12h-42z" fill="#1d2329"/></g>
+  <g fill="#e6b23c" stroke="#a9741c" stroke-width="3"><path d="M72 394h44v18H72zM72 374h44v18H72z"/></g>
+</svg>

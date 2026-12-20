@@ -1,6 +1,84 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261220-debt-as-lever",
+    video: "ohHNqhi52VQ",
+    published: "2026-07-22",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "빚이라는 지렛대에는 끝이 두 개 있다",
+      en: "Debt Is a Lever with Two Ends",
+      de: "Schulden sind ein Hebel mit zwei Enden"
+    }
+  },
+  {
+    id: "20261220-brain-fixes-tested",
+    video: "Oipkl53n938",
+    published: "2025-12-26",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "뇌에 좋다는 조언들, 증거는 얼마나 튼튼할까?",
+      en: "Good for your brain? How solid the evidence really is",
+      de: "Gut fürs Gehirn? Wie belastbar die Belege wirklich sind"
+    }
+  },
+  {
+    id: "20261220-do-not-fall-now",
+    video: "4fzqJB1ukQA",
+    published: "2025-12-23",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "쓰러지지 말자, 앞으로 30분만",
+      en: "Half an Hour Without Falling",
+      de: "Noch eine halbe Stunde nicht umfallen"
+    }
+  },
+  {
+    id: "20261220-you-are-the-asset",
+    video: "TwSvM7658F0",
+    published: "2025-12-13",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "거울 속의 백만장자, 60만 유로면 충분할까",
+      en: "The Millionaire in the Mirror: Are 600,000 Euros Enough?",
+      de: "Der Millionär im Spiegel: Reichen 600.000 Euro?"
+    }
+  },
+  {
+    id: "20261220-test-before-you-build",
+    video: "4QLWlcneJig",
+    published: "2025-12-08",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "90일의 약속, 17년의 시험",
+      en: "Ninety Days Promised, Seventeen Years Spent",
+      de: "90 Tage versprochen, 17 Jahre gebraucht"
+    }
+  },
+  {
+    id: "20261220-five-minute-hack",
+    video: "_Zrqpgbb3n0",
+    published: "2025-11-05",
+    date: "2026-12-20",
+    minutes: 10,
+    field: { ko: "보안", en: "Security", de: "Sicherheit" },
+    title: {
+      ko: "끊고 다시 거는 1분, 해커가 싫어하는 시간",
+      en: "The One-Minute Gap That Hackers Hate",
+      de: "Die eine Minute, die Hacker hassen"
+    }
+  },
+  {
     id: "20261220-castle-without-moat",
     video: "4Unch--PmW0",
     published: "2026-11-23",
