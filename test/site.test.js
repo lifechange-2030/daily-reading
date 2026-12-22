@@ -129,3 +129,12 @@ test("홈 화면 아이콘", () => {
   for (const i of m.icons) assert.equal(width(i.src), parseInt(i.sizes), i.src);
   assert.equal(width("icons/apple-touch-icon.png"), 180);
 });
+
+// 업데이트 직후 브라우저가 옛 파일과 새 파일을 섞어 쓰지 않도록 주소에 내용으로 만든 버전을 붙인다
+test("화면 파일의 버전", () => {
+  const read = (f) => fs.readFileSync(path.join(root, f), "utf8").replace(/\r/g, "");
+  const files = ["style.css", ...fs.readdirSync(path.join(root, "js")).sort().map((f) => "js/" + f)];
+  const v = require("node:crypto").createHash("sha1").update(files.map(read).join("")).digest("hex").slice(0, 8);
+  const html = read("index.html");
+  for (const f of files) assert.ok(html.includes(`"${f}?v=${v}"`), `index.html의 버전을 ?v=${v}로 바꾼다 (${f})`);
+});
