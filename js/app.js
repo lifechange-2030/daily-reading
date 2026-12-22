@@ -10,6 +10,7 @@
   let drawId = 0;
   let field = null; // 홈에서 고른 분야(null이면 전체)
   let size = localStorage.getItem("daily-reading:size") || "normal";
+  let font = localStorage.getItem("daily-reading:font") || "serif";
   let wordFilter = localStorage.getItem("daily-reading:words") || "unknown"; // 단어장에서 볼 것: unknown | known | all
   document.documentElement.dataset.theme = localStorage.getItem("daily-reading:theme") || "dark";
 
@@ -24,6 +25,8 @@
     moon: '<path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z"/>',
     arrow: '<path d="M4 12h16M14 6l6 6-6 6"/>',
     duel: '<path d="M5 20v-8M12 20V4M19 20v-5"/>',
+    pen: '<path d="M15 4l5 5L9 20H4v-5z"/>',
+    home: '<path d="M4 11 12 4l8 7M6 9.5V20h4v-6h4v6h4V9.5"/>',
     save: '<path d="M6 3h12v18l-6-4-6 4z"/>',
     back: '<path d="m15 5-7 7 7 7"/>',
     down: '<path d="m6 9 6 6 6-6"/>'
@@ -118,24 +121,30 @@
 
   function readerTop() {
     const s = session || {};
-    const tools = el("div", { className: "tools", hidden: !s.tools },
-      el("select", { "aria-label": t().textTools, onchange: (e) => {
-        size = e.target.value;
-        localStorage.setItem("daily-reading:size", size);
-        draw();
-      } }, ...["small", "normal", "large"].map((v, i) => el("option", { value: v, selected: v === size }, t().sizes[i]))),
-      el("button", { type: "button", onclick: () => Marker.choose() }, t().mark),
-      themeButton({}, t().theme),
-      el("span", { className: "meta" }, t().dragHint));
+    const pick = (label, key, now, options, set) => el("label", {}, el("span", {}, label),
+      el("select", { onchange: (e) => { set(e.target.value); localStorage.setItem(key, e.target.value); draw(); } },
+        ...Object.entries(options).map(([v, text]) => el("option", { value: v, selected: v === now }, text))));
+    const today = new Date();
+    const days = Core.daily(Store.records(), INDEX);
+    const week = Core.total(days, Core.daysAgo(today, 6), Core.dateKey(today)).seconds + pending;
+    const menu = el("details", { className: "tools", open: Boolean(s.tools), ontoggle: () => { s.tools = menu.open; } },
+      el("summary", { "aria-label": t().textTools, title: t().textTools }, lang === "ko" ? "가가" : "Aa"),
+      el("div", { className: "menu" },
+        pick(t().font, "daily-reading:font", font, t().fonts, (v) => { font = v; }),
+        pick(t().textSize, "daily-reading:size", size, t().sizes, (v) => { size = v; }),
+        el("div", { className: "marks-tools" },
+          el("button", { type: "button", onclick: () => { menu.open = false; Marker.choose(); } }, icon("pen"), t().mark), Marker.status),
+        s.running ? el("button", { type: "button", onclick: toggleTiming }, s.stopped ? t().timeStart : t().timeCancel) : null,
+        el("a", { href: "#/me" }, t().week, el("strong", {}, t().minSec(Math.floor(week / 60), week % 60))),
+        el("div", { className: "shortcuts" }, themeButton({ className: "round" }),
+          el("a", { className: "round", href: "#/", title: t().toHome, "aria-label": t().toHome }, icon("home")))));
     return [
       el("div", { className: "bar" },
         el("a", { className: "round", href: "#/", "aria-label": t().back }, icon("back")),
         el("strong", {}, t().today),
         langButtons(),
-        el("button", { type: "button", className: "round size", "aria-label": t().textTools, "aria-expanded": String(Boolean(s.tools)),
-          onclick: () => { s.tools = !s.tools; draw(); } }, lang === "ko" ? "가가" : "Aa")),
-      el("div", { className: "track" }, el("i")),
-      tools
+        menu),
+      el("div", { className: "track" }, el("i"))
     ];
   }
 
@@ -230,10 +239,10 @@
     const m = INDEX.find((x) => x.id === id);
     if (!m) throw new Error("없는 글: " + id);
     const a = await loadArticle(id);
-    if (!session || session.id !== id) session = { id, seconds: 0, running: true, picks: [], checked: false };
+    if (!session || session.id !== id) session = { id, seconds: 0, running: true, counted: {}, picks: [], checked: false };
     const s = session;
 
-    const body = Marker.body(id, "body " + size, a.body[lang]);
+    const body = Marker.body(id, `body ${size} ${font}`, a.body[lang]);
 
     return [el("article", { className: "read" },
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
@@ -277,13 +286,32 @@
         el("p", {}, p[lang].p))));
   }
 
+  // 읽는 중 시계. 로그인했으면 오늘 읽은 시간을 모두 더해 보여 준다
+  function clock() {
+    const today = (Store.records()["day-" + Core.dateKey(new Date())] || {}).seconds || 0;
+    return Core.formatTime(Store.userId() ? today + pending : session.seconds);
+  }
+
+  // 측정 취소: 이 글에서 잰 시간을 오늘 기록에서도 뺀다. 다시 누르면 처음부터 잰다
+  function toggleTiming() {
+    session.stopped = !session.stopped;
+    if (session.stopped) {
+      pending = 0;
+      for (const [day, n] of Object.entries(session.counted)) Store.addSeconds(day, -n).catch(console.error);
+      shareSoon();
+    }
+    session.counted = {};
+    session.seconds = 0;
+    draw();
+  }
+
   function dock(m) {
     const box = el("div", { className: "dock" + (session.folded ? " folded" : "") },
       el("button", { type: "button", className: "round", "aria-label": t().fold, onclick: () => {
         session.folded = !session.folded;
         box.classList.toggle("folded", session.folded);
       } }, icon("down")),
-      el("div", {}, el("span", { className: "percent" }), el("span", { className: "time" }, Core.formatTime(session.seconds))),
+      el("div", {}, el("span", {}, Store.userId() ? t().todayShort : t().thisText), el("span", { className: "time" }, clock())),
       el("button", { type: "button", className: "btn", onclick: () => finish(m.id) }, t().finish));
     return box;
   }
@@ -375,8 +403,6 @@
     const r = body.getBoundingClientRect();
     const done = Math.round(Math.min(1, Math.max(0, (innerHeight - r.top) / r.height)) * 100) + "%";
     document.querySelector(".track i").style.width = done;
-    const label = main.querySelector(".dock .percent");
-    if (label) label.textContent = t().progress + " " + done;
   }
 
   // 읽은 시간을 재서 오늘 기록에 더한다. 3분 동안 아무 움직임이 없으면 자리를 비운 것으로 보고 멈춘다
@@ -388,7 +414,9 @@
   }
   function flushTime() {
     if (!pending || Store.status() === "loading") return;
-    Store.addSeconds("day-" + Core.dateKey(new Date()), pending).catch((e) => { console.error(e); });
+    const day = "day-" + Core.dateKey(new Date());
+    Store.addSeconds(day, pending).catch((e) => { console.error(e); });
+    if (session) session.counted[day] = (session.counted[day] || 0) + pending;
     pending = 0;
     shareSoon();
   }
@@ -396,12 +424,17 @@
   addEventListener("pagehide", flushTime);
 
   setInterval(() => {
-    if (!session || !session.running || document.hidden || Date.now() - lastMove > IDLE) return;
+    if (!session || !session.running || session.stopped || document.hidden || Date.now() - lastMove > IDLE) return;
     session.seconds++;
     if (++pending >= 30) flushTime();
     const time = main.querySelector(".dock .time");
-    if (time) time.textContent = Core.formatTime(session.seconds);
+    if (time) time.textContent = clock();
   }, 1000);
+
+  // 가가 메뉴는 바깥을 누르거나 Esc를 누르면 닫는다
+  const closeMenu = () => { const menu = document.querySelector("details.tools[open]"); if (menu) menu.open = false; };
+  addEventListener("pointerdown", (e) => { if (!e.target.closest || !e.target.closest("details.tools")) closeMenu(); });
+  addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
 
   addEventListener("scroll", updateProgress, { passive: true });
   addEventListener("hashchange", async () => { flushTime(); await draw(); scrollTo(0, 0); });
