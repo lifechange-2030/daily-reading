@@ -1,6 +1,71 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261223-strength-not-only-pilates",
+    video: "HwVn3WMv5oI",
+    published: "2026-06-29",
+    date: "2026-12-23",
+    size: { ko: 12538, en: 5140, de: 4745 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "여성 운동 전문가: 필라테스만 하면 결국 뼈 질환을 얻는다!",
+      en: "Women’s Fitness Expert: You’re Going to End Up with Bone Disease If Pilates Is All You Do!",
+      de: "Fitness-Expertin für Frauen: Wer nur Pilates macht, bekommt am Ende eine Knochenkrankheit!"
+    }
+  },
+  {
+    id: "20261223-creatine-weight-loss",
+    video: "Jk7RAkFN4vk",
+    published: "2026-06-15",
+    date: "2026-12-23",
+    size: { ko: 10130, en: 3957, de: 3605 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "크레아틴 전문가: 크레아틴이 체중 감량의 비결이다",
+      en: "Creatine Expert: Creatine Is the Secret to Weight Loss",
+      de: "Kreatin-Experte: Kreatin ist das Geheimnis des Abnehmens"
+    }
+  },
+  {
+    id: "20261223-kaku-ufos-reality",
+    video: "opB7_JXL0LA",
+    published: "2026-05-21",
+    date: "2026-12-23",
+    size: { ko: 12616, en: 4988, de: 4661 },
+    field: { ko: "과학", en: "Science", de: "Wissenschaft" },
+    title: {
+      ko: "세계적인 물리학자: 그들은 UFO와 현실에 대해 거짓말을 하고 있다 | 미치오 카쿠",
+      en: "World-Renowned Physicist: They Are Lying to You About UFOs & Reality | Michio Kaku",
+      de: "Weltbekannter Physiker: Sie belügen dich über UFOs und die Wirklichkeit | Michio Kaku"
+    }
+  },
+  {
+    id: "20261223-fatty-liver-sugar",
+    video: "zc8Nh4TMB1s",
+    published: "2026-05-18",
+    date: "2026-12-23",
+    size: { ko: 14220, en: 5855, de: 5334 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "지방간 전문가: 소리 없이 간을 지방으로 채우는 독성 재료 | 데이비드 언윈 박사",
+      en: "Fatty Liver Expert: The Toxic Ingredient Silently Filling Your Liver with Fat | Dr David Unwin",
+      de: "Fettleber-Experte: Die giftige Zutat, die deine Leber still mit Fett füllt | Dr. David Unwin"
+    }
+  },
+  {
+    id: "20261223-rich-is-simple",
+    video: "jLFG_FZKbks",
+    published: "2026-04-30",
+    date: "2026-12-23",
+    size: { ko: 12921, en: 5163, de: 4838 },
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "주식 전문가: 부자가 되는 것은 간단하지만, 당신은 하지 않을 것이다!",
+      en: "Stock Expert: Becoming Rich Is Simple, But You Won’t Do It!",
+      de: "Aktien-Experte: Reich werden ist einfach, aber du wirst es nicht tun!"
+    }
+  },
+  {
     id: "20261222-gift-of-the-magi",
     date: "2026-12-22",
     size: { ko: 8449, en: 3421, de: 3177 },

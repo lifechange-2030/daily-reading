@@ -1,0 +1,25 @@
+<!-- 크레아틴 글 표지: 하얀 가루가 담긴 숟가락과 망치가 든 공구함, 그 옆의 체중계 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#dfe8e4"/>
+  <path d="M0 340h640v120H0z" fill="#b7c9c2"/>
+  <ellipse cx="228" cy="392" rx="176" ry="14" fill="#93aaa2"/>
+  <g transform="rotate(-14 160 180)">
+    <path d="M148 120h24v170h-24z" fill="#c68f56"/>
+    <path d="M108 88h84c18 0 28 12 32 28h-26v12h-90z" fill="#4b5a66"/>
+  </g>
+  <g transform="rotate(16 290 170)">
+    <path d="M281 128h18v170h-18z" fill="#8d9aa3"/>
+    <ellipse cx="290" cy="106" rx="42" ry="30" fill="#8d9aa3"/>
+    <path d="M254 100c6-26 20-40 36-40s30 14 36 40c-20 8-52 8-72 0z" fill="#fbfaf5"/>
+  </g>
+  <path d="M68 246h320v136c0 6-4 10-10 10H78c-6 0-10-4-10-10z" fill="#c9503f"/>
+  <path d="M58 232h340v34H58z" fill="#a93e31"/>
+  <path d="M202 254h52v34h-52z" fill="#f0c25a"/>
+  <path d="M220 264h16v12h-16z" fill="#a93e31"/>
+  <ellipse cx="514" cy="398" rx="100" ry="11" fill="#93aaa2"/>
+  <path d="M440 330h148l16 56c2 6-2 12-8 12H432c-6 0-10-6-8-12z" fill="#f4f1e8"/>
+  <path d="M424 384h180v4c0 6-4 10-8 10H432c-6 0-8-4-8-10z" fill="#cfcabb"/>
+  <path d="M476 364a38 24 0 0 1 76 0z" fill="#2f5d62"/>
+  <path d="M514 362l16-15" stroke="#f0c25a" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#fbfaf5"><circle cx="338" cy="66" r="4"/><circle cx="352" cy="92" r="3"/><circle cx="360" cy="54" r="3"/></g>
+</svg>

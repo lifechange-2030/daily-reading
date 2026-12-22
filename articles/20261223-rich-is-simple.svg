@@ -1,0 +1,18 @@
+<!-- 돈과 집 글 표지: 저울 한쪽에는 집, 다른 쪽에는 동전에서 자라는 나무 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#dfe8df"/>
+  <path d="M0 392h640v68H0z" fill="#8fae93"/>
+  <path d="M308 128h24v250h-24z" fill="#3d4a52"/>
+  <path d="M246 392c4-20 28-30 74-30s70 10 74 30z" fill="#3d4a52"/>
+  <path d="M136 136h368" stroke="#3d4a52" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="320" cy="134" r="20" fill="#d9a441"/>
+  <path d="M150 138L76 316M150 138l74 178M490 138l-74 178M490 138l74 178" stroke="#6b777d" stroke-width="4"/>
+  <path d="M62 314h176c-8 28-40 42-88 42s-80-14-88-42zM402 314h176c-8 28-40 42-88 42s-80-14-88-42z" fill="#c98b3c"/>
+  <path d="M104 236h92v78h-92z" fill="#f4ead6"/>
+  <path d="M90 240l60-52 60 52z" fill="#b5523b"/>
+  <path d="M140 272h22v42h-22z" fill="#7a4a35"/>
+  <path d="M112 254h18v18h-18zM172 254h18v18h-18z" fill="#6fa3b5"/>
+  <g fill="#e3b84f" stroke="#a87a24" stroke-width="3"><rect x="450" y="298" width="80" height="16" rx="8"/><rect x="454" y="282" width="80" height="16" rx="8"/><rect x="448" y="266" width="80" height="16" rx="8"/></g>
+  <path d="M490 266v-62" stroke="#5a7a45" stroke-width="7" stroke-linecap="round"/>
+  <path d="M490 238c-30 2-42-14-44-34 26-2 42 10 44 34zM490 222c0-28 14-42 42-44 2 28-14 44-42 44zM490 206c-14-16-12-34 0-50 12 16 14 34 0 50z" fill="#5f9150"/>
+</svg>

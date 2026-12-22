@@ -1,0 +1,25 @@
+<!-- 카쿠 UFO 글 표지: 밤하늘의 흐릿한 빛을 자와 돋보기로 재어 보는 사람 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#1f2f4a"/>
+  <g fill="#e9dcc3">
+    <circle cx="60" cy="70" r="3"/><circle cx="132" cy="150" r="2"/><circle cx="190" cy="48" r="4"/><circle cx="262" cy="118" r="2"/>
+    <circle cx="318" cy="56" r="3"/><circle cx="586" cy="60" r="4"/><circle cx="560" cy="250" r="3"/><circle cx="608" cy="176" r="2"/>
+    <circle cx="84" cy="250" r="3"/><circle cx="330" cy="236" r="2"/><circle cx="40" cy="190" r="2"/>
+  </g>
+  <g fill="none" stroke="#4f6a8f" stroke-width="3">
+    <ellipse cx="452" cy="146" rx="158" ry="66"/><ellipse cx="452" cy="146" rx="116" ry="45"/>
+  </g>
+  <ellipse cx="452" cy="146" rx="70" ry="24" fill="#f0c56a"/>
+  <path d="M414 136c4-24 20-36 38-36s34 12 38 36z" fill="#f7e3b0"/>
+  <path d="M0 372c110-44 220-50 330-22s210 26 310-4v114H0z" fill="#2f5d62"/>
+  <path d="M0 412c150-28 330-14 640-10v58H0z" fill="#24484d"/>
+  <path d="M132 398l8-78h20l4 78zM172 398l-2-78h22l8 78z" fill="#3a2f2a"/>
+  <path d="M130 328c-4-50 6-92 36-92s40 42 34 92z" fill="#c4573a"/>
+  <path d="M190 258l66-34" fill="none" stroke="#c4573a" stroke-width="20" stroke-linecap="round"/>
+  <path d="M142 260c-14 20-18 38-12 58" fill="none" stroke="#a9472e" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="168" cy="206" r="30" fill="#e6b48c"/>
+  <path d="M138 212c-8-30 10-46 32-46 16 0 26 8 28 20-20 0-32 4-38 12-4 8-8 14-22 14z" fill="#d9d4cb"/>
+  <path d="M256 224l26-14" stroke="#b98d62" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="312" cy="194" r="34" fill="#4f6a8f" stroke="#b98d62" stroke-width="9"/>
+  <ellipse cx="312" cy="194" rx="17" ry="6" fill="#f0c56a"/>
+</svg>

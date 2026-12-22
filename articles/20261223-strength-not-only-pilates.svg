@@ -1,0 +1,29 @@
+<!-- 필라테스와 근력 운동 글 표지: 매트 옆에서 역기를 들고 쪼그려 앉은 사람 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#f0dcc8"/>
+  <circle cx="320" cy="196" r="150" fill="#f7ebdc"/>
+  <path d="M0 372h640v88H0z" fill="#8fa89a"/>
+  <ellipse cx="320" cy="400" rx="170" ry="16" fill="#728c7e"/>
+  <g>
+    <path d="M22 390h108v24H22z" fill="#c8694f"/>
+    <circle cx="130" cy="388" r="26" fill="#c8694f"/>
+    <circle cx="130" cy="388" r="16" fill="none" stroke="#f0dcc8" stroke-width="4"/>
+    <circle cx="130" cy="388" r="6" fill="#f0dcc8"/>
+  </g>
+  <circle cx="556" cy="372" r="40" fill="#e0a94a"/>
+  <path d="M530 354q14-16 32-14" fill="none" stroke="#f7ebdc" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M290 292L222 312 236 390M350 292l68 20-14 78" stroke="#2f5061" stroke-width="38"/>
+    <path d="M236 394h-30M404 394h30" stroke="#33302e" stroke-width="18"/>
+  </g>
+  <path d="M276 196q44-20 88 0l-8 104q-36 18-72 0z" fill="#c8694f"/>
+  <path d="M306 164h28v36h-28z" fill="#c98f6b"/>
+  <path d="M110 172h420" stroke="#5a5f63" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#33302e"><rect x="126" y="112" width="24" height="120" rx="8"/><rect x="490" y="112" width="24" height="120" rx="8"/></g>
+  <g fill="#5a5f63"><rect x="154" y="130" width="16" height="84" rx="6"/><rect x="470" y="130" width="16" height="84" rx="6"/></g>
+  <path d="M286 208L236 238 226 176M354 208l50 30 10-62" fill="none" stroke="#d9a07a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="378" cy="92" r="20" fill="#4a2f27"/>
+  <circle cx="320" cy="130" r="42" fill="#d9a07a"/>
+  <path d="M278 130c-4-34 18-52 42-52s46 18 42 52c-10-20-24-28-42-28s-32 8-42 28z" fill="#4a2f27"/>
+  <g fill="none" stroke="#4a2f27" stroke-width="3" stroke-linecap="round"><path d="M300 132q6-5 12 0M328 132q6-5 12 0M310 148q10 8 20 0"/></g>
+</svg>
