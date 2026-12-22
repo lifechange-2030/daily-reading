@@ -1,0 +1,17 @@
+<!-- 뇌와 꿈 글 표지: 밤하늘 아래 잠든 사람의 머릿속에서 켜져 있는 빛과 꿈의 물결 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#24365c"/>
+  <circle cx="530" cy="92" r="46" fill="#f4e3b2"/>
+  <circle cx="550" cy="80" r="42" fill="#24365c"/>
+  <g fill="#f4e3b2"><circle cx="70" cy="70" r="4"/><circle cx="160" cy="38" r="3"/><circle cx="420" cy="46" r="3"/><circle cx="600" cy="190" r="4"/><circle cx="52" cy="190" r="3"/><circle cx="452" cy="150" r="3"/></g>
+  <path d="M0 340c110-26 210-22 320-6s220 14 320-10v136H0z" fill="#e9e2d2"/>
+  <path d="M96 330c0-46 60-62 150-58 96 4 160 14 160 52 0 34-70 46-160 46S96 364 96 330z" fill="#fbf8f0"/>
+  <path d="M170 292c-34-30-42-92-4-134 40-44 118-50 160-10 32 30 36 70 24 102l22 30c5 7 1 14-8 14h-16l-2 18c-2 14-12 18-28 16l-34-6-8 20H186z" fill="#d99a78"/>
+  <path d="M176 256c-22-30-18-76 14-102 34-28 92-28 120 4 20 22 20 52 2 72-14 16-38 12-52 24-16 14-60 34-84 2z" fill="#f0b9a6"/>
+  <path d="M176 256c-18-24-18-58-2-84 24 6 42 20 46 44 3 20-6 40-22 54-8-2-16-6-22-14z" fill="#f6cf57"/>
+  <g fill="none" stroke="#c77f6b" stroke-width="5" stroke-linecap="round"><path d="M212 160c18-8 32 4 30 18"/><path d="M262 152c16 0 26 12 20 26"/><path d="M244 206c16-12 34-6 38 8"/></g>
+  <g fill="none" stroke="#f6cf57" stroke-width="5" stroke-linecap="round"><path d="M152 178l-22-12M144 206l-26-2M150 234l-24 10"/></g>
+  <path d="M318 226c8 6 18 6 26 0" fill="none" stroke="#6b3f33" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 384c90-24 190-20 300-8s230 12 340-16v100H0z" fill="#5f7fae"/>
+  <path d="M0 418c110-18 220-10 330-4s210 6 310-14v60H0z" fill="#4c6a98"/>
+</svg>

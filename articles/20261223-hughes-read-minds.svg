@@ -1,0 +1,15 @@
+<!-- 사람의 마음을 읽고 움직이는 기술 글 표지: 마주 보는 두 옆얼굴과 그 사이 탁자에 놓인 블록 두 개 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9e2d3"/>
+  <circle cx="320" cy="170" r="128" fill="#f3c76b"/>
+  <path d="M0 460V96c44-44 128-50 172-6 22 22 26 50 24 76l28 46c4 8-2 14-12 15l-8 2 2 22-10 8 6 12c-2 24-22 32-60 26l-6 34c40 14 66 40 74 129z" fill="#24485a"/>
+  <path d="M640 460V96c-44-44-128-50-172-6-22 22-26 50-24 76l-28 46c-4 8 2 14 12 15l8 2-2 22 10 8-6 12c2 24 22 32 60 26l6 34c-40 14-66 40-74 129z" fill="#b6533c"/>
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path d="M56 176c0-34 28-58 60-54s46 36 28 58-52 10-46-14 30-20 32-4" stroke="#8fb7c0"/>
+    <path d="M584 176c0-34-28-58-60-54s-46 36-28 58 52 10 46-14-30-20-32-4" stroke="#f0b79c"/>
+  </g>
+  <path d="M176 392h288v68H176z" fill="#7a5a44"/>
+  <path d="M164 380h312v16H164z" fill="#96725a"/>
+  <g fill="#2f7f79"><path d="M226 342h76v38h-76z"/><path d="M236 330h20v12h-20zM272 330h20v12h-20z"/></g>
+  <g fill="#d98a2b"><path d="M338 342h76v38h-76z"/><path d="M348 330h20v12h-20zM384 330h20v12h-20z"/></g>
+</svg>

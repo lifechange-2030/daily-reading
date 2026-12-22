@@ -1,0 +1,19 @@
+<!-- 우주가 돌본다는 믿음 글 표지: 별이 뜬 사막의 밤, 빈 지갑과 하늘을 보며 걷는 사람 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#1f2d4d"/>
+  <path d="M0 210h640v120H0z" fill="#33456b"/>
+  <circle cx="506" cy="96" r="42" fill="#f3e2b3"/><circle cx="524" cy="84" r="36" fill="#1f2d4d"/>
+  <g fill="#f7efd6"><circle cx="70" cy="70" r="4"/><circle cx="138" cy="128" r="3"/><circle cx="186" cy="52" r="5"/><circle cx="252" cy="110" r="3"/><circle cx="318" cy="60" r="4"/><circle cx="372" cy="136" r="5"/><circle cx="420" cy="50" r="3"/><circle cx="586" cy="170" r="4"/><circle cx="92" cy="184" r="3"/><circle cx="462" cy="178" r="3"/><circle cx="232" cy="176" r="4"/></g>
+  <path d="M0 300c120-70 230-60 330-16 110 48 210 10 310-34v210H0z" fill="#c98d54"/>
+  <path d="M0 370c150-50 260-20 370 4 110 22 190 0 270-24v110H0z" fill="#e0ad6c"/>
+  <g fill="#a86f3d"><ellipse cx="180" cy="392" rx="10" ry="4"/><ellipse cx="208" cy="382" rx="10" ry="4"/><ellipse cx="238" cy="378" rx="10" ry="4"/><ellipse cx="266" cy="370" rx="10" ry="4"/></g>
+  <path d="M300 268h34l10 60h-52z" fill="#d9573f"/>
+  <path d="M302 326h14l-6 44h-14zM322 326h14l12 42h-14z" fill="#27324a"/>
+  <circle cx="314" cy="248" r="17" fill="#f0c49a"/>
+  <path d="M297 246c-2-22 24-28 34-12-12 0-20 6-24 20z" fill="#4a3428"/>
+  <path d="M332 276l28 28-6 7-28-22z" fill="#d9573f"/>
+  <path d="M470 366h104v64H470z" fill="#6e4229"/>
+  <path d="M470 366l104-26v26z" fill="#8a5636"/>
+  <path d="M478 372h88v14h-88z" fill="#4c2c1b"/>
+  <circle cx="556" cy="404" r="7" fill="#e6c56f"/>
+</svg>

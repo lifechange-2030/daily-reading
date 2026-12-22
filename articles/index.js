@@ -1,6 +1,136 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261223-russian-ambassador-war",
+    video: "Tlj7LbR_c6g",
+    published: "2026-09-05",
+    date: "2026-12-23",
+    size: { ko: 14433, en: 5459, de: 4970 },
+    field: { ko: "정치", en: "Politics", de: "Politik" },
+    title: {
+      ko: "우리는 당신들과 전쟁을 원하지 않는다 - 러시아 대사",
+      en: "We Don’t Want a War with You - Russian Ambassador",
+      de: "Wir wollen keinen Krieg mit euch - Russischer Botschafter"
+    }
+  },
+  {
+    id: "20261223-women-enjoy-sex",
+    video: "PnpHwhTWw0c",
+    published: "2026-04-27",
+    date: "2026-12-23",
+    size: { ko: 11730, en: 4558, de: 4178 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "성 전문가: 여성이 성생활을 즐기는 데 정말로 필요한 것",
+      en: "Sex Expert: What Women Actually Need to Enjoy Sex",
+      de: "Sexualexpertin: Was Frauen wirklich brauchen, um Sex zu genießen"
+    }
+  },
+  {
+    id: "20261223-eagleman-brain-dreams",
+    video: "m-nnyNZ0TQ0",
+    published: "2026-04-23",
+    date: "2026-12-23",
+    size: { ko: 13122, en: 5129, de: 4816 },
+    field: { ko: "과학", en: "Science", de: "Wissenschaft" },
+    title: {
+      ko: "스탠퍼드 신경과학자: 꿈이 기억나지 않는가? 뇌가 보내는 경고일 수 있다!",
+      en: "Stanford Neuroscientist: Can’t Remember Your Dreams? Your Brain May Be Warning You!",
+      de: "Stanford-Neurowissenschaftler: Du erinnerst dich nicht an deine Träume? Vielleicht warnt dich dein Gehirn!"
+    }
+  },
+  {
+    id: "20261223-visceral-fat-receipts",
+    video: "PyhmvAL-iYw",
+    published: "2026-03-30",
+    date: "2026-12-23",
+    size: { ko: 13950, en: 5542, de: 4944 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "노화 방지 전문가: 영수증을 당장 그만 만져라! 내장지방을 빨리 줄이는 법!",
+      en: "Anti-Aging Expert: Stop Touching Receipts Immediately! The Fast Way to Shrink Visceral Fat!",
+      de: "Anti-Aging-Expertin: Fass sofort keine Kassenbons mehr an! Der schnelle Weg, Viszeralfett abzubauen!"
+    }
+  },
+  {
+    id: "20261223-sinclair-aging-reversed",
+    video: "DnvWAP99r3Y",
+    published: "2026-03-23",
+    date: "2026-12-23",
+    size: { ko: 13209, en: 5275, de: 4726 },
+    field: { ko: "과학", en: "Science", de: "Wissenschaft" },
+    title: {
+      ko: "데이비드 싱클레어 박사: 노화를 되돌릴 수 있을까? 8주 뒤 시험에서 세포가 75% 젊어 보였다!",
+      en: "Dr David Sinclair: Can Aging Be Reversed? After 8 Weeks, Cells Appeared 75% Younger in Tests!",
+      de: "Dr. David Sinclair: Lässt sich das Altern umkehren? Nach 8 Wochen wirkten Zellen in Tests 75 % jünger!"
+    }
+  },
+  {
+    id: "20261223-hughes-read-minds",
+    video: "9uSXOr-AdAU",
+    published: "2026-03-19",
+    date: "2026-12-23",
+    size: { ko: 13943, en: 5590, de: 5137 },
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "체이스 휴스: 누구의 마음이든 읽는 세 가지 ‘다크 심리학’ 기술!",
+      en: "Chase Hughes: The 3 “Dark Psychology” Tricks to Read Anyone’s Mind!",
+      de: "Chase Hughes: Die 3 Tricks der „dunklen Psychologie“, um jeden zu durchschauen!"
+    }
+  },
+  {
+    id: "20261223-wake-up-3am",
+    video: "pXlMKzcZlwM",
+    published: "2026-02-09",
+    date: "2026-12-23",
+    size: { ko: 14608, en: 6005, de: 5391 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "수면 박사: 새벽 3시에 깨면 이것은 하지 마라!",
+      en: "Sleep Doctor: If You Wake Up at 3AM, DO NOT Do This!",
+      de: "Schlafdoktor: Wenn du um 3 Uhr nachts aufwachst, mach das NICHT!"
+    }
+  },
+  {
+    id: "20261223-universe-cares-for-you",
+    video: "41hN-AoEkFM",
+    published: "2025-11-29",
+    date: "2026-12-23",
+    size: { ko: 16210, en: 6729, de: 6019 },
+    field: { ko: "삶", en: "Life", de: "Leben" },
+    title: {
+      ko: "우주가 당신을 돌본다 - 내가 살아 있는 증거다",
+      en: "The Universe Takes Care of You - I Am the Living Proof",
+      de: "Das Universum sorgt für dich - ich bin der lebende Beweis"
+    }
+  },
+  {
+    id: "20261223-samatou-germany-blind",
+    video: "HZ-wvoUNwIM",
+    published: "2025-10-01",
+    date: "2026-12-23",
+    size: { ko: 11890, en: 4627, de: 4119 },
+    field: { ko: "정치", en: "Politics", de: "Politik" },
+    title: {
+      ko: "충격받은 이민자 - 독일인은 어떻게 이렇게 눈이 멀 수 있는가?",
+      en: "Shocked Migrant - How Can Germans Be So Blind?",
+      de: "Migrant schockiert - Wie können Deutsche nur so blind sein?"
+    }
+  },
+  {
+    id: "20261223-shaolin-west-is-sick",
+    video: "SpjjpyqNXYY",
+    published: "2025-07-23",
+    date: "2026-12-23",
+    size: { ko: 13203, en: 5423, de: 4929 },
+    field: { ko: "삶", en: "Life", de: "Leben" },
+    title: {
+      ko: "소림 사범: 서양은 병들었고 모두가 침묵한다",
+      en: "Shaolin Master: The West Is Sick and Everyone Is Silent",
+      de: "Shaolin Meister: Der Westen ist krank und alle schweigen"
+    }
+  },
+  {
     id: "20261223-strength-not-only-pilates",
     video: "HwVn3WMv5oI",
     published: "2026-06-29",

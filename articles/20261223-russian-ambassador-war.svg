@@ -1,0 +1,17 @@
+<!-- 러시아 대사 인터뷰 글 표지: 마이크를 사이에 둔 탁자의 두 빈 의자와 닫힌 문 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#d9dfe3"/>
+  <path d="M0 352h640v108H0z" fill="#7b6a5c"/>
+  <path d="M0 352h640v8H0z" fill="#66574b"/>
+  <path d="M238 70h164v282H238z" fill="#4a5a68"/>
+  <path d="M250 82h68v270h-68zM322 82h68v270h-68z" fill="#5f7282"/>
+  <g fill="#4a5a68"><path d="M260 96h48v96h-48zM332 96h48v96h-48zM260 210h48v120h-48zM332 210h48v120h-48z"/></g>
+  <circle cx="312" cy="222" r="5" fill="#d8b25a"/><circle cx="328" cy="222" r="5" fill="#d8b25a"/>
+  <g fill="#a34a3f"><path d="M74 176h26l12 132h84v24H88z"/><path d="M92 332h12v82H92zM182 332h12v82h-12z"/></g>
+  <g fill="#2f5d62"><path d="M566 176h-26l-12 132h-84v24h108z"/><path d="M536 332h12v82h-12zM446 332h12v82h-12z"/></g>
+  <path d="M212 300h216v16H212z" fill="#e8dfcf"/>
+  <path d="M312 316h16v86h-16zM276 400h88v12h-88z" fill="#cfc3ad"/>
+  <path d="M288 292h64v8h-64zM317 240h6v52h-6z" fill="#2b3238"/>
+  <rect x="304" y="196" width="32" height="54" rx="16" fill="#2b3238"/>
+  <path d="M304 216h32v4h-32zM304 226h32v4h-32z" fill="#6f7c86"/>
+</svg>

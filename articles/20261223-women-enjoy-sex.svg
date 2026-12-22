@@ -1,0 +1,24 @@
+<!-- 성 건강 글 표지: 저녁 산책길을 나란히 걷는 두 사람과 심장 박동처럼 이어지는 언덕 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#f3d9c4"/>
+  <circle cx="470" cy="150" r="62" fill="#e8895f"/>
+  <path d="M0 262h150l28-34 30 74 36-118 34 100 22-22h340v198H0z" fill="#a9b8a0"/>
+  <path d="M0 262h150l28-34 30 74 36-118 34 100 22-22h340" fill="none" stroke="#5f7a68" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M0 330c160-34 420-34 640 0v130H0z" fill="#6f8c78"/>
+  <path d="M250 460c20-60 50-100 78-126h46c30 28 62 70 84 126z" fill="#ead9b8"/>
+  <path d="M80 350V210" stroke="#6b4a3a" stroke-width="12"/>
+  <circle cx="80" cy="180" r="50" fill="#4f6f5c"/><circle cx="112" cy="212" r="30" fill="#5d7f6a"/>
+  <g>
+    <path d="M318 396l4-58h20l6 58z" fill="#2f4858"/>
+    <path d="M306 344c0-44 8-64 26-64s26 20 26 64z" fill="#c4573f"/>
+    <circle cx="332" cy="262" r="17" fill="#d9a07c"/>
+    <path d="M314 264c-2-26 38-28 36 0l4 24c-8 2-12-4-12-14-10-2-18-6-20-12-2 10-4 18-10 22z" fill="#4a2f2a"/>
+  </g>
+  <g>
+    <path d="M372 396l2-60h26l4 60h-13l-4-40-4 40z" fill="#3d3a4a"/>
+    <path d="M360 342c0-50 8-72 27-72s28 22 28 72z" fill="#33658a"/>
+    <circle cx="387" cy="250" r="18" fill="#b9805e"/>
+    <path d="M369 248c0-24 36-24 36 0-10-6-26-6-36 0z" fill="#2b2326"/>
+  </g>
+  <path d="M352 306c6 16 10 22 16 22" fill="none" stroke="#d9a07c" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<!-- 노화 되돌리기 글 표지: 긁힌 레코드판 가운데의 눈과 거꾸로 도는 화살표, 옆의 흰쥐 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9dfcf"/>
+  <path d="M0 372h640v88H0z" fill="#3f6f73"/>
+  <path d="M0 372h640v9H0z" fill="#335b5f"/>
+  <circle cx="270" cy="212" r="152" fill="#2b2f36"/>
+  <g fill="none" stroke="#454b55" stroke-width="3"><circle cx="270" cy="212" r="136"/><circle cx="270" cy="212" r="120"/><circle cx="270" cy="212" r="104"/><circle cx="270" cy="212" r="88"/></g>
+  <path d="M350 100l-22 34 16 4-26 30M388 150l-30 16" fill="none" stroke="#c9cdd3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 212c26-44 134-44 160 0-26 44-134 44-160 0z" fill="#fbf8f0"/>
+  <circle cx="270" cy="212" r="30" fill="#4d93a0"/>
+  <circle cx="270" cy="212" r="14" fill="#1f2328"/>
+  <circle cx="280" cy="202" r="5" fill="#ffffff"/>
+  <path d="M436 118A190 190 0 0 0 128 86" fill="none" stroke="#d9773f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M96 112l18-52 40 40z" fill="#d9773f"/>
+  <path d="M592 366c34-6 32-54 6-58" fill="none" stroke="#e3a59a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M452 372c-6-22 14-40 36-46 16-30 98-40 112 46z" fill="#ffffff"/>
+  <circle cx="500" cy="320" r="17" fill="#ffffff"/>
+  <circle cx="500" cy="320" r="10" fill="#efbdb3"/>
+  <circle cx="478" cy="346" r="4" fill="#1f2328"/>
+  <circle cx="452" cy="364" r="5" fill="#e3a59a"/>
+</svg>

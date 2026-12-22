@@ -1,0 +1,19 @@
+<!-- 내장지방과 영수증 글 표지: 손끝으로 집은 긴 영수증과 노란 지방 덩어리, 유리그릇 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#d9e5e8"/>
+  <path d="M0 360h640v100H0z" fill="#8c6a54"/>
+  <path d="M0 360h640v10H0z" fill="#775743"/>
+  <path d="M250 96h130v262l-13-10-13 10-13-10-13 10-13-10-13 10-13-10-13 10-13-10-13 10z" fill="#fdfcf7"/>
+  <path d="M366 96h14v262l-13-10-1 1z" fill="#e6e4da"/>
+  <g fill="#9aa5a8"><path d="M286 126h58v9h-58zM268 156h52v6h-52zM336 156h24v6h-24zM268 176h40v6h-40zM336 176h24v6h-24zM268 196h58v6h-58zM336 196h24v6h-24zM268 216h34v6h-34zM336 216h24v6h-24z"/><path d="M268 240h92v3h-92z"/><path d="M268 254h36v9h-36zM326 254h34v9h-34z"/></g>
+  <g fill="#3f4a4d"><path d="M272 284h4v36h-4zM280 284h8v36h-8zM292 284h3v36h-3zM299 284h6v36h-6zM309 284h3v36h-3zM316 284h9v36h-9zM329 284h4v36h-4zM337 284h7v36h-7zM348 284h4v36h-4z"/></g>
+  <path d="M640 14v112c-60 14-104 8-150 0l-108-8c-18-2-20-26-2-28l70-2-66-14c-18-5-14-30 5-28l110 12c50-22 90-36 141-44z" fill="#d99f7c"/>
+  <path d="M384 74l66 14M382 118l108 8" fill="none" stroke="#b97d5b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M590 20h50v112h-50z" fill="#2f5d62"/>
+  <path d="M62 330c-14-30 10-46 24-52 0-30 34-40 52-26 22-18 54-4 54 22 26 6 34 34 18 54 10 22-10 36-32 32-14 12-40 12-52 0-28 10-62-4-64-30z" fill="#ecc04f"/>
+  <g fill="#f7dc8b"><circle cx="112" cy="284" r="13"/><circle cx="160" cy="276" r="10"/><circle cx="184" cy="308" r="12"/><circle cx="138" cy="320" r="15"/><circle cx="94" cy="322" r="8"/></g>
+  <path d="M446 290h150l-14 74c-2 8-8 12-16 12h-90c-8 0-14-4-16-12z" fill="#eef8f8"/>
+  <path d="M453 324h136l-8 38c-2 6-6 9-13 9h-94c-7 0-11-3-13-9z" fill="#7fa650"/>
+  <g fill="#c94f3d"><circle cx="490" cy="330" r="12"/><circle cx="548" cy="334" r="12"/></g>
+  <path d="M438 278h166v14H438z" fill="#c79a62"/>
+</svg>

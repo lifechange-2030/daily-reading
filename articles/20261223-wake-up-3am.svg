@@ -1,0 +1,27 @@
+<!-- 새벽 3시 글 표지: 달빛이 드는 창 아래 침대에 깨어 있는 사람과 돌려놓은 시계 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#2c3a5c"/>
+  <path d="M0 372h640v88H0z" fill="#1f2944"/>
+  <path d="M230 46h196v166H230z" fill="#e9dfc6"/>
+  <path d="M240 56h176v146H240z" fill="#16213d"/>
+  <circle cx="352" cy="108" r="31" fill="#f4dc8b"/>
+  <circle cx="366" cy="99" r="27" fill="#16213d"/>
+  <g fill="#f8efd0"><circle cx="268" cy="84" r="3"/><circle cx="292" cy="134" r="2.5"/><circle cx="264" cy="172" r="2.5"/><circle cx="388" cy="168" r="3"/><circle cx="318" cy="180" r="2"/></g>
+  <path d="M325 56h6v146h-6zM240 126h176v6H240z" fill="#e9dfc6"/>
+  <path d="M490 206h110v10H490zM500 216h10v188h-10zM580 216h10v188h-10z" fill="#8a5a3c"/>
+  <circle cx="546" cy="172" r="33" fill="#d9694f"/>
+  <circle cx="546" cy="172" r="23" fill="#b9523c"/>
+  <path d="M537 164h18v16h-18z" fill="#d9694f"/>
+  <path d="M524 200l-8 8M568 200l8 8" stroke="#d9694f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M56 214h26v190H56zM570 292h22v112h-22z" fill="#8a5a3c"/>
+  <path d="M82 324h488v48H82z" fill="#a87350"/>
+  <path d="M82 296h488v34H82z" fill="#f2ede0"/>
+  <rect x="90" y="252" width="136" height="50" rx="23" fill="#fffaf0"/>
+  <circle cx="190" cy="240" r="33" fill="#e8b48f"/>
+  <path d="M158 246c-6-34 14-48 36-46 20 2 30 14 29 26-20-6-38-4-46 4-6 6-8 14-19 16z" fill="#4a2f27"/>
+  <g fill="#fff"><circle cx="196" cy="238" r="6.500"/><circle cx="214" cy="238" r="5.500"/></g>
+  <g fill="#26304a"><circle cx="198" cy="237" r="3"/><circle cx="215.500" cy="237" r="2.600"/></g>
+  <path d="M200 257h12" stroke="#a7644a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M212 330c-4-46 20-64 62-64 74 0 116-22 176-16 66 6 116 22 120 80z" fill="#5f8fa8"/>
+  <path d="M212 330c-4-46 20-64 62-64l-14 64z" fill="#86b0c2"/>
+</svg>
