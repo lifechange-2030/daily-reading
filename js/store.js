@@ -12,7 +12,6 @@
     try { return JSON.parse(localStorage.getItem(LOCAL_KEY)) || {}; } catch (e) { return {}; }
   }
   function notify() { listeners.forEach((f) => f()); }
-  function email(id) { return id + "@reader.example"; }
 
   async function start() {
     if (!window.FIREBASE_CONFIG) return;
@@ -60,15 +59,64 @@
     }
   }
 
+  // 숫자를 더한다. 두 기기에서 같은 날 읽어도 서로 덮어쓰지 않는다
+  async function addSeconds(id, n) {
+    records[id] = { ...records[id], seconds: ((records[id] || {}).seconds || 0) + n };
+    if (user) {
+      await fb.fs.setDoc(fb.fs.doc(fb.db, "users", user.uid, "records", id), { seconds: fb.fs.increment(n) }, { merge: true });
+    } else {
+      localStorage.setItem(LOCAL_KEY, JSON.stringify(records));
+    }
+  }
+
+  // 친구 방: rooms/코드 아래 members/사용자번호에 각자 자기 기록 요약만 올린다
+  const roomCode = () => (user && (records.room || {}).code) || null;
+  const memberDoc = (code) => fb.fs.doc(fb.db, "rooms", code, "members", user.uid);
+  async function createRoom(summary) {
+    const code = [...crypto.getRandomValues(new Uint8Array(10))].map((n) => "abcdefghjkmnpqrstuvwxyz23456789".charAt(n % 31)).join("");
+    await fb.fs.setDoc(fb.fs.doc(fb.db, "rooms", code), { owner: user.uid });
+    await enter(code, summary);
+  }
+  async function joinRoom(code, summary) {
+    const room = await fb.fs.getDoc(fb.fs.doc(fb.db, "rooms", code));
+    if (!room.exists()) return false;
+    await enter(code, summary);
+    return true;
+  }
+  async function enter(code, summary) {
+    const old = roomCode();
+    await fb.fs.setDoc(memberDoc(code), { name: window.Store.userId(), ...summary });
+    await save("room", { code });
+    if (old && old !== code) await fb.fs.deleteDoc(memberDoc(old));
+  }
+  async function leaveRoom() {
+    await fb.fs.deleteDoc(memberDoc(roomCode()));
+    await save("room", { code: "" });
+  }
+  async function share(summary) {
+    if (roomCode()) await fb.fs.setDoc(memberDoc(roomCode()), { name: window.Store.userId(), ...summary });
+  }
+  async function members() {
+    const snap = await fb.fs.getDocs(fb.fs.collection(fb.db, "rooms", roomCode(), "members"));
+    return snap.docs.map((d) => ({ mine: d.id === user.uid, ...d.data() }));
+  }
+
   window.Store = {
     start,
     save,
+    addSeconds,
+    roomCode,
+    createRoom,
+    joinRoom,
+    leaveRoom,
+    share,
+    members,
     onChange: (f) => listeners.push(f),
     records: () => records,
     status: () => status,
-    userId: () => (user ? user.email.split("@")[0] : null),
-    signIn: (id, pw) => fb.auth.signInWithEmailAndPassword(fb.a, email(id), pw),
-    signUp: (id, pw) => fb.auth.createUserWithEmailAndPassword(fb.a, email(id), pw),
+    userId: () => (user ? Core.emailToId(user.email) : null),
+    signIn: (id, pw) => fb.auth.signInWithEmailAndPassword(fb.a, Core.idToEmail(id), pw),
+    signUp: (id, pw) => fb.auth.createUserWithEmailAndPassword(fb.a, Core.idToEmail(id), pw),
     signOut: () => fb.auth.signOut(fb.a)
   };
 })();

@@ -5,7 +5,7 @@ window.ARTICLE_INDEX = [
     video: "ll9x3zY9qZY",
     published: "2024-04-28",
     date: "2026-12-21",
-    minutes: 15,
+    size: { ko: 16397, en: 6917, de: 6445 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "시험지를 멧돼지로 읽는 몸, 그냥 있는 연습",
@@ -18,7 +18,7 @@ window.ARTICLE_INDEX = [
     video: "0t_DD5568RA",
     published: "2026-02-05",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 6005, en: 2272, de: 2140 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "증상보다 훨씬 먼저 시작되는 병",
@@ -31,7 +31,7 @@ window.ARTICLE_INDEX = [
     video: "w3dTmyZq4Qk",
     published: "2026-01-26",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5401, en: 2175, de: 1981 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "뱃속 정원이 뇌까지 지켜 줄까",
@@ -44,7 +44,7 @@ window.ARTICLE_INDEX = [
     video: "FoeQUNASmTU",
     published: "2026-01-12",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5645, en: 2244, de: 2046 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "집을 살까, 자유를 살까",
@@ -57,7 +57,7 @@ window.ARTICLE_INDEX = [
     video: "C7LL7VwP8Nc",
     published: "2026-01-08",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5656, en: 2243, de: 2094 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "살은 인슐린 탓일까, 열량 탓일까",
@@ -70,7 +70,7 @@ window.ARTICLE_INDEX = [
     video: "ohHNqhi52VQ",
     published: "2026-07-22",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5376, en: 2161, de: 1981 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "빚이라는 지렛대에는 끝이 두 개 있다",
@@ -83,7 +83,7 @@ window.ARTICLE_INDEX = [
     video: "Oipkl53n938",
     published: "2025-12-26",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5641, en: 2229, de: 1960 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "뇌에 좋다는 조언들, 증거는 얼마나 튼튼할까?",
@@ -96,7 +96,7 @@ window.ARTICLE_INDEX = [
     video: "4fzqJB1ukQA",
     published: "2025-12-23",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5566, en: 2158, de: 1985 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "쓰러지지 말자, 앞으로 30분만",
@@ -109,7 +109,7 @@ window.ARTICLE_INDEX = [
     video: "TwSvM7658F0",
     published: "2025-12-13",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5438, en: 2146, de: 1967 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "거울 속의 백만장자, 60만 유로면 충분할까",
@@ -122,7 +122,7 @@ window.ARTICLE_INDEX = [
     video: "4QLWlcneJig",
     published: "2025-12-08",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5319, en: 2112, de: 1921 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "90일의 약속, 17년의 시험",
@@ -135,7 +135,7 @@ window.ARTICLE_INDEX = [
     video: "_Zrqpgbb3n0",
     published: "2025-11-05",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5694, en: 2190, de: 1994 },
     field: { ko: "보안", en: "Security", de: "Sicherheit" },
     title: {
       ko: "끊고 다시 거는 1분, 해커가 싫어하는 시간",
@@ -148,7 +148,7 @@ window.ARTICLE_INDEX = [
     video: "4Unch--PmW0",
     published: "2026-11-23",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5502, en: 2177, de: 2015 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "해자 없는 성: ‘빅 쇼트’의 투자자가 AI를 의심하는 까닭",
@@ -161,7 +161,7 @@ window.ARTICLE_INDEX = [
     video: "9UfsMYCzwuQ",
     published: "2026-12-07",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5478, en: 2111, de: 1995 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "운은 정말 우연일까? 스탠퍼드에서 가르치는 운 만드는 법",
@@ -174,7 +174,7 @@ window.ARTICLE_INDEX = [
     video: "H09zz0PMOIQ",
     published: "2026-12-03",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5107, en: 2026, de: 1856 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "AI 투자 붐은 무너질까? 남의 돈으로 짓는 미래",
@@ -187,7 +187,7 @@ window.ARTICLE_INDEX = [
     video: "mdYvVIWqg_8",
     published: "2026-12-17",
     date: "2026-12-20",
-    minutes: 10,
+    size: { ko: 5597, en: 2151, de: 2108 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "새해 결심은 왜 실패할까? 자신을 몰아세우지 않고 바뀌는 법",

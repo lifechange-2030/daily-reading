@@ -6,7 +6,7 @@ const path = require("node:path");
 const vm = require("node:vm");
 
 const root = path.join(__dirname, "..");
-const ctx = { window: {} };
+const ctx = { window: {}, TextEncoder, TextDecoder };
 vm.createContext(ctx);
 const run = (f) => vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx);
 run("js/core.js");
@@ -37,8 +37,9 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
       }
       a.summary.parts.forEach((p, i, all) => assert.ok(i === 0 || p.at > all[i - 1].at, "요약 시각 순서"));
     }
-    const ko = a.body.ko.join("").length;
-    assert.ok(ko >= meta.minutes * 500 && ko <= meta.minutes * 1150, `${meta.minutes}분 글인데 한국어 ${ko}자`);
+    const count = (l) => a.body[l].join(" ").split(/\s+/).length;
+    assert.deepEqual({ ...meta.size }, { ko: a.body.ko.join("").length, en: count("en"), de: count("de") }, "목록의 size");
+    assert.equal(a.quiz.length, 5, "퀴즈 수");
     assert.ok(a.words.length <= 50, "아는 단어 기록은 글마다 50개까지(firestore.rules)");
     assert.equal(new Set(a.words.map((w) => w.term)).size, a.words.length, "같은 글에 같은 단어");
     for (const w of a.words) {
@@ -57,6 +58,53 @@ test("연속 읽은 날", () => {
   assert.equal(Core.streak(["2026-01-02", "2026-01-01", "2025-12-31"], today), 3);
   assert.equal(Core.streak(["2026-01-01", "2025-12-31"], today), 2);
   assert.equal(Core.streak(["2025-12-31"], today), 0);
+});
+
+test("예상 읽기 시간", () => {
+  assert.equal(Core.minutes({ ko: 16397 }, "ko"), 15);
+  assert.equal(Core.minutes({ en: 40 }, "en"), 1);
+});
+
+test("날짜별 기록과 친구에게 보일 요약", () => {
+  const index = [{ id: "a", size: { ko: 1000 } }, { id: "b", size: { ko: 500 } }, { id: "c", size: { ko: 9 } }];
+  const records = {
+    a: { date: "2026-01-01", seconds: 60, lang: "ko", score: 4, total: 5, marks: [1], note: "비밀" },
+    b: { date: "2026-01-02", seconds: 30, lang: "en" },
+    c: { marks: [2], note: "안 읽음" },
+    "day-2026-01-02": { seconds: 100 }, "words-a": { marks: ["x"] }, room: { code: "abc" }
+  };
+  const days = Core.daily(records, index);
+  assert.equal(days["2026-01-01"].seconds, 60); // 날짜별 시간이 없던 때는 글의 시간을 쓴다
+  assert.equal(days["2026-01-02"].seconds, 100);
+  assert.deepEqual({ ...Core.total(days) }, { seconds: 160, chars: 1500, texts: 2 });
+  assert.deepEqual({ ...Core.total(days, "2026-01-02", "2026-01-02") }, { seconds: 100, chars: 500, texts: 1 });
+  const out = Core.shared(records, index, new Date(2026, 0, 31));
+  assert.deepEqual(Object.keys(out.days).sort(), ["2026-01-01", "2026-01-02"]);
+  assert.deepEqual(Object.keys(Core.shared(records, index, new Date(2026, 1, 1)).days), ["2026-01-02"]);
+  assert.deepEqual(Object.keys(out.texts), ["b", "a"]);
+  assert.ok(!/비밀|marks|note|code/.test(JSON.stringify(out)));
+});
+
+test("아이디", () => {
+  assert.equal(Core.cleanId(" Minsu "), "minsu");
+  for (const id of ["minsu", "민수", "kim.minsu", "a_1", "jörg", "가나다라마바사아자차"]) {
+    assert.equal(Core.idProblem(id), null, id);
+    assert.equal(Core.emailToId(Core.idToEmail(id)), id);
+    assert.match(Core.idToEmail(id), /^[a-z0-9_.]{2,64}@reader\.example$/);
+  }
+  assert.equal(Core.idToEmail("dukduk"), "dukduk@reader.example"); // 이미 가입한 아이디의 주소는 그대로다
+  assert.equal(Core.idProblem("a@b.c"), "idIsEmail");
+  assert.equal(Core.idProblem("a b"), "idSpace");
+  for (const id of ["a", "가나다라마바사아자차카", "a!b", "x".repeat(21)]) assert.equal(Core.idProblem(id), "badId", id);
+});
+
+test("화면 문구 3개 언어", () => {
+  run("js/i18n.js");
+  const keys = (o) => Object.keys(o).sort();
+  for (const l of ["en", "de"]) {
+    assert.deepEqual(keys(ctx.window.UI[l]), keys(ctx.window.UI.ko));
+    assert.deepEqual(keys(ctx.window.UI[l].errors), keys(ctx.window.UI.ko.errors));
+  }
 });
 
 test("시간 표시", () => assert.equal(Core.formatTime(185), "03:05"));

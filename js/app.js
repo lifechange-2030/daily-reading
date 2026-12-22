@@ -1,4 +1,4 @@
-// 화면 그리기와 동작: 홈, 글 읽기(타이머·형광펜·퀴즈), 단어장, 내 기록
+// 화면 그리기와 동작: 홈, 글 읽기(타이머·형광펜·퀴즈), 단어장. 내 기록과 대결은 pages.js
 (function () {
   const LANGS = ["ko", "en", "de"];
   const LANG_KEY = "daily-reading:lang";
@@ -23,6 +23,8 @@
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>',
     moon: '<path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z"/>',
     arrow: '<path d="M4 12h16M14 6l6 6-6 6"/>',
+    duel: '<path d="M5 20v-8M12 20V4M19 20v-5"/>',
+    save: '<path d="M6 3h12v18l-6-4-6 4z"/>',
     back: '<path d="m15 5-7 7 7 7"/>',
     down: '<path d="m6 9 6 6 6-6"/>'
   };
@@ -54,6 +56,14 @@
 
   function save(id, patch) {
     Store.save(id, patch).catch((e) => { console.error(e); toast(t().saveError); });
+    shareSoon();
+  }
+
+  // 친구 방에 있으면 기록이 바뀔 때마다 잠시 뒤 요약을 올린다
+  const summaryNow = () => Core.shared(Store.records(), INDEX, new Date());
+  function shareSoon() {
+    clearTimeout(shareSoon.timer);
+    shareSoon.timer = setTimeout(() => Store.share(summaryNow()).catch(console.error), 3000);
   }
 
   function loadArticle(id) {
@@ -68,7 +78,8 @@
 
   const route = () => location.hash.replace(/^#\/?/, "").split("/");
   const isDone = (id) => Boolean((Store.records()[id] || {}).date);
-  const metaLine = (m) => `${m.field[lang]} · ${t().minutes(m.minutes)} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
+  const metaLine = (m) => `${m.field[lang]} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
+  const minutes = (m) => el("small", { className: "mins" }, t().minutes(Core.minutes(m.size, lang)));
 
   function langButtons() {
     return el("div", { className: "langs", role: "group", "aria-label": t().langLabel },
@@ -92,15 +103,16 @@
     document.body.classList.toggle("reading", reading);
     const link = (key, href, name) => {
       const a = el("a", { href }, icon(name), t()[key]);
-      if ((page || "home") === key) a.setAttribute("aria-current", "page");
+      if ((page === "notebook" ? "me" : page || "home") === key) a.setAttribute("aria-current", "page");
       return a;
     };
     document.getElementById("nav").replaceChildren(
-      link("home", "#/", "book"), link("words", "#/words", "words"), link("me", "#/me", "log"));
+      link("home", "#/", "book"), link("duel", "#/duel", "duel"), link("words", "#/words", "words"), link("me", "#/me", "log"));
     document.getElementById("top").replaceChildren(...(reading ? readerTop() : [el("div", { className: "bar" },
       el("a", { className: "brand", href: "#/" }, el("b", {}, icon("logo")), t().name),
       langButtons(),
-      el("a", { className: "round", href: "#/me", title: t().me, "aria-label": t().me }, icon("user")),
+      Store.userId() ? el("a", { className: "round", href: "#/me", title: t().me, "aria-label": t().me }, icon("user"))
+        : el("a", { className: "login", href: "#/me" }, t().signIn),
       themeButton({ className: "round" }))]));
   }
 
@@ -134,8 +146,10 @@
   }
 
   function home() {
+    const isBook = (m) => m.field.en === "Literature";
+    const picks = [INDEX.find(isBook), INDEX.find((m) => !isBook(m))].filter(Boolean);
     const card = (cls, name, m) => el("a", { className: "choice-card " + cls, href: "#/read/" + m.id }, icon(name),
-      el("span", {}, el("small", {}, t().challenge), el("strong", {}, t().minutesText(m.minutes)), el("em", {}, m.title[lang])), icon("arrow"));
+      el("span", {}, el("small", {}, isBook(m) ? t().todayBook : t().challenge), el("strong", {}, m.title[lang]), el("em", {}, t().minutes(Core.minutes(m.size, lang)) + " · " + m.field[lang])), icon("arrow"));
     const fields = [...new Map(INDEX.map((m) => [m.field.en, m.field])).values()];
     const tab = (value, label) => el("button", {
       type: "button", "aria-pressed": String(field === value), onclick: () => { field = value; draw(); }
@@ -149,12 +163,11 @@
     };
     const tile = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },
       cover(m),
-      el("div", {}, el("strong", {}, m.title[lang]), m.published ? el("small", {}, t().published(m.published)) : null, el("span", {}, metaLine(m)))));
+      el("div", {}, el("strong", {}, m.title[lang], minutes(m)), m.published ? el("small", {}, t().published(m.published)) : null, el("span", {}, metaLine(m)))));
     return [
       el("h1", {}, t().heading),
       el("div", { className: "cards" },
-        card("", "page", INDEX[0]),
-        card("two", "book", INDEX[1])),
+        ...picks.map((m) => card(isBook(m) ? "two" : "", isBook(m) ? "book" : "page", m))),
       el("section", { style: "margin-top: 40px" },
         el("div", { className: "tabs" }, tab(null, t().all), ...fields.map((f) => tab(f.en, f[lang]))),
         el("ul", { className: "tiles" }, ...INDEX.filter((m) => !field || m.field.en === field).map(tile)))
@@ -238,8 +251,8 @@
     }));
 
     return [el("article", { className: "read" },
-      el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), `${t().minutes(m.minutes)} · ${m.date}` + (isDone(id) ? " · " + t().done : "")),
-      el("h1", {}, m.title[lang]),
+      el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
+      el("h1", {}, m.title[lang], minutes(m)),
       el("p", { className: "meta" }, a.source.publisher + (m.published ? " · " + t().published(m.published) : "")),
       body,
       el("p", { className: "source meta" }, t().source + ": ",
@@ -247,8 +260,23 @@
         ` · ${a.source.publisher} · ${a.source.date}. ${t().sourceNote}`),
       s.running ? dock(m) : null,
       s.running ? null : quiz(a, body),
+      s.running ? null : el("section", {}, el("h2", {}, t().note), Pages.noteBox(id)),
       a.summary ? summary(a) : null,
       el("section", {}, el("h2", {}, t().wordsIn), wordList(id, a)))];
+  }
+
+  function bookmark(id) {
+    const button = el("button", { type: "button", className: "bookmark", onclick: () => {
+      save(id, { saved: !(Store.records()[id] || {}).saved });
+      paint();
+    } });
+    const paint = () => {
+      const on = Boolean((Store.records()[id] || {}).saved);
+      button.setAttribute("aria-pressed", String(on));
+      button.replaceChildren(icon("save"), on ? t().savedText : t().saveText);
+    };
+    paint();
+    return button;
   }
 
   function summary(a) {
@@ -279,7 +307,9 @@
     session.running = false;
     session.marking = false;
     const before = Store.records()[id] || {};
-    save(id, { date: before.date || Core.dateKey(new Date()), seconds: session.seconds, lang });
+    flushTime();
+    // 다시 읽어도 처음 읽은 날과 시간을 남긴다. 다시 읽은 시간은 날짜별 시간에 더해진다
+    if (!before.date) save(id, { date: Core.dateKey(new Date()), seconds: session.seconds, lang });
     await draw();
     document.getElementById("quiz").scrollIntoView();
   }
@@ -318,7 +348,7 @@
         s.checked = false;
       } else {
         s.checked = true;
-        save(s.id, { score: score(), total });
+        if (!(Store.records()[s.id] || {}).total) save(s.id, { score: score(), total }); // 첫 풀이만 기록한다
       }
       await draw();
       document.getElementById("quiz").scrollIntoView();
@@ -331,62 +361,7 @@
         button));
   }
 
-  function me() {
-    const recs = Store.records();
-    const done = INDEX.filter((m) => isDone(m.id)).sort((a, b) => recs[b.id].date.localeCompare(recs[a.id].date));
-    const dates = Object.values(recs).map((r) => r.date).filter(Boolean);
-    const quizzes = Object.values(recs).filter((r) => r.total);
-    const sum = (k) => quizzes.reduce((n, r) => n + r[k], 0);
-    const stat = (label, value) => el("div", {}, el("strong", {}, String(value)), el("span", { className: "meta" }, label));
-    const line = (m) => {
-      const r = recs[m.id];
-      const parts = [r.date, Core.formatTime(r.seconds), r.lang.toUpperCase(), r.total ? t().score(r.score, r.total) : null];
-      return el("li", {}, el("a", { href: "#/read/" + m.id }, el("strong", {}, m.title[lang]),
-        el("span", { className: "meta" }, parts.filter(Boolean).join(" · "))));
-    };
-    const uid = Store.userId();
-    return [
-      el("h1", {}, uid ? t().hello(uid) : t().me),
-      el("div", { className: "stats" },
-        stat(t().streak, Core.streak(dates, new Date())),
-        stat(t().count, done.length),
-        stat(t().accuracy, quizzes.length ? Math.round((sum("score") / sum("total")) * 100) + "%" : "–")),
-      el("section", {}, el("h2", {}, t().history),
-        done.length ? el("ul", { className: "list" }, ...done.map(line)) : el("p", {}, t().historyEmpty)),
-      el("section", {}, account(uid))
-    ];
-  }
-
-  function account(uid) {
-    const status = Store.status();
-    if (status === "local") return el("p", { className: "account" }, t().noLogin);
-    if (status === "loading") return el("p", { className: "account" }, t().loading);
-    if (status === "error") return el("p", { className: "account error" }, t().loadError);
-    if (uid) return el("button", { type: "button", className: "btn quiet", onclick: () => Store.signOut() }, t().signOut);
-
-    const id = el("input", { name: "username", autocomplete: "username", autocapitalize: "none", spellcheck: false });
-    const pw = el("input", { name: "password", type: "password", autocomplete: "current-password" });
-    const error = el("p", { className: "error", role: "alert" });
-    const go = async (action) => {
-      const E = t().errors;
-      if (!/^[a-z0-9_]{3,20}$/.test(id.value)) { error.textContent = E.badId; return; }
-      if (pw.value.length < 8) { error.textContent = E.badPw; return; }
-      error.textContent = "";
-      try {
-        await action(id.value, pw.value);
-      } catch (e) {
-        console.error(e);
-        error.textContent = E[e.code] || E.other;
-      }
-    };
-    return el("form", { className: "account", onsubmit: (e) => { e.preventDefault(); go(Store.signIn); } },
-      el("p", {}, t().localNote),
-      el("label", {}, t().id, id), el("label", {}, t().pw, pw), error,
-      el("div", { className: "row" },
-        el("button", { type: "submit", className: "btn" }, t().signIn),
-        el("button", { type: "button", className: "btn quiet", onclick: () => go(Store.signUp) }, t().signUp)),
-      el("p", { className: "meta" }, t().pwNote));
-  }
+  const Pages = window.makePages({ el, icon, t, getLang: () => lang, save, draw, isDone, loadArticle, toast, summaryNow });
 
   async function draw() {
     const mine = ++drawId;
@@ -396,10 +371,11 @@
     if (page !== "read") session = null;
     let nodes;
     try {
-      nodes = page === "read" ? await read(id) : page === "words" ? await words() : page === "me" ? me() : home();
+      nodes = page === "read" ? await read(id) : page === "words" ? await words() : page === "me" ? Pages.me()
+        : page === "notebook" ? await Pages.notebook() : page === "duel" ? await Pages.duel(id) : home();
     } catch (e) {
       console.error(e);
-      nodes = [el("p", {}, t().articleError)];
+      nodes = [el("p", {}, page === "duel" ? t().duelError : t().articleError)];
     }
     if (mine !== drawId) return; // 그리는 사이 다른 화면으로 옮겨 감
     drawTop(page);
@@ -417,15 +393,32 @@
     if (label) label.textContent = t().progress + " " + done;
   }
 
+  // 읽은 시간을 재서 오늘 기록에 더한다. 3분 동안 아무 움직임이 없으면 자리를 비운 것으로 보고 멈춘다
+  const IDLE = 180000;
+  let lastMove = Date.now();
+  let pending = 0;
+  for (const name of ["scroll", "pointermove", "pointerdown", "keydown", "touchstart"]) {
+    addEventListener(name, () => { lastMove = Date.now(); }, { passive: true });
+  }
+  function flushTime() {
+    if (!pending || Store.status() === "loading") return;
+    Store.addSeconds("day-" + Core.dateKey(new Date()), pending).catch((e) => { console.error(e); });
+    pending = 0;
+    shareSoon();
+  }
+  document.addEventListener("visibilitychange", () => { if (document.hidden) flushTime(); });
+  addEventListener("pagehide", flushTime);
+
   setInterval(() => {
-    if (!session || !session.running || document.hidden) return;
+    if (!session || !session.running || document.hidden || Date.now() - lastMove > IDLE) return;
     session.seconds++;
+    if (++pending >= 30) flushTime();
     const time = main.querySelector(".dock .time");
     if (time) time.textContent = Core.formatTime(session.seconds);
   }, 1000);
 
   addEventListener("scroll", updateProgress, { passive: true });
-  addEventListener("hashchange", async () => { await draw(); scrollTo(0, 0); });
+  addEventListener("hashchange", async () => { flushTime(); await draw(); scrollTo(0, 0); });
   Store.onChange(draw);
   Store.start();
   draw();

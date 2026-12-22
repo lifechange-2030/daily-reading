@@ -1,22 +1,50 @@
-// 로그인한 본인만 자기 읽기 기록을 읽고 쓰게 하는 Firestore 규칙
+// 자기 기록은 본인만, 친구 방의 기록 요약은 같은 방 사람만 보게 하는 Firestore 규칙
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{uid}/records/{articleId} {
-      function isOwner() {
-        return request.auth != null && request.auth.uid == uid;
-      }
+    function isUser(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid}/records/{recordId} {
       function isRecord(d) {
-        return d.keys().hasOnly(['date', 'seconds', 'lang', 'score', 'total', 'marks'])
+        return d.keys().hasOnly(['date', 'seconds', 'lang', 'score', 'total', 'marks', 'note', 'saved', 'code'])
           && (!('date' in d) || (d.date is string && d.date.size() == 10))
           && (!('seconds' in d) || (d.seconds is int && d.seconds >= 0))
           && (!('lang' in d) || d.lang in ['ko', 'en', 'de'])
           && (!('score' in d) || (d.score is int && d.score >= 0))
           && (!('total' in d) || (d.total is int && d.total >= 0))
-          && (!('marks' in d) || (d.marks is list && d.marks.size() <= 50));
+          && (!('marks' in d) || (d.marks is list && d.marks.size() <= 200))
+          && (!('note' in d) || (d.note is string && d.note.size() <= 4000))
+          && (!('saved' in d) || d.saved is bool)
+          && (!('code' in d) || (d.code is string && d.code.size() <= 10));
       }
-      allow read, delete: if isOwner();
-      allow create, update: if isOwner() && articleId.size() <= 80 && isRecord(request.resource.data);
+      allow read, delete: if isUser(uid);
+      allow create, update: if isUser(uid) && recordId.size() <= 80 && isRecord(request.resource.data);
+    }
+
+    // 방 코드를 아는 로그인한 사람만 방이 있는지 볼 수 있고, 방 목록은 아무도 볼 수 없다
+    match /rooms/{code} {
+      allow get: if request.auth != null;
+      allow create: if request.auth != null && code.matches('[a-z0-9]{10}')
+        && request.resource.data.keys().hasOnly(['owner']) && request.resource.data.owner == request.auth.uid;
+
+      match /members/{uid} {
+        function isMember() {
+          return request.auth != null
+            && exists(/databases/$(database)/documents/rooms/$(code)/members/$(request.auth.uid));
+        }
+        function isSummary(d) {
+          return d.keys().hasOnly(['name', 'days', 'texts'])
+            && d.name is string && d.name.size() <= 20
+            && d.days is map && d.days.size() <= 31
+            && d.texts is map && d.texts.size() <= 60;
+        }
+        allow read: if isMember();
+        allow create, update: if isUser(uid) && isSummary(request.resource.data)
+          && exists(/databases/$(database)/documents/rooms/$(code));
+        allow delete: if isUser(uid);
+      }
     }
   }
 }
