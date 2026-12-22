@@ -19,9 +19,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 16397, en: 6917, de: 6445 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
-      ko: "시험지를 멧돼지로 읽는 몸, 그냥 있는 연습",
-      en: "When Your Body Mistakes an Exam for a Wild Boar",
-      de: "Wenn der Körper die Prüfung für ein Wildschwein hält"
+      ko: "김주환 교수의 내면소통명상 강연 4시간 풀 버전",
+      en: "Joohan Kim’s Inner Communication Meditation: The Full Four-Hour Lecture",
+      de: "Joohan Kims Meditation der inneren Kommunikation: Der ganze Vortrag in vier Stunden"
     }
   },
   {
@@ -32,9 +32,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 6005, en: 2272, de: 2140 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
-      ko: "증상보다 훨씬 먼저 시작되는 병",
-      en: "The Disease That Starts Long Before Its Symptoms",
-      de: "Die Krankheit, die lange vor den Symptomen beginnt"
+      ko: "인지 저하 전문가: 30대에 시작되어 70대에 목숨을 앗아 가는 병",
+      en: "Cognitive Decline Expert: The Disease That Starts in Your 30s but Kills You in Your 70s",
+      de: "Expertin für geistigen Abbau: Die Krankheit, die mit 30 beginnt und mit 70 tötet"
     }
   },
   {
@@ -45,9 +45,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5401, en: 2175, de: 1981 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
-      ko: "뱃속 정원이 뇌까지 지켜 줄까",
-      en: "The Garden in Your Gut: Can It Protect Your Brain?",
-      de: "Der Garten im Bauch: Schützt er auch das Gehirn?"
+      ko: "장내 미생물 의사: 의사들이 틀렸다! 완벽한 장 건강을 위해 먹어야 할 3가지 음식",
+      en: "The Microbiome Doctor: Doctors Were Wrong! The 3 Foods You Should Eat for Perfect Gut Health",
+      de: "Der Mikrobiom-Arzt: Die Ärzte lagen falsch! 3 Lebensmittel für einen gesunden Darm"
     }
   },
   {
@@ -58,9 +58,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5645, en: 2244, de: 2046 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "집을 살까, 자유를 살까",
-      en: "Buy a House or Buy Your Freedom?",
-      de: "Ein Haus kaufen oder die Freiheit?"
+      ko: "자동 수입 전문가: 집을 사면 세 들어 살 때보다 가난해진다!",
+      en: "Passive Income Expert: Buying a House Makes You Poorer Than Renting!",
+      de: "Experte für passives Einkommen: Ein Hauskauf macht dich ärmer als Mieten!"
     }
   },
   {
@@ -71,9 +71,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5656, en: 2243, de: 2094 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
-      ko: "살은 인슐린 탓일까, 열량 탓일까",
-      en: "Is Insulin to Blame for Body Fat, or Are Calories?",
-      de: "Macht Insulin dick, oder sind es die Kalorien?"
+      ko: "인슐린 전문가: 간에 쌓인 지방을 빼는 법",
+      en: "Insulin Expert: How to “Drain” Your Liver of Fat",
+      de: "Insulin-Experte: So wird deine Leber das Fett los"
     }
   },
   {
@@ -84,9 +84,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5376, en: 2161, de: 1981 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "빚이라는 지렛대에는 끝이 두 개 있다",
-      en: "Debt Is a Lever with Two Ends",
-      de: "Schulden sind ein Hebel mit zwei Enden"
+      ko: "독일의 추락에서 이익을 얻는 법",
+      en: "How to Profit from Germany’s Crash",
+      de: "So profitierst du von Deutschlands Absturz"
     }
   },
   {
@@ -97,9 +97,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5641, en: 2229, de: 1960 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
-      ko: "뇌에 좋다는 조언들, 증거는 얼마나 튼튼할까?",
-      en: "Good for your brain? How solid the evidence really is",
-      de: "Gut fürs Gehirn? Wie belastbar die Belege wirklich sind"
+      ko: "과학이 뒷받침하지만 대부분 모르고 지나치는 뇌 건강법 6가지",
+      en: "The 6 Science-Backed Brain Fixes Most People Are Ignoring!",
+      de: "Die 6 wissenschaftlich belegten Gehirn-Tipps, die die meisten ignorieren!"
     }
   },
   {
@@ -110,9 +110,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5566, en: 2158, de: 1985 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
-      ko: "쓰러지지 말자, 앞으로 30분만",
-      en: "Half an Hour Without Falling",
-      de: "Noch eine halbe Stunde nicht umfallen"
+      ko: "전직 여성 임원: 성공한 여성들이 말하지 않는 것",
+      en: "Former Executive: What Successful Women Keep Quiet About",
+      de: "Ex-Managerin: Was erfolgreiche Frauen verschweigen"
     }
   },
   {
@@ -123,9 +123,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5438, en: 2146, de: 1967 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "거울 속의 백만장자, 60만 유로면 충분할까",
-      en: "The Millionaire in the Mirror: Are 600,000 Euros Enough?",
-      de: "Der Millionär im Spiegel: Reichen 600.000 Euro?"
+      ko: "돈 관리, 이 영상 하나면 충분하다",
+      en: "The Only Video About Finance You Need",
+      de: "Das einzige Video über Finanzen, das du brauchst"
     }
   },
   {
@@ -136,9 +136,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5319, en: 2112, de: 1921 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "90일의 약속, 17년의 시험",
-      en: "Ninety Days Promised, Seventeen Years Spent",
-      de: "90 Tage versprochen, 17 Jahre gebraucht"
+      ko: "자동 수입 전문가: 90일 안에 한 달 1만 달러 버는 법!",
+      en: "Passive Income Expert: How to Make $10K per Month in 90 Days!",
+      de: "Experte für passives Einkommen: So verdienst du in 90 Tagen 10.000 Dollar im Monat!"
     }
   },
   {
@@ -149,9 +149,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5694, en: 2190, de: 1994 },
     field: { ko: "보안", en: "Security", de: "Sicherheit" },
     title: {
-      ko: "끊고 다시 거는 1분, 해커가 싫어하는 시간",
-      en: "The One-Minute Gap That Hackers Hate",
-      de: "Die eine Minute, die Hacker hassen"
+      ko: "해커: 우리는 5분이면 당신을 해킹한다!",
+      en: "Hacker: How We Get You in 5 Minutes!",
+      de: "Hacker: So kriegen wir dich in 5 Minuten!"
     }
   },
   {
@@ -162,9 +162,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5502, en: 2177, de: 2015 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "해자 없는 성: ‘빅 쇼트’의 투자자가 AI를 의심하는 까닭",
-      en: "A castle without a moat: why the “Big Short” investor doubts AI",
-      de: "Burg ohne Graben: Warum der „Big Short“-Investor an KI zweifelt"
+      ko: "억만장자의 경고: AI 거품은 거대한 거짓말이다! | 스티브 아이즈먼",
+      en: "Billionaire’s Warning: The AI Bubble Is a Massive Lie! | Steve Eisman",
+      de: "Warnung eines Milliardärs: Die KI-Blase ist eine riesige Lüge! | Steve Eisman"
     }
   },
   {
@@ -175,9 +175,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5478, en: 2111, de: 1995 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
-      ko: "운은 정말 우연일까? 스탠퍼드에서 가르치는 운 만드는 법",
-      en: "Is luck really chance? How to make more of your own",
-      de: "Ist Glück wirklich Zufall? Wie man mehr davon schafft"
+      ko: "운을 연구하는 신경과학자: 작은 습관이 당신의 미래를 결정한다! | 티나 실리그",
+      en: "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
+      de: "Neurowissenschaftlerin und Glücksforscherin: Diese kleinen Gewohnheiten entscheiden über deine Zukunft! | Dr. Tina Seelig"
     }
   },
   {
@@ -188,9 +188,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5107, en: 2026, de: 1856 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
-      ko: "AI 투자 붐은 무너질까? 남의 돈으로 짓는 미래",
-      en: "Will the AI boom collapse? A future built with other people’s money",
-      de: "Bricht der KI-Boom zusammen? Eine Zukunft, gebaut mit fremdem Geld"
+      ko: "2027년에 닥칠 AI발 금융 붕괴, 준비되어 있는가?",
+      en: "Are You Ready for the AI Financial Meltdown Coming in 2027?",
+      de: "Bist du bereit für den KI-Finanzcrash, der 2027 kommt?"
     }
   },
   {
@@ -201,9 +201,9 @@ window.ARTICLE_INDEX = [
     size: { ko: 5597, en: 2151, de: 2108 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
-      ko: "새해 결심은 왜 실패할까? 자신을 몰아세우지 않고 바뀌는 법",
-      en: "Why do resolutions fail? How to change without bullying yourself",
-      de: "Warum scheitern gute Vorsätze? Sich ändern, ohne sich fertigzumachen"
+      ko: "세계 최고 CEO들의 코치: 뇌가 목표를 포기하게 만든다, 해결책은 이것! | 조 허드슨",
+      en: "Coach to the World’s Best CEOs: Your Brain Makes You Quit Your Goals, Here’s the Fix! | Joe Hudson",
+      de: "Coach der weltbesten CEOs: Dein Gehirn lässt dich deine Ziele aufgeben, hier ist die Lösung! | Joe Hudson"
     }
   }
 ];
