@@ -106,7 +106,27 @@
     return new TextDecoder().decode(new Uint8Array(name.slice(2).match(/../g).map((h) => parseInt(h, 16))));
   }
 
+  // 형광펜 기록. 숫자는 문단 전체(모든 언어), "ko:3:16-47"은 한국어 본문 3번 문단의 16~47번째 글자
+  function parseMark(mark) {
+    const m = /^(\w\w):(\d+):(\d+)-(\d+)$/.exec(mark);
+    return m ? { lang: m[1], paragraph: +m[2], start: +m[3], end: +m[4] } : { paragraph: mark };
+  }
+  function markRanges(marks, lang, paragraph, length) {
+    if (marks.includes(paragraph)) return [{ start: 0, end: length, mark: paragraph }];
+    return marks.map((mark) => ({ ...parseMark(mark), mark }))
+      .filter((m) => m.lang === lang && m.paragraph === paragraph).sort((a, b) => a.start - b.start);
+  }
+  // 겹치거나 맞닿은 곳은 하나로 합친다
+  function addMark(marks, lang, paragraph, start, end) {
+    if (marks.includes(paragraph)) return marks;
+    const joined = markRanges(marks, lang, paragraph).filter((m) => m.start <= end && m.end >= start);
+    const from = Math.min(start, ...joined.map((m) => m.start));
+    const to = Math.max(end, ...joined.map((m) => m.end));
+    return [...marks.filter((m) => !joined.some((j) => j.mark === m)), `${lang}:${paragraph}:${from}-${to}`];
+  }
+
   globalThis.Core = {
-    dateKey, streak, formatTime, sentenceWith, minutes, daily, total, daysAgo, shared, cleanId, idProblem, idToEmail, emailToId
+    dateKey, streak, formatTime, sentenceWith, minutes, daily, total, daysAgo, shared, cleanId, idProblem, idToEmail, emailToId,
+    parseMark, markRanges, addMark
   };
 })();

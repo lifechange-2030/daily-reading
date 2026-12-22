@@ -124,9 +124,9 @@
         localStorage.setItem("daily-reading:size", size);
         draw();
       } }, ...["small", "normal", "large"].map((v, i) => el("option", { value: v, selected: v === size }, t().sizes[i]))),
-      el("button", { type: "button", "aria-pressed": String(Boolean(s.marking)), onclick: () => { s.marking = !s.marking; draw(); } }, t().mark),
+      el("button", { type: "button", onclick: () => Marker.choose() }, t().mark),
       themeButton({}, t().theme),
-      s.marking ? el("span", { className: "meta" }, t().markHint) : "");
+      el("span", { className: "meta" }, t().dragHint));
     return [
       el("div", { className: "bar" },
         el("a", { className: "round", href: "#/", "aria-label": t().back }, icon("back")),
@@ -230,25 +230,10 @@
     const m = INDEX.find((x) => x.id === id);
     if (!m) throw new Error("없는 글: " + id);
     const a = await loadArticle(id);
-    if (!session || session.id !== id) session = { id, seconds: 0, running: true, marking: false, picks: [], checked: false };
+    if (!session || session.id !== id) session = { id, seconds: 0, running: true, picks: [], checked: false };
     const s = session;
 
-    const body = el("div", { className: "body " + size + (s.marking ? " marking" : "") }, ...a.body[lang].map((text, i) => {
-      if (text.startsWith("## ")) return el("h2", {}, text.slice(3));
-      const p = el("p", {}, el("span", {}, text));
-      const paint = () => p.classList.toggle("marked", ((Store.records()[id] || {}).marks || []).includes(i));
-      const toggle = () => {
-        if (!s.marking) return;
-        const marks = (Store.records()[id] || {}).marks || [];
-        save(id, { marks: marks.includes(i) ? marks.filter((x) => x !== i) : [...marks, i] });
-        paint();
-      };
-      p.addEventListener("click", toggle);
-      p.addEventListener("keydown", (e) => { if (e.key === "Enter") toggle(); });
-      if (s.marking) p.tabIndex = 0;
-      paint();
-      return p;
-    }));
+    const body = Marker.body(id, "body " + size, a.body[lang]);
 
     return [el("article", { className: "read" },
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
@@ -305,7 +290,6 @@
 
   async function finish(id) {
     session.running = false;
-    session.marking = false;
     const before = Store.records()[id] || {};
     flushTime();
     // 다시 읽어도 처음 읽은 날과 시간을 남긴다. 다시 읽은 시간은 날짜별 시간에 더해진다
@@ -361,6 +345,7 @@
         button));
   }
 
+  const Marker = window.makeMarker({ el, t, getLang: () => lang, save });
   const Pages = window.makePages({ el, icon, t, getLang: () => lang, save, draw, isDone, loadArticle, toast, summaryNow });
 
   async function draw() {
@@ -378,6 +363,7 @@
       nodes = [el("p", {}, page === "duel" ? t().duelError : t().articleError)];
     }
     if (mine !== drawId) return; // 그리는 사이 다른 화면으로 옮겨 감
+    Marker.hide();
     drawTop(page);
     main.replaceChildren(...nodes.filter(Boolean));
     updateProgress();

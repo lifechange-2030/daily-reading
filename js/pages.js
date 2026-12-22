@@ -180,11 +180,13 @@ window.makePages = function ({ el, icon, t, getLang, save, draw, isDone, loadArt
       list.length ? null : el("p", {}, t().historyEmpty),
       ...list.map((m, i) => {
         const body = texts[i].body[getLang()];
-        const marks = [...(recs[m.id].marks || [])].sort((a, b) => a - b).filter((n) => body[n]);
+        // 일부만 칠한 곳은 칠한 언어 그대로 보여 준다
+        const marks = (recs[m.id].marks || []).map(Core.parseMark).sort((a, b) => a.paragraph - b.paragraph || (a.start || 0) - (b.start || 0))
+          .map((k) => (k.lang ? { lang: k.lang, text: (texts[i].body[k.lang][k.paragraph] || "").slice(k.start, k.end) } : { text: body[k.paragraph] })).filter((k) => k.text);
         return el("details", { className: "entry" },
           el("summary", {}, el("strong", {}, m.title[getLang()]),
             el("span", { className: "meta" }, [recs[m.id].date, t().markCount(marks.length), recs[m.id].note ? t().note : null].filter(Boolean).join(" · "))),
-          ...marks.map((n) => el("blockquote", {}, body[n])),
+          ...marks.map((k) => el("blockquote", { lang: k.lang || getLang() }, k.text)),
           noteBox(m.id),
           el("a", { className: "link", href: "#/read/" + m.id }, t().openText));
       })

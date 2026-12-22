@@ -85,6 +85,19 @@ test("날짜별 기록과 친구에게 보일 요약", () => {
   assert.ok(!/비밀|marks|note|code/.test(JSON.stringify(out)));
 });
 
+test("형광펜", () => {
+  let m = Core.addMark([], "ko", 3, 10, 20);
+  assert.deepEqual([...m], ["ko:3:10-20"]);
+  m = Core.addMark(m, "ko", 3, 15, 30); // 겹치면 합친다
+  assert.deepEqual([...m], ["ko:3:10-30"]);
+  m = Core.addMark(Core.addMark(m, "ko", 3, 40, 50), "en", 3, 0, 5);
+  assert.equal(m.length, 3);
+  assert.deepEqual([...Core.markRanges(m, "ko", 3, 99)].map((r) => [r.start, r.end]), [[10, 30], [40, 50]]);
+  assert.deepEqual([...Core.markRanges([3, "ko:4:1-2"], "de", 3, 99)].map((r) => [r.start, r.end]), [[0, 99]]); // 예전 문단 전체 기록
+  assert.equal(Core.markRanges(m, "de", 3, 99).length, 0);
+  assert.deepEqual([...Core.addMark([3], "ko", 3, 1, 2)], [3]);
+});
+
 test("아이디", () => {
   assert.equal(Core.cleanId(" Minsu "), "minsu");
   for (const id of ["minsu", "민수", "kim.minsu", "a_1", "jörg", "가나다라마바사아자차"]) {
