@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261222-gift-of-the-magi",
+    date: "2026-12-22",
+    size: { ko: 8449, en: 3421, de: 3177 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "1달러 87센트와 크리스마스 선물 두 개",
+      en: "One Dollar Eighty-Seven and Two Christmas Gifts",
+      de: "Ein Dollar siebenundachtzig und zwei Weihnachtsgeschenke"
+    }
+  },
+  {
     id: "20261221-just-being",
     video: "ll9x3zY9qZY",
     published: "2024-04-28",

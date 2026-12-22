@@ -1,0 +1,24 @@
+<!-- 동방박사의 선물 표지: 창밖의 별, 벽에 비친 회중시계와 긴 머리, 탁자 위의 빗과 시곗줄 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#8f4a3d"/>
+  <path d="M0 340h640v120H0z" fill="#e2c391"/>
+  <path d="M0 340h640v12H0z" fill="#c39f68"/>
+  <rect x="238" y="44" width="164" height="212" rx="4" fill="#e9dcc3"/>
+  <path d="M250 56h66v90h-66zM324 56h66v90h-66zM250 154h66v90h-66zM324 154h66v90h-66z" fill="#22384f"/>
+  <path d="M357 72l5 19 19 5-19 5-5 23-5-23-19-5 19-5z" fill="#f3cf73"/>
+  <g fill="#e9dcc3"><circle cx="270" cy="84" r="3"/><circle cx="298" cy="120" r="3"/><circle cx="274" cy="182" r="3"/><circle cx="302" cy="214" r="3"/><circle cx="342" cy="188" r="3"/><circle cx="374" cy="220" r="3"/></g>
+  <path d="M72 340c2-62 14-84 44-94l52 0c30 10 42 32 44 94z" fill="#7a3c31"/>
+  <path d="M142 62c-34 0-50 24-48 58 2 40-18 70-14 112 4 34-6 58-14 82 18-4 22-10 28-18 0 14-4 22-8 30 22-4 30-14 36-26 4 12 4 20 2 28 18-6 28-18 34-32 4 10 8 18 18 26 2-12 4-20 2-32 8 10 16 14 28 16-14-22-12-46-10-74 4-42-14-72-12-112 2-34-12-58-42-58z" fill="#5e2b22"/>
+  <path d="M142 66c-14 40-30 90-32 200M144 66c-2 60-4 130-2 210M148 66c14 44 26 100 26 200" fill="none" stroke="#8f4a3d" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#7a3c31" stroke-width="12"><circle cx="508" cy="190" r="62"/><circle cx="508" cy="106" r="14"/><path d="M508 150v40l26 18" stroke-linecap="round"/></g>
+  <path d="M84 366h196l20 62H64z" fill="#2f5d62"/>
+  <path d="M100 374h164l12 44H88z" fill="#f4ead6"/>
+  <path d="M130 386q52-22 104 0l2 10H128z" fill="#6b3a1e"/>
+  <path d="M132 394v18M144 394v18M156 394v18M168 394v18M180 394v18M192 394v18M204 394v18M216 394v18M230 394v18" stroke="#6b3a1e" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f3cf73"><circle cx="152" cy="386" r="4"/><circle cx="182" cy="382" r="4"/><circle cx="212" cy="386" r="4"/></g>
+  <path d="M360 366h196l20 62H340z" fill="#a8392f"/>
+  <path d="M376 374h164l12 44H364z" fill="#f4ead6"/>
+  <path d="M392 404c20-34 40-26 58-8s42 14 72-14" fill="none" stroke="#7d8790" stroke-width="7" stroke-dasharray="1 10" stroke-linecap="round"/>
+  <path d="M392 404c20-34 40-26 58-8s42 14 72-14" fill="none" stroke="#7d8790" stroke-width="2"/>
+  <circle cx="390" cy="406" r="6" fill="none" stroke="#7d8790" stroke-width="3"/>
+</svg>
