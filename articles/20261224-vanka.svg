@@ -1,0 +1,30 @@
+<!-- 반카 표지: 어두운 창에 비친 촛불과 멀리 보이는 시골 교회, 긴 의자 위의 편지와 봉투, 잉크병 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#4a3f4f"/>
+  <rect x="150" y="34" width="340" height="270" rx="4" fill="#c9a97c"/>
+  <path d="M166 50h308v238H166z" fill="#1d2f47"/>
+  <g fill="#f4ead6"><circle cx="196" cy="82" r="3"/><circle cx="238" cy="112" r="2.5"/><circle cx="282" cy="74" r="3"/><circle cx="352" cy="96" r="2.5"/><circle cx="392" cy="70" r="3"/><circle cx="440" cy="104" r="3"/><circle cx="214" cy="150" r="2.5"/><circle cx="452" cy="156" r="2.5"/><circle cx="300" cy="128" r="2"/></g>
+  <path d="M166 246q70-30 150-10t158-12v64H166z" fill="#dfe6ea"/>
+  <path d="M372 236v-54h44v54z" fill="#93a5b4"/>
+  <path d="M366 184l28-26 28 26z" fill="#f4ead6"/>
+  <path d="M394 158v-20M387 145h14" stroke="#f4ead6" stroke-width="4"/>
+  <path d="M386 236v-22a8 8 0 0 1 16 0v22z" fill="#d9523f"/>
+  <path d="M196 246v-22h48v22z" fill="#6b4a3a"/>
+  <path d="M188 226l32-24 32 24z" fill="#f4ead6"/>
+  <rect x="212" y="230" width="14" height="12" fill="#f3cf73"/>
+  <path d="M314 50h12v238h-12zM166 160h308v10H166z" fill="#c9a97c"/>
+  <path d="M0 340h640v36H0z" fill="#a8713f"/>
+  <path d="M0 376h640v84H0z" fill="#37303d"/>
+  <path d="M60 376h40v84H60zM540 376h40v84h-40z" fill="#83552d"/>
+  <path d="M236 330l150-10 18 38-160 8z" fill="#f4ead6"/>
+  <path d="M256 338l110-7M260 346l118-7M264 354l84-5" stroke="#7d7487" stroke-width="3" stroke-linecap="round"/>
+  <path d="M420 324h92v44h-92z" fill="#e2c391"/>
+  <path d="M420 324l46 26 46-26" fill="none" stroke="#a8713f" stroke-width="3"/>
+  <path d="M144 366v-26q0-8 10-10v-12h24v12q10 2 10 10v26z" fill="#22384f"/>
+  <path d="M166 322l34-78" stroke="#c9a97c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M68 362h56v8H68z" fill="#c9a97c"/>
+  <path d="M84 362v-74h24v74z" fill="#f4ead6"/>
+  <circle cx="96" cy="262" r="44" fill="#f3cf73" opacity=".22"/>
+  <path d="M96 232q20 26 0 50-20-24 0-50z" fill="#f3cf73"/>
+  <path d="M96 252q9 14 0 28-9-14 0-28z" fill="#d9523f"/>
+</svg>

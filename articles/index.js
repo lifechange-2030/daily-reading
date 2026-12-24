@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261224-vanka",
+    date: "2026-12-24",
+    size: { ko: 7920, en: 3221, de: 2972 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "주소 없는 크리스마스 편지",
+      en: "A Christmas Letter Without an Address",
+      de: "Ein Weihnachtsbrief ohne Adresse"
+    }
+  },
+  {
     id: "20261224-business-ideas-2027",
     video: "xxu6uc6Xxdc",
     published: "2026-12-21",
