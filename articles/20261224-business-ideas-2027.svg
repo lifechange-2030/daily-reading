@@ -1,0 +1,19 @@
+<!-- 사업 아이디어 글 표지: 작은 가판대와 언덕 위로 밀어 올리는 큰 바위 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#f3e6cf"/>
+  <circle cx="118" cy="98" r="44" fill="#eeb64c"/>
+  <path d="M0 392h270c110-8 210-90 370-206v274H0z" fill="#7fa08a"/>
+  <path d="M0 412h300c120-6 220-62 340-140v188H0z" fill="#5f8571"/>
+  <circle cx="500" cy="182" r="76" fill="#7b7f86"/>
+  <path d="M456 150c16-22 40-30 62-26M470 214c22 14 46 14 66 0" fill="none" stroke="#5d6168" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="372" cy="196" r="19" fill="#d79a72"/>
+  <path d="M368 222l-26 62" stroke="#b5523b" stroke-width="30" stroke-linecap="round"/>
+  <path d="M372 232l52-20M366 246l60-10" stroke="#d79a72" stroke-width="11" stroke-linecap="round"/>
+  <path d="M342 288l26 32-10 46M338 290l-26 40-26 46" fill="none" stroke="#33475b" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 268h10v136H58zM218 268h10v136h-10z" fill="#7a5238"/>
+  <path d="M46 334h194v70H46z" fill="#c98b3c"/>
+  <path d="M38 322h210v16H38z" fill="#8f5f35"/>
+  <path d="M34 224h218l14 48H20z" fill="#f8f1e3"/>
+  <path d="M34 224h36l-9 48H20zM107 224h36v48h-41zM180 224h36l9 48h-41z" fill="#c4513d"/>
+  <g><path d="M82 302h28l-5 20H87zM129 302h28l-5 20h-18zM176 302h28l-5 20h-18z" fill="#4f7d8c"/><path d="M78 302c0-12 8-18 18-18s18 6 18 18zM125 302c0-12 8-18 18-18s18 6 18 18zM172 302c0-12 8-18 18-18s18 6 18 18z" fill="#e79aa4"/></g>
+</svg>

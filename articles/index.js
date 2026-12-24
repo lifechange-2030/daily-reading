@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261224-business-ideas-2027",
+    video: "xxu6uc6Xxdc",
+    published: "2026-12-21",
+    date: "2026-12-24",
+    size: { ko: 14395, en: 5633, de: 5167 },
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "패시브 인컴 전문가들: 2027년의 이 기회를 아직 아무도 보지 못한다! | 대니얼 프리스틀리 & 크리스 코너",
+      en: "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
+      de: "Experten für passives Einkommen: Diese Chance für 2027 sieht noch niemand! | Daniel Priestley & Chris Koerner"
+    }
+  },
+  {
     id: "20261223-russian-ambassador-war",
     video: "Tlj7LbR_c6g",
     published: "2026-09-05",
