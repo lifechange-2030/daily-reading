@@ -274,17 +274,20 @@
     return button;
   }
 
+  // 영상 순서대로는 접어 둔다. 화면을 다시 그려도 펼친 상태를 지키려고 펼친 글을 기억한다
+  let flowOpen = null;
   function summary(a) {
     const clock = (s) => (s >= 3600 ? Math.floor(s / 3600) + ":" : "") + Core.formatTime(s % 3600);
     return el("section", { id: "summary" }, el("h2", {}, t().summary),
       el("p", { className: "meta" }, t().summaryNote),
       el("h3", {}, t().gist),
       el("ul", {}, ...a.summary.gist[lang].map((x) => el("li", {}, x))),
-      el("h3", {}, t().flow),
-      ...a.summary.parts.map((p) => el("div", { className: "part" },
+      el("details", { className: "flow", open: flowOpen === a, ontoggle: (e) => { if (e.target.isConnected) flowOpen = e.target.open ? a : null; } },
+        el("summary", {}, el("h3", {}, t().flow), icon("down")),
+        ...a.summary.parts.map((p) => el("div", { className: "part" },
         el("a", { href: `${a.source.url}&t=${p.at}s`, target: "_blank", rel: "noopener", "aria-label": t().watchFrom(clock(p.at)) }, clock(p.at)),
         el("h4", {}, p[lang].h),
-        el("p", {}, p[lang].p))));
+        el("p", {}, p[lang].p)))));
   }
 
   // 사실 확인: 영상의 주장마다 판정과 근거 링크
