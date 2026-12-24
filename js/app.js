@@ -81,7 +81,9 @@
 
   const route = () => location.hash.replace(/^#\/?/, "").split("/");
   const isDone = (id) => Boolean((Store.records()[id] || {}).date);
-  const metaLine = (m) => `${m.field[lang]} · ${m.date}${isDone(m.id) ? " · " + t().done : ""}`;
+  // 읽은 글은 처음 읽는 데 걸린 시간도 보인다. 측정을 취소한 글(0초)은 "읽음"만
+  const spent = (s) => (s ? " · " + t().duration(Math.floor(s / 3600), Math.floor(s / 60) % 60, s) : "");
+  const metaLine = (m) => `${m.field[lang]} · ${m.date}${isDone(m.id) ? " · " + t().done + spent(Store.records()[m.id].seconds) : ""}`;
   const minutes = (m) => el("small", { className: "mins" }, t().minutes(Core.minutes(m.size, lang)));
 
   function langButtons() {
