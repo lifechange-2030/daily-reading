@@ -1,0 +1,25 @@
+<!-- AI 경고 글 표지: 새끼 호랑이와 마주 앉은 사람, 뒤에는 이어진 신경망 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#dfe7e6"/>
+  <path d="M90 80L220 50M90 80L220 130M90 170L220 50M90 170L220 130M220 50L350 90M220 130L350 90M220 130L350 175M350 90L480 55M350 90L480 135M350 175L480 135M350 175L480 215M480 55L580 105M480 135L580 105M480 215L580 105" stroke="#9db6b8" stroke-width="4" fill="none"/>
+  <g fill="#5d8c92"><circle cx="90" cy="80" r="15"/><circle cx="90" cy="170" r="15"/><circle cx="220" cy="50" r="15"/><circle cx="350" cy="175" r="15"/><circle cx="480" cy="55" r="15"/><circle cx="480" cy="215" r="15"/><circle cx="580" cy="105" r="15"/></g>
+  <g fill="#e2a03f"><circle cx="220" cy="130" r="17"/><circle cx="350" cy="90" r="17"/><circle cx="480" cy="135" r="17"/></g>
+  <path d="M0 372h640v88H0z" fill="#6f8f7b"/>
+  <path d="M112 392c0-78 22-124 66-124s66 46 66 124z" fill="#36506a"/>
+  <path d="M166 266h26v24l-13 14-13-14z" fill="#f4f0e6"/>
+  <circle cx="179" cy="232" r="36" fill="#e2b48f"/>
+  <path d="M143 232c-4-34 14-48 38-48 26 0 40 18 34 46-8-14-18-20-34-20-18 0-30 6-38 22z" fill="#eceae4"/>
+  <circle cx="194" cy="234" r="4" fill="#2f2620"/>
+  <path d="M222 306c22 14 42 22 70 24" stroke="#36506a" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <circle cx="302" cy="331" r="11" fill="#e2b48f"/>
+  <path d="M520 382c40-6 58-34 48-62" stroke="#d98b34" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M372 394c-6-60 22-94 76-94s86 36 84 94z" fill="#e59b41"/>
+  <path d="M470 304l10 34M496 314l4 36M518 338l-4 30" stroke="#4a3527" stroke-width="9" stroke-linecap="round"/>
+  <path d="M356 236l-8-34 32 14zM440 236l8-34-32 14z" fill="#e59b41"/>
+  <circle cx="398" cy="262" r="52" fill="#e59b41"/>
+  <ellipse cx="398" cy="284" rx="28" ry="20" fill="#f7ead4"/>
+  <path d="M398 214v20M380 218l4 16M416 218l-4 16M350 264h12M434 264h12" stroke="#4a3527" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="378" cy="256" r="7" fill="#2f2620"/><circle cx="418" cy="256" r="7" fill="#2f2620"/>
+  <path d="M390 274h16l-8 9z" fill="#4a3527"/>
+  <path d="M384 372h34v24h-34zM466 372h34v24h-34z" fill="#f7ead4"/>
+</svg>

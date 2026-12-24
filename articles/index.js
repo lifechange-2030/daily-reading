@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261225-hinton-ai-warning",
+    video: "giT0ytynSqg",
+    published: "2025-06-16",
+    date: "2026-12-25",
+    size: { ko: 11178, en: 4379, de: 4097 },
+    field: { ko: "과학", en: "Science", de: "Wissenschaft" },
+    title: {
+      ko: "AI의 대부: 그들은 계속 내 입을 막지만, 나는 경고하려 한다!",
+      en: "Godfather of AI: They Keep Silencing Me But I’m Trying to Warn Them!",
+      de: "Der Pate der KI: Sie bringen mich immer wieder zum Schweigen, aber ich versuche, sie zu warnen!"
+    }
+  },
+  {
     id: "20261224-vanka",
     date: "2026-12-24",
     size: { ko: 7920, en: 3221, de: 2972 },
