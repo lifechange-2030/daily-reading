@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261225-pearlman-read-people",
+    video: "4qfxHfBJ3Mw",
+    published: "2025-10-23",
+    date: "2026-12-25",
+    size: { ko: 11200, en: 4420, de: 4077 },
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "오즈 펄먼(멘털리스트): 이 작은 실수가 당신을 미움받게 한다! 이렇게 하면 거짓말하는 것이다!",
+      en: "Oz Pearlman (Mentalist): This Small Mistake Makes People Dislike You! They Do This, They’re Lying!",
+      de: "Oz Pearlman (Mentalist): Dieser kleine Fehler macht Sie unbeliebt! Wer das tut, lügt!"
+    }
+  },
+  {
     id: "20261225-hinton-ai-warning",
     video: "giT0ytynSqg",
     published: "2025-06-16",

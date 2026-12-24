@@ -1,0 +1,25 @@
+<!-- 멘털리스트 글 표지: 마주 앉아 이야기하는 두 사람과 펼친 수첩, 옆에 엎어 둔 카드 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9dfd0"/>
+  <circle cx="320" cy="196" r="164" fill="#f4ecdf"/>
+  <path d="M60 460c0-120 28-196 96-196s98 76 98 196z" fill="#2f5d62"/>
+  <path d="M386 460c0-120 30-196 98-196s96 76 96 196z" fill="#b8573f"/>
+  <path d="M140 232h34v44c-10 10-24 10-34 0z" fill="#c58d68"/>
+  <path d="M466 232h34v44c-10 10-24 10-34 0z" fill="#7f5439"/>
+  <circle cx="162" cy="190" r="52" fill="#d9a27c"/>
+  <circle cx="478" cy="190" r="52" fill="#945f41"/>
+  <path d="M110 194c-10-54 22-78 60-74 28 2 42 18 44 38-34 8-62 2-78-6-4 20-12 34-26 42z" fill="#3b2c28"/>
+  <path d="M530 206c14-58-18-90-56-86-30 2-46 20-48 42 30-2 56-8 74-20 4 24 14 42 30 64z" fill="#251c1a"/>
+  <path d="M193 186v8M447 186v8" stroke="#251c1a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M184 216c8 4 15 4 21 0M456 216c-8 4-15 4-21 0" fill="none" stroke="#6d3f30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M252 104h88c12 0 20 8 20 20v32c0 12-8 20-20 20h-62l-26 22v-22c-10-2-16-10-16-20v-32c0-12 6-20 16-20z" fill="#e2b04a"/>
+  <path d="M262 130h72M262 150h48" stroke="#fff6e2" stroke-width="8" stroke-linecap="round"/>
+  <path d="M0 376h640v84H0z" fill="#8a5a3c"/>
+  <path d="M0 376h640v12H0z" fill="#a06c49"/>
+  <path d="M232 402l84-10 6 46-96 8zM322 392l84 10 6 44-90-8z" fill="#fffaf0"/>
+  <path d="M316 392l6 46" stroke="#c9b79c" stroke-width="4"/>
+  <path d="M250 412l48-6M248 426l50-5M342 406l46 6M344 421l46 5" stroke="#7d93a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M408 384l34 44" stroke="#2b3f52" stroke-width="9" stroke-linecap="round"/>
+  <path d="M96 400l54-6 10 40-58 6z" fill="#274b73"/>
+  <path d="M106 407l37-4 6 25-39 4z" fill="none" stroke="#e9dfd0" stroke-width="3"/>
+</svg>
