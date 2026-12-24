@@ -37,6 +37,14 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
       }
       a.summary.parts.forEach((p, i, all) => assert.ok(i === 0 || p.at > all[i - 1].at, "요약 시각 순서"));
     }
+    // 2026-12-24부터 만드는 유튜브 글에는 사실 확인이 있어야 한다
+    if (meta.video && meta.date >= "2026-12-24") assert.ok(a.facts && a.facts.length >= 5, "사실 확인 5개 이상");
+    for (const f of a.facts || []) {
+      assert.ok(["true", "false", "disputed"].includes(f.verdict), "판정: " + f.verdict);
+      for (const l of LANGS) assert.ok(f[l].claim && f[l].why, `${l} 사실 확인`);
+      assert.ok(f.links.length >= 1, "근거 링크: " + f.ko.claim);
+      for (const x of f.links) assert.ok(x.title && /^https?:\/\//.test(x.url), "근거 링크: " + f.ko.claim);
+    }
     const count = (l) => a.body[l].join(" ").split(/\s+/).length;
     assert.deepEqual({ ...meta.size }, { ko: a.body.ko.join("").length, en: count("en"), de: count("de") }, "목록의 size");
     assert.equal(a.quiz.length, 5, "퀴즈 수");

@@ -144,6 +144,19 @@ main > p + section { margin-top: 24px; }
 .part h4 { margin: 0; font-size: 17px; line-height: 1.5; }
 .part p { grid-column: 2; line-height: 1.8; }
 
+/* 사실 확인 */
+.fact { padding: 20px 0; border-top: 1px solid var(--line); }
+.fact:first-of-type { margin-top: 16px; }
+.fact h3 { margin: 10px 0 6px; font-size: 17px; line-height: 1.5; }
+.fact p { line-height: 1.8; }
+.fact ul { margin-top: 8px; padding-left: 20px; }
+.fact li { margin-top: 4px; line-height: 1.6; overflow-wrap: anywhere; }
+.fact a { color: var(--green); text-decoration: underline; }
+.verdict { display: inline-block; padding: 2px 12px; border: 1px solid; border-radius: 99px; font-size: 13px; font-weight: 700; }
+.verdict.true { color: var(--green); }
+.verdict.false { color: var(--bad); }
+.verdict.disputed { color: var(--c2-ink); }
+
 /* 퀴즈 */
 #quiz, .read > section { margin-top: 48px; }
 #quiz form > .btn { width: 100%; }

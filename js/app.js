@@ -256,6 +256,7 @@
       s.running ? null : quiz(a, body),
       s.running ? null : el("section", {}, el("h2", {}, t().note), Pages.noteBox(id)),
       a.summary ? summary(a) : null,
+      a.facts ? facts(a) : null,
       el("section", {}, el("h2", {}, t().wordsIn), wordList(id, a)))];
   }
 
@@ -284,6 +285,17 @@
         el("a", { href: `${a.source.url}&t=${p.at}s`, target: "_blank", rel: "noopener", "aria-label": t().watchFrom(clock(p.at)) }, clock(p.at)),
         el("h4", {}, p[lang].h),
         el("p", {}, p[lang].p))));
+  }
+
+  // 사실 확인: 영상의 주장마다 판정과 근거 링크
+  function facts(a) {
+    return el("section", { id: "facts" }, el("h2", {}, t().facts),
+      el("p", { className: "meta" }, t().factsNote),
+      ...a.facts.map((f) => el("div", { className: "fact" },
+        el("span", { className: "verdict " + f.verdict }, t().verdicts[f.verdict]),
+        el("h3", {}, f[lang].claim),
+        el("p", {}, f[lang].why),
+        el("ul", {}, ...f.links.map((x) => el("li", {}, el("a", { href: x.url, target: "_blank", rel: "noopener" }, x.title)))))));
   }
 
   // 읽는 중 시계. 로그인했으면 오늘 읽은 시간을 모두 더해 보여 준다
