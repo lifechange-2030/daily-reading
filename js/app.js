@@ -432,8 +432,21 @@
     pending = 0;
     shareSoon();
   }
-  document.addEventListener("visibilitychange", () => { if (document.hidden) flushTime(); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) flushTime(); else refreshIndex(); });
   addEventListener("pagehide", flushTime);
+
+  // 켜 둔 화면으로 돌아오거나 홈으로 가면 글 목록을 다시 받아 새 글을 보여 준다(주소에 시각을 붙여 저장된 옛 목록을 피한다)
+  function refreshIndex() {
+    const script = el("script", { src: "articles/index.js?t=" + Date.now(), onload: () => {
+      const fresh = window.ARTICLE_INDEX;
+      window.ARTICLE_INDEX = INDEX;
+      script.remove();
+      if (fresh === INDEX || JSON.stringify(fresh) === JSON.stringify(INDEX)) return;
+      INDEX.splice(0, INDEX.length, ...fresh);
+      if (!route()[0]) draw();
+    }, onerror: () => script.remove() });
+    document.head.append(script);
+  }
 
   setInterval(() => {
     if (!session || !session.running || session.stopped || document.hidden || Date.now() - lastMove > IDLE) return;
@@ -449,8 +462,9 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
 
   addEventListener("scroll", updateProgress, { passive: true });
-  addEventListener("hashchange", async () => { flushTime(); await draw(); scrollTo(0, 0); });
+  addEventListener("hashchange", async () => { flushTime(); await draw(); scrollTo(0, 0); if (!route()[0]) refreshIndex(); });
   Store.onChange(draw);
   Store.start();
   draw();
+  refreshIndex();
 })();
