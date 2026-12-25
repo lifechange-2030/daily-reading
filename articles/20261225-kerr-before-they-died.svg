@@ -1,0 +1,22 @@
+<!-- 죽음을 앞둔 사람의 꿈 글 표지: 저녁빛이 드는 부엌 식탁과 찻잔, 비어 있는 의자, 창밖의 나무 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9e1d2"/>
+  <rect y="372" width="640" height="88" fill="#c9b699"/>
+  <rect x="180" y="44" width="280" height="214" rx="8" fill="#f7f2e6"/>
+  <rect x="194" y="58" width="252" height="186" fill="#f3cf96"/>
+  <circle cx="376" cy="150" r="34" fill="#fbe9c0"/>
+  <path d="M194 206c50-30 96-28 136-10s80 16 116-4v52H194z" fill="#8fa88f"/>
+  <path d="M250 214v-54" stroke="#6b5a48" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="250" cy="134" r="35" fill="#6f8f7b"/><circle cx="226" cy="150" r="21" fill="#7d9c86"/><circle cx="275" cy="151" r="20" fill="#7d9c86"/>
+  <path d="M320 58v186M194 150h252" stroke="#f7f2e6" stroke-width="9"/>
+  <path d="M166 34h38c4 90-6 160-38 232zM474 34h-38c-4 90 6 160 38 232z" fill="#a9bcc0"/>
+  <g stroke="#4f6b74" stroke-width="13" stroke-linecap="round" fill="none"><path d="M78 238v180M78 326h68v92M562 238v180M562 326h-68v92"/><path d="M78 262h4M562 262h-4"/></g>
+  <g fill="#6d8a93"><rect x="66" y="222" width="24" height="86" rx="12"/><rect x="550" y="222" width="24" height="86" rx="12"/></g>
+  <rect x="122" y="306" width="396" height="24" rx="12" fill="#9c6f4a"/>
+  <path d="M176 330l-12 96M464 330l12 96" stroke="#835b3b" stroke-width="15" stroke-linecap="round"/>
+  <path d="M190 276h48v12c0 12-9 18-24 18s-24-6-24-18z" fill="#fdfaf2"/><path d="M238 280c16-2 16 16-2 16" stroke="#fdfaf2" stroke-width="6" fill="none"/>
+  <path d="M402 276h48v12c0 12-9 18-24 18s-24-6-24-18z" fill="#fdfaf2"/><path d="M402 280c-16-2-16 16 2 16" stroke="#fdfaf2" stroke-width="6" fill="none"/>
+  <path d="M207 264c-6-9 6-13 0-23M421 264c-6-9 6-13 0-23" stroke="#fdfaf2" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M286 288h68c0 14-14 18-34 18s-34-4-34-18z" fill="#5d8c92"/>
+  <circle cx="304" cy="280" r="13" fill="#d98b34"/><circle cx="334" cy="280" r="13" fill="#c9683f"/><circle cx="319" cy="270" r="13" fill="#e2a03f"/>
+</svg>

@@ -1,6 +1,45 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261225-perlmutter-brain-habits",
+    video: "FRoQOzZRcpw",
+    published: "2026-11-12",
+    date: "2026-12-25",
+    size: { ko: 12082, en: 4810, de: 4433 },
+    field: { ko: "건강", en: "Health", de: "Gesundheit" },
+    title: {
+      ko: "지금 당신의 뇌를 망가뜨리는 다섯 가지 생활 습관은 무엇인가?",
+      en: "What Are The Five Lifestyle Habits Destroying Your Brain Right Now?",
+      de: "Welche fünf Lebensgewohnheiten zerstören gerade Ihr Gehirn?"
+    }
+  },
+  {
+    id: "20261225-cuban-market-crash",
+    video: "6VTSAs4Rsck",
+    published: "2026-10-26",
+    date: "2026-12-25",
+    size: { ko: 11716, en: 4648, de: 4304 },
+    field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
+    title: {
+      ko: "마크 큐번: 다음 시장 폭락에 관한 냉혹한 진실!",
+      en: "Mark Cuban: The Brutal Truth About The Next Market Crash!",
+      de: "Mark Cuban: Die brutale Wahrheit über den nächsten Börsencrash!"
+    }
+  },
+  {
+    id: "20261225-kerr-before-they-died",
+    video: "GlaSnROMqRY",
+    published: "2026-10-19",
+    date: "2026-12-25",
+    size: { ko: 8311, en: 3214, de: 3005 },
+    field: { ko: "삶", en: "Life", de: "Leben" },
+    title: {
+      ko: "나는 죽음을 앞둔 1,500명을 인터뷰했다, 내가 알아낸 것은 이것이다: 크리스토퍼 커 박사",
+      en: "I Interviewed 1,500 People Before They Died, Here Is What I Found: Dr Christopher Kerr",
+      de: "Ich habe 1.500 Menschen vor ihrem Tod befragt, und das habe ich herausgefunden: Dr. Christopher Kerr"
+    }
+  },
+  {
     id: "20261225-pearlman-read-people",
     video: "4qfxHfBJ3Mw",
     published: "2025-10-23",

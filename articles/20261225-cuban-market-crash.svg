@@ -1,0 +1,24 @@
+<!-- 큐번 거품 글 표지: 커다란 비눗방울 안에 든 데이터센터, 아래에서 줄을 잡고 올려다보는 사람 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e6ebe4"/>
+  <path d="M0 330L90 300 170 318 250 262 330 280 420 206 500 226 640 120V460H0z" fill="#d2ddd2"/>
+  <path d="M0 384h640v76H0z" fill="#6f8f7b"/>
+  <circle cx="386" cy="190" r="150" fill="#c5dde3"/>
+  <circle cx="386" cy="190" r="150" fill="none" stroke="#7fa9b5" stroke-width="6"/>
+  <path d="M276 144c14-38 42-62 78-72" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <circle cx="268" cy="176" r="7" fill="#fff"/>
+  <path d="M286 262V178h70v84zM362 262V140h74v122zM442 262V192h48v70z" fill="#36506a"/>
+  <path d="M276 262h224v14H276z" fill="#24384c"/>
+  <g fill="#e2a03f"><path d="M296 192h50v8h-50zM296 210h50v8h-50zM296 228h50v8h-50zM374 156h50v8h-50zM374 174h50v8h-50zM374 192h50v8h-50zM374 210h50v8h-50zM374 228h50v8h-50zM452 206h28v8h-28zM452 224h28v8h-28z"/></g>
+  <path d="M386 340C380 372 250 330 188 330" stroke="#a9713a" stroke-width="5" fill="none"/>
+  <path d="M116 408V330c0-26 16-40 38-40s38 14 38 40v78z" fill="#b0563f"/>
+  <path d="M176 318L200 328" stroke="#b0563f" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="206" cy="330" r="10" fill="#e2b48f"/>
+  <circle cx="156" cy="254" r="32" fill="#e2b48f"/>
+  <path d="M124 256c-4-32 12-44 36-42 14 1 22 8 24 16-22-2-36 4-40 28z" fill="#4a3527"/>
+  <circle cx="176" cy="250" r="4" fill="#2f2620"/>
+  <path d="M122 404h28v26h-28zM158 404h28v26h-28z" fill="#3c4650"/>
+  <circle cx="566" cy="84" r="26" fill="#d5e6ea" stroke="#7fa9b5" stroke-width="4"/>
+  <circle cx="586" cy="286" r="16" fill="#d5e6ea" stroke="#7fa9b5" stroke-width="4"/>
+  <circle cx="92" cy="96" r="20" fill="#d5e6ea" stroke="#7fa9b5" stroke-width="4"/>
+</svg>

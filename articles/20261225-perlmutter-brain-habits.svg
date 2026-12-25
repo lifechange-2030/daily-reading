@@ -1,0 +1,16 @@
+<!-- 뇌와 생활습관 글 표지: 강연장 한가운데를 지나는 점선과 양쪽에 앉은 청중 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#e9e3d6"/>
+  <path d="M0 210h640v250H0z" fill="#c9b89a"/>
+  <rect x="150" y="38" width="340" height="150" rx="12" fill="#f7f3ea"/>
+  <path d="M318 74c-14-20-46-16-52 6-24 0-34 26-20 42-8 22 14 40 34 32 10 14 32 12 38-4z" fill="#d98f7a"/>
+  <path d="M322 74c14-20 46-16 52 6 24 0 34 26 20 42 8 22-14 40-34 32-10 14-32 12-38-4z" fill="#e3a58f"/>
+  <path d="M270 92c12-4 22 2 24 14M260 124c12-6 26-2 30 10M370 92c-12-4-22 2-24 14M380 124c-12-6-26-2-30 10" stroke="#a9604e" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M320 196v264" stroke="#f7f3ea" stroke-width="7" stroke-dasharray="18 14"/>
+  <g fill="#36506a"><path d="M58 330c0-44 14-64 42-64s42 20 42 64z"/><path d="M498 330c0-44 14-64 42-64s42 20 42 64z"/><path d="M108 460c0-56 16-82 52-82s52 26 52 82z"/></g>
+  <g fill="#5d8c92"><path d="M188 330c0-44 14-64 42-64s42 20 42 64z"/><path d="M428 460c0-56 16-82 52-82s52 26 52 82z"/></g>
+  <g fill="#e2a03f"><path d="M368 330c0-44 14-64 42-64s42 20 42 64z"/><path d="M-8 460c0-56 12-82 42-82s46 26 46 82zM560 460c0-56 16-82 46-82s42 26 42 82z"/></g>
+  <g fill="#eceae4"><circle cx="100" cy="244" r="25"/><circle cx="410" cy="244" r="25"/><circle cx="480" cy="352" r="31"/></g>
+  <g fill="#5a4638"><circle cx="230" cy="244" r="25"/><circle cx="540" cy="244" r="25"/><circle cx="160" cy="352" r="31"/></g>
+  <g fill="#b9a088"><circle cx="34" cy="352" r="29"/><circle cx="606" cy="352" r="29"/></g>
+</svg>
