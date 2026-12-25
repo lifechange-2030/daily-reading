@@ -417,7 +417,7 @@ window.ARTICLE_INDEX = [
     video: "4QLWlcneJig",
     published: "2025-12-08",
     date: "2026-12-20",
-    size: { ko: 5319, en: 2112, de: 1921 },
+    size: { ko: 11892, en: 4656, de: 4195 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "자동 수입 전문가: 90일 안에 한 달 1만 달러 버는 법!",
@@ -430,7 +430,7 @@ window.ARTICLE_INDEX = [
     video: "_Zrqpgbb3n0",
     published: "2025-11-05",
     date: "2026-12-20",
-    size: { ko: 5694, en: 2190, de: 1994 },
+    size: { ko: 9342, en: 3644, de: 3186 },
     field: { ko: "보안", en: "Security", de: "Sicherheit" },
     title: {
       ko: "해커: 우리는 5분이면 당신을 해킹한다!",
@@ -443,7 +443,7 @@ window.ARTICLE_INDEX = [
     video: "4Unch--PmW0",
     published: "2026-11-23",
     date: "2026-12-20",
-    size: { ko: 5502, en: 2177, de: 2015 },
+    size: { ko: 10587, en: 4176, de: 3771 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "억만장자의 경고: AI 거품은 거대한 거짓말이다! | 스티브 아이즈먼",
