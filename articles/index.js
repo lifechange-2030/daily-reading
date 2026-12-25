@@ -172,7 +172,7 @@ window.ARTICLE_INDEX = [
     video: "pXlMKzcZlwM",
     published: "2026-02-09",
     date: "2026-12-23",
-    size: { ko: 14608, en: 6005, de: 5391 },
+    size: { ko: 14535, en: 5851, de: 5262 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "수면 박사: 새벽 3시에 깨면 이것은 하지 마라!",
@@ -185,7 +185,7 @@ window.ARTICLE_INDEX = [
     video: "41hN-AoEkFM",
     published: "2025-11-29",
     date: "2026-12-23",
-    size: { ko: 16210, en: 6729, de: 6019 },
+    size: { ko: 16823, en: 6657, de: 5873 },
     field: { ko: "삶", en: "Life", de: "Leben" },
     title: {
       ko: "우주가 당신을 돌본다 - 내가 살아 있는 증거다",
@@ -198,7 +198,7 @@ window.ARTICLE_INDEX = [
     video: "HZ-wvoUNwIM",
     published: "2025-10-01",
     date: "2026-12-23",
-    size: { ko: 11890, en: 4627, de: 4119 },
+    size: { ko: 11587, en: 4492, de: 3965 },
     field: { ko: "정치", en: "Politics", de: "Politik" },
     title: {
       ko: "충격받은 이민자 - 독일인은 어떻게 이렇게 눈이 멀 수 있는가?",
