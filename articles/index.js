@@ -211,7 +211,7 @@ window.ARTICLE_INDEX = [
     video: "SpjjpyqNXYY",
     published: "2025-07-23",
     date: "2026-12-23",
-    size: { ko: 13203, en: 5423, de: 4929 },
+    size: { ko: 13799, en: 5598, de: 5218 },
     field: { ko: "삶", en: "Life", de: "Leben" },
     title: {
       ko: "소림 사범: 서양은 병들었고 모두가 침묵한다",
@@ -224,7 +224,7 @@ window.ARTICLE_INDEX = [
     video: "HwVn3WMv5oI",
     published: "2026-06-29",
     date: "2026-12-23",
-    size: { ko: 12538, en: 5140, de: 4745 },
+    size: { ko: 13868, en: 5554, de: 4795 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "여성 운동 전문가: 필라테스만 하면 결국 뼈 질환을 얻는다!",
@@ -237,7 +237,7 @@ window.ARTICLE_INDEX = [
     video: "Jk7RAkFN4vk",
     published: "2026-06-15",
     date: "2026-12-23",
-    size: { ko: 10130, en: 3957, de: 3605 },
+    size: { ko: 11276, en: 4291, de: 3783 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "크레아틴 전문가: 크레아틴이 체중 감량의 비결이다",
