@@ -94,7 +94,7 @@ window.ARTICLE_INDEX = [
     video: "Tlj7LbR_c6g",
     published: "2026-09-05",
     date: "2026-12-23",
-    size: { ko: 14433, en: 5459, de: 4970 },
+    size: { ko: 9352, en: 3441, de: 3005 },
     field: { ko: "정치", en: "Politics", de: "Politik" },
     title: {
       ko: "우리는 당신들과 전쟁을 원하지 않는다 - 러시아 대사",
@@ -107,7 +107,7 @@ window.ARTICLE_INDEX = [
     video: "PnpHwhTWw0c",
     published: "2026-04-27",
     date: "2026-12-23",
-    size: { ko: 11730, en: 4558, de: 4178 },
+    size: { ko: 13924, en: 5424, de: 4882 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "성 전문가: 여성이 성생활을 즐기는 데 정말로 필요한 것",
@@ -120,7 +120,7 @@ window.ARTICLE_INDEX = [
     video: "m-nnyNZ0TQ0",
     published: "2026-04-23",
     date: "2026-12-23",
-    size: { ko: 13122, en: 5129, de: 4816 },
+    size: { ko: 13640, en: 5187, de: 4625 },
     field: { ko: "과학", en: "Science", de: "Wissenschaft" },
     title: {
       ko: "스탠퍼드 신경과학자: 꿈이 기억나지 않는가? 뇌가 보내는 경고일 수 있다!",
