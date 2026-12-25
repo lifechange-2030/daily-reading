@@ -378,7 +378,7 @@ window.ARTICLE_INDEX = [
     video: "Oipkl53n938",
     published: "2025-12-26",
     date: "2026-12-20",
-    size: { ko: 5641, en: 2229, de: 1960 },
+    size: { ko: 11404, en: 4418, de: 3913 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "과학이 뒷받침하지만 대부분 모르고 지나치는 뇌 건강법 6가지",
@@ -391,7 +391,7 @@ window.ARTICLE_INDEX = [
     video: "4fzqJB1ukQA",
     published: "2025-12-23",
     date: "2026-12-20",
-    size: { ko: 5566, en: 2158, de: 1985 },
+    size: { ko: 11320, en: 4594, de: 4082 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "전직 여성 임원: 성공한 여성들이 말하지 않는 것",
@@ -404,7 +404,7 @@ window.ARTICLE_INDEX = [
     video: "TwSvM7658F0",
     published: "2025-12-13",
     date: "2026-12-20",
-    size: { ko: 5438, en: 2146, de: 1967 },
+    size: { ko: 11406, en: 4470, de: 4086 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "돈 관리, 이 영상 하나면 충분하다",
