@@ -119,6 +119,17 @@ main > p + section { margin-top: 24px; }
 .body mark { color: inherit; cursor: pointer; background: var(--mark); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 2px 0; border-radius: 2px; }
 .body.marking p { cursor: pointer; outline: 1px dashed var(--line); outline-offset: 6px; border-radius: 4px; }
 .body p.flash { outline: 2px solid var(--green); outline-offset: 6px; border-radius: 4px; }
+.body figure { margin: 32px 0 4px; padding: 20px; border-radius: 20px; background: var(--paper); font: 400 14px/1.6 var(--sans); user-select: none; -webkit-user-select: none; }
+.body figure > strong { display: block; font-size: 16px; line-height: 1.5; }
+.body figure svg { display: block; width: 100%; max-width: 480px; height: auto; margin: 12px auto; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.body figure text { fill: var(--ink); stroke: none; font: 500 13px var(--sans); text-anchor: middle; }
+.body figure .left { text-anchor: start; } .body figure .right { text-anchor: end; }
+.body figure .bold { font-weight: 700; font-size: 14px; } .body figure .sub { fill: var(--muted); font-size: 12px; }
+.body figure .box { fill: var(--card); stroke: var(--line); } .body figure .key { fill: var(--c1); stroke: var(--c1-line); }
+.body figure .warm { fill: var(--c2); stroke: var(--c2-line); } .body figure .fill { fill: var(--green); stroke: none; }
+.body figure .soft { fill: var(--c1-line); stroke: none; } .body figure .go { stroke: var(--green); stroke-width: 2; }
+.body figure .on { fill: var(--on-green); } .body figure .bad { stroke: var(--bad); stroke-width: 2; } .body figure text.bad { fill: var(--bad); stroke: none; }
+.body figure figcaption { padding-left: 14px; border-left: 2px solid var(--green); color: var(--muted); font-weight: 500; }
 .source { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .source a { text-decoration: underline; }
 .dock { position: fixed; inset: auto 0 0; z-index: 2; max-width: 768px; margin: 0 auto; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; background: var(--card); border-top: 1px solid var(--line); }

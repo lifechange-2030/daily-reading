@@ -153,6 +153,65 @@ window.ARTICLES["20261225-pearlman-read-people"] = {
       "Kann man also von einem Künstler, der Gedanken zu lesen scheint, den Umgang mit Menschen lernen? Ja, das kann man. Man lernt aber nicht, andere zu durchschauen, sondern das Durchschauen überflüssig zu machen. Man fragt, wo man sonst geraten hätte, schreibt auf, was man hört, liest es vor dem nächsten Treffen und tritt zurück, wenn jemand Nein sagt. Dass Pearlman nach drei Jahren die Geheimzahl noch wusste, lag weder an übersinnlichen Kräften noch an einem scharfen Auge. Es lag an ein paar Minuten, in denen er eine alte Notiz las. Aufschreiben sollten wir keine Geheimzahl, sondern das, was uns jemand erzählt hat. Diese paar Minuten vor dem nächsten Treffen aber kann ihm jeder nachmachen."
     ]
   },
+  figures: [
+    {
+      after: 14,
+      svg: '<svg viewBox="0 0 320 222"><text x="10" y="14" class="left">{0}</text><rect x="10" y="25" width="300" height="14" rx="7" class="box"/><rect x="10" y="25" width="162" height="14" rx="7" class="fill"/><text x="310" y="14" class="right bold">{1}</text><text x="10" y="62" class="left">{2}</text><rect x="10" y="73" width="300" height="14" rx="7" class="box"/><rect x="10" y="73" width="156" height="14" rx="7" class="fill"/><text x="310" y="62" class="right bold">{3}</text><text x="10" y="110" class="left">{4}</text><rect x="10" y="121" width="300" height="14" rx="7" class="box"/><rect x="10" y="121" width="168" height="14" rx="7" class="fill"/><text x="310" y="110" class="right bold">{5}</text><text x="10" y="158" class="left">{6}</text><rect x="10" y="169" width="300" height="14" rx="7" class="box"/><rect x="10" y="169" width="237" height="14" rx="7" class="soft"/><rect x="10" y="169" width="177" height="14" rx="7" class="fill"/><text x="310" y="158" class="right bold">{7}</text><path d="M160 21v22M160 69v22M160 117v22M160 165v28" class="bad" stroke-dasharray="3 4"/><text x="160" y="209" class="sub">{8}</text></svg>',
+      ko: {
+        title: "거짓말을 얼마나 맞혔을까",
+        caption: "점선은 동전을 던져 정했을 때의 50%다. 마지막 막대의 옅은 부분은 실험에 따라 달라진 범위를 나타낸다. 서로 다른 연구의 결과라서 막대끼리 곧바로 견줄 수는 없다.",
+        labels: ["전체 연구의 평균", "54%", "상대를 미리 보지 못한 사람", "약 52%", "상대를 미리 본 사람", "약 56%", "이야기가 얼마나 자세한지만 본 사람", "59~79%", "동전 던지기 50%"]
+      },
+      en: {
+        title: "How often did people get it right?",
+        caption: "The dotted line marks the 50% you would reach by tossing a coin. The pale part of the last bar shows the range across experiments. The results come from different studies, so the bars cannot be compared directly.",
+        labels: ["Average of all studies", "54%", "Had not seen the person before", "about 52%", "Had seen the person before", "about 56%", "Looked only at how detailed it was", "59–79%", "Tossing a coin: 50%"]
+      },
+      de: {
+        title: "Wie oft lagen die Menschen richtig?",
+        caption: "Die gestrichelte Linie zeigt die 50 Prozent, die man mit einem Münzwurf erreicht. Der blasse Teil des letzten Balkens zeigt die Spanne je nach Experiment. Die Ergebnisse stammen aus verschiedenen Studien, die Balken lassen sich also nicht direkt vergleichen.",
+        labels: ["Durchschnitt aller Studien", "54 %", "Person vorher nicht gesehen", "etwa 52 %", "Person vorher gesehen", "etwa 56 %", "Nur auf die Details geachtet", "59–79 %", "Münzwurf: 50 %"]
+      }
+    },
+    {
+      after: 25,
+      svg: '<svg viewBox="0 0 320 172"><rect x="6" y="8" width="132" height="62" rx="12" class="key"/><rect x="182" y="8" width="132" height="62" rx="12" class="box"/><rect x="182" y="104" width="132" height="62" rx="12" class="box"/><rect x="6" y="104" width="132" height="62" rx="12" class="box"/><text x="72" y="39" class="bold">{0}</text><text x="248" y="39" class="bold">{1}</text><text x="248" y="135" class="bold">{2}</text><text x="72" y="135" class="bold">{3}</text><path d="M144 39L176 39m-6-5l6 5-6 5" class="go"/><path d="M248 76L248 98m-5-6l5 6 5-6" class="go"/><path d="M176 135L144 135m6-5l-6 5 6 5" class="go"/><path d="M72 98L72 76m-5 6l5-6 5 6" class="go"/></svg>',
+      ko: {
+        title: "기억하는 사람이 하는 일",
+        caption: "타고난 기억력이 아니라 순서의 문제다. 메모는 상대에게 보여 주어도 괜찮을 내용만 적는다.",
+        labels: ["묻고|듣는다", "헤어지면|바로 적는다", "다시 만나기 전에|읽는다", "지난 이야기의|뒷일을 묻는다"]
+      },
+      en: {
+        title: "What people who remember actually do",
+        caption: "It is a matter of routine, not of a gifted memory. Write down only what you could show the other person.",
+        labels: ["Ask|and listen", "Make a note|right afterwards", "Read it before|you meet again", "Ask how|things went on"]
+      },
+      de: {
+        title: "Was Menschen tun, die sich erinnern",
+        caption: "Es kommt auf die Abfolge an, nicht auf ein besonderes Gedächtnis. Man notiert nur, was man dem anderen auch zeigen könnte.",
+        labels: ["Fragen|und zuhören", "Gleich danach|notieren", "Vor dem nächsten|Treffen lesen", "Fragen, wie es|weiterging"]
+      }
+    },
+    {
+      after: 39,
+      svg: '<svg viewBox="0 0 320 250"><rect x="6" y="6" width="184" height="60" rx="12" class="box"/><text x="98" y="36" class="bold">{0}</text><path d="M98 72L98 96m-5-6l5 6 5-6" class="go"/><text x="112" y="84" class="left sub">{2}</text><rect x="6" y="102" width="184" height="60" rx="12" class="box"/><text x="98" y="132" class="bold">{1}</text><path d="M98 168L98 192m-5-6l5 6 5-6" class="go"/><text x="112" y="180" class="left sub">{2}</text><rect x="6" y="198" width="184" height="46" rx="12" class="key"/><text x="98" y="221" class="bold">{4}</text><rect x="238" y="6" width="76" height="156" rx="12" class="warm"/><text x="276" y="84" class="bold">{5}</text><path d="M196 36L232 36m-6-5l6 5-6 5" class="bad"/><text x="214" y="22" class="sub">{3}</text><path d="M196 132L232 132m-6-5l6 5-6 5" class="bad"/><text x="214" y="118" class="sub">{3}</text></svg>',
+      ko: {
+        title: "돕는 기술일까, 조종하는 기술일까",
+        caption: "이 글이 내놓은 두 가지 물음이다. 연구에서 나온 법칙이 아니라 글쓴이의 판단 기준이다.",
+        labels: ["상대가 어렵지 않게|아니라고 할 수 있는가?", "내가 쓴 방법을 그대로|말해 주어도 괜찮은가?", "예", "아니요", "써도 괜찮다", "고치거나|쓰지|않는다"]
+      },
+      en: {
+        title: "Helping someone or manipulating them?",
+        caption: "These are the two questions this text suggests. They are the author’s own test, not a law discovered by research.",
+        labels: ["Can the other person|easily say no?", "Could I tell them|openly what I did?", "yes", "no", "It is fine to use", "Change it|or do|without it"]
+      },
+      de: {
+        title: "Helfen oder manipulieren?",
+        caption: "Das sind die beiden Fragen, die dieser Text vorschlägt. Sie sind ein eigener Maßstab und kein Gesetz aus der Forschung.",
+        labels: ["Kann mein Gegenüber|ohne Mühe Nein sagen?", "Könnte ich offen sagen,|was ich getan habe?", "ja", "nein", "In Ordnung", "Ändern|oder|lassen"]
+      }
+    }
+  ],
   quiz: [
     {
       answer: 2,

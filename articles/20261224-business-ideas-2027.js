@@ -192,6 +192,65 @@ window.ARTICLES["20261224-business-ideas-2027"] = {
       "Trotzdem lässt sich etwas lernen. Erst fragen und dann herstellen, auf Taten statt nur auf Worte achten und nur so viel Zeit und Geld einsetzen, wie man verlieren kann: Diese Haltung nützt auch außerhalb der Geschäftswelt. Bartlett las einen Kommentar zu einer früheren Folge vor. Die meisten Menschen wollten gar kein Unternehmen gründen, hieß es darin. Sie wollten etwa vierzig Stunden in der Woche arbeiten und dafür Wohnung, Essen, Kinder und etwas Freizeit haben. Priestley stimmte zu: Wer das findet, solle zugreifen. Gründen ist kein besseres Leben, sondern eine Möglichkeit unter mehreren. Ein kleiner Test ist ein billiger Weg, herauszufinden, ob sie zu einem passt."
     ]
   },
+  figures: [
+    {
+      after: 8,
+      svg: '<svg viewBox="0 0 320 262"><circle cx="108" cy="88" r="80" class="key" fill-opacity=".55"/><circle cx="212" cy="88" r="80" class="key" fill-opacity=".55"/><circle cx="160" cy="174" r="80" class="key" fill-opacity=".55"/><text x="84" y="44" class="bold">{0}</text><text x="80" y="84" class="sub">{1}</text><text x="236" y="44" class="bold">{2}</text><text x="240" y="84" class="sub">{3}</text><text x="160" y="202" class="bold">{4}</text><text x="160" y="230" class="sub">{5}</text><text x="160" y="117" class="bold">{6}</text></svg>',
+      ko: {
+        title: "세 가지가 겹치는 곳",
+        caption: "프리스틀리가 말하는 좋은 아이디어는 세 원이 모두 겹치는 곳에 있다. 하나라도 빠지면, 남에게는 좋은 기회라도 내게는 아니다.",
+        labels: ["열정", "힘들어도|견딜 만큼|좋아한다", "문제", "내가 풀 수|있는|불편이다", "이익", "돈을 낼|사람이 있다", "내게 맞는|기회"]
+      },
+      en: {
+        title: "Where the three overlap",
+        caption: "For Priestley, a good idea lies where all three circles meet. If one is missing, it may be a good opportunity for somebody else, but not for you.",
+        labels: ["Passion", "You like it|enough for|hard times", "Problem", "You are|able to|solve it", "Profit", "Somebody is|ready to pay", "Your|chance"]
+      },
+      de: {
+        title: "Wo sich alle drei überschneiden",
+        caption: "Eine gute Idee liegt für Priestley dort, wo sich alle drei Kreise treffen. Fehlt einer, mag die Gelegenheit für andere gut sein, für einen selbst ist sie es nicht.",
+        labels: ["Leidenschaft", "trägt auch|durch schwere|Zeiten", "Problem", "kann man|selbst|lösen", "Gewinn", "Jemand ist|bereit zu zahlen", "Ihre|Chance"]
+      }
+    },
+    {
+      after: 16,
+      svg: '<svg viewBox="0 0 320 136"><text x="10" y="14" class="left">{0}</text><rect x="10" y="28" width="300" height="30" rx="8" class="soft"/><text x="10" y="86" class="left">{1}</text><rect x="10" y="100" width="150" height="30" rx="8" class="fill"/><text x="172" y="115" class="left bold">{2}</text></svg>',
+      ko: {
+        title: "말한 돈과 실제로 쓴 돈",
+        caption: "연구 132편을 모아 본 평균이다. 내겠다고 말한 돈은 실제로 쓴 돈의 두 배쯤이었다. 그러니 칭찬이나 약속보다 행동을 보아야 한다.",
+        labels: ["내겠다고 말한 돈", "실제로 쓴 돈", "절반쯤"]
+      },
+      en: {
+        title: "What people say and what they spend",
+        caption: "This is the average of 132 studies. The amount people said they would pay was about twice what they really spent, which is why actions count more than praise or promises.",
+        labels: ["What they said they would pay", "What they really spent", "about half"]
+      },
+      de: {
+        title: "Angekündigte und tatsächliche Ausgaben",
+        caption: "Das ist der Durchschnitt aus 132 Studien. Angekündigt wurde etwa doppelt so viel, wie am Ende ausgegeben wurde. Deshalb zählen Taten mehr als Lob und Versprechen.",
+        labels: ["So viel wollten sie zahlen", "So viel gaben sie wirklich aus", "etwa die Hälfte"]
+      }
+    },
+    {
+      after: 45,
+      svg: '<svg viewBox="0 0 320 132"><text x="10" y="22" class="left">{0}</text><path d="M108 32v-11l8-7 8 7v11z" class="fill"/><path d="M128.4 32v-11l8-7 8 7v11z" class="fill"/><path d="M148.8 32v-11l8-7 8 7v11z" class="fill"/><path d="M169.2 32v-11l8-7 8 7v11z" class="fill"/><path d="M189.6 32v-11l8-7 8 7v11z" class="fill"/><path d="M210 32v-11l8-7 8 7v11z" class="fill"/><path d="M230.39999999999998 32v-11l8-7 8 7v11z" class="fill"/><path d="M250.79999999999998 32v-11l8-7 8 7v11z" class="fill"/><path d="M271.2 32v-11l8-7 8 7v11z" class="fill"/><path d="M291.6 32v-11l8-7 8 7v11z" class="fill"/><text x="10" y="66" class="left">{1}</text><path d="M108 76v-11l8-7 8 7v11z" class="fill"/><path d="M128.4 76v-11l8-7 8 7v11z" class="fill"/><path d="M148.8 76v-11l8-7 8 7v11z" class="fill"/><path d="M169.2 76v-11l8-7 8 7v11z" class="fill"/><path d="M189.6 76v-11l8-7 8 7v11z" class="fill"/><path d="M210 76v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M230.39999999999998 76v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M250.79999999999998 76v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M271.2 76v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M291.6 76v-11l8-7 8 7v11z" stroke-opacity=".45"/><text x="10" y="110" class="left">{2}</text><path d="M108 120v-11l8-7 8 7v11z" class="fill"/><path d="M128.4 120v-11l8-7 8 7v11z" class="fill"/><path d="M148.8 120v-11l8-7 8 7v11z" class="fill"/><path d="M169.2 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M189.6 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M210 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M230.39999999999998 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M250.79999999999998 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M271.2 120v-11l8-7 8 7v11z" stroke-opacity=".45"/><path d="M291.6 120v-11l8-7 8 7v11z" stroke-opacity=".45"/></svg>',
+      ko: {
+        title: "새 사업장 열 곳 가운데 남은 곳",
+        caption: "2013년에 문을 연 미국 사업장을 열 곳으로 줄여 나타냈다. 5년 뒤에는 절반, 10년 뒤에는 3분의 1쯤이 남아 있었다.",
+        labels: ["문을 연 해", "5년 뒤", "10년 뒤"]
+      },
+      en: {
+        title: "Out of ten new workplaces, how many remain?",
+        caption: "American workplaces that opened in 2013, shown as if there were only ten. Half still existed after five years and about a third after ten.",
+        labels: ["At the start", "After 5 years", "After 10 years"]
+      },
+      de: {
+        title: "Wie viele von zehn neuen Betrieben bleiben?",
+        caption: "Betriebsstätten, die 2013 in den USA öffneten, auf zehn verkleinert. Nach fünf Jahren bestand noch die Hälfte, nach zehn Jahren etwa ein Drittel.",
+        labels: ["Am Anfang", "Nach 5 Jahren", "Nach 10 Jahren"]
+      }
+    }
+  ],
   quiz: [
     {
       answer: 1,

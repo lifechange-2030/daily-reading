@@ -126,6 +126,46 @@ window.ARTICLES["20261224-vanka"] = {
       "Auch heute kommt ein Hilferuf nicht immer in der richtigen Form. Manche wissen nicht, an wen sie sich wenden sollen, und fragen an der falschen Stelle. Manche Kinder sagen wie Wanka, dass es ihnen schlecht geht, und reden dann von Angelhaken, sodass man beim Zuhören denkt, es werde schon nicht so schlimm sein. Einen Brief zurückzuschicken, weil die Adresse falsch ist, ist leicht. Wer aber gelesen hat, was darin steht, könnte auch die Adresse berichtigen. War unter den Worten, die Sie in letzter Zeit scheinbar aus Versehen erreicht haben, vielleicht eines, das in Wirklichkeit ein Brief mit der Bitte um Hilfe war?"
     ]
   },
+  figures: [
+    {
+      after: 17,
+      svg: '<svg viewBox="0 0 320 236"><rect x="10" y="8" width="300" height="136" rx="6" class="warm"/><path d="M10 14L150 60Q160 64 170 60L310 14" stroke-opacity=".35"/><rect x="264" y="20" width="34" height="40" rx="2" class="box" stroke-dasharray="3 2"/><text x="150" y="84" class="bold">На деревню дедушке</text><text x="150" y="106" class="bold">Константину Макарычу</text><text x="150" y="128" class="sub">{0}</text><rect x="10" y="162" width="96" height="66" rx="10" class="box" stroke-dasharray="4 4"/><text x="58" y="184">{1}</text><text x="58" y="208" class="bad">{4}</text><rect x="112" y="162" width="96" height="66" rx="10" class="box" stroke-dasharray="4 4"/><text x="160" y="184">{2}</text><text x="160" y="208" class="bad">{4}</text><rect x="214" y="162" width="96" height="66" rx="10" class="box" stroke-dasharray="4 4"/><text x="262" y="184">{3}</text><text x="262" y="208" class="bad">{4}</text></svg>',
+      ko: {
+        title: "봉투에 적힌 것과 빠진 것",
+        caption: "반카가 봉투에 적은 말은 이 두 줄이 전부다. 마을도 지역도 성도 없으니 편지는 갈 곳을 찾을 수 없다.",
+        labels: ["시골 마을에 계신 할아버지, 콘스탄틴 마카리치에게", "마을 이름", "지역 이름", "할아버지의 성", "없음"]
+      },
+      en: {
+        title: "What is on the envelope, and what is not",
+        caption: "These two lines are all that Vanka writes. With no village, region or surname, the post cannot tell where it should go.",
+        labels: ["To Grandfather in the village, K. Makarych", "village", "region", "surname", "missing"]
+      },
+      de: {
+        title: "Was auf dem Umschlag steht und was fehlt",
+        caption: "Mehr als diese zwei Zeilen schreibt Wanka nicht. Ohne Dorf, Gegend und Nachnamen kann die Post nicht wissen, wohin damit.",
+        labels: ["An den Großvater im Dorf, an K. Makarytsch", "Dorf", "Gegend", "Nachname", "fehlt"]
+      }
+    },
+    {
+      after: 27,
+      svg: '<svg viewBox="0 0 320 222"><rect x="6" y="30" width="136" height="130" rx="12" class="box"/><rect x="178" y="30" width="136" height="130" rx="12" class="key"/><text x="74" y="14" class="bold">{0}</text><text x="246" y="14" class="bold">{1}</text><path d="M20 66H128M20 100H78"/><path d="M26 66v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><path d="M48 66v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><path d="M70 66v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><path d="M92 66v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><path d="M26 100v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><path d="M48 100v-8q0-8 8-8q4 0 4 6l6 6v4z" class="soft"/><rect x="98" y="122" width="10" height="26" rx="2" class="soft"/><path d="M103 120q-7-7 0-16q7 9 0 16z" class="warm"/><path d="M20 148H128"/><path d="M178 142Q212 126 246 138T314 134"/><path d="M214 136v-34l14-12 14 12v34zM228 90v-14M223 81h10"/><rect x="222" y="110" width="12" height="16" rx="2" class="bad"/><path d="M262 134v-20l14-10 14 10v20z"/><circle cx="196" cy="52" r="1.8" class="fill"/><circle cx="214" cy="64" r="1.8" class="fill"/><circle cx="258" cy="48" r="1.8" class="fill"/><circle cx="284" cy="60" r="1.8" class="fill"/><circle cx="300" cy="46" r="1.8" class="fill"/><circle cx="270" cy="80" r="1.8" class="fill"/><circle cx="298" cy="86" r="1.8" class="fill"/><path d="M146 95L174 95m-6-5l6 5-6 5" class="go"/><text x="74" y="184" class="sub">{2}</text><text x="246" y="184" class="sub">{3}</text><text x="160" y="210" class="sub">{4}</text></svg>',
+      ko: {
+        title: "창문을 사이에 둔 두 곳",
+        caption: "원문은 문법으로도 두 곳을 나눈다. 반카에게는 눈앞의 방보다 멀리 있는 할아버지가 더 가까이 느껴진다.",
+        labels: ["구두 가게", "시골", "편지를 쓴 일: 과거형", "할아버지: 현재형", "촛불이 비친 창을 보면 마음이 건너간다"]
+      },
+      en: {
+        title: "Two places on either side of a window",
+        caption: "In the original, even the grammar separates them. The grandfather far away seems closer to Vanka than the room in front of his eyes.",
+        labels: ["The workshop", "The village", "Writing: past tense", "Grandfather: present", "The candle in the glass takes his mind across"]
+      },
+      de: {
+        title: "Zwei Orte, dazwischen ein Fenster",
+        caption: "Im Original trennt sogar die Grammatik die beiden Orte. Der ferne Großvater scheint Wanka näher zu sein als das Zimmer vor seinen Augen.",
+        labels: ["Die Werkstatt", "Das Dorf", "Brief: Vergangenheit", "Großvater: Präsens", "Das Kerzenlicht im Glas führt ihn hinüber"]
+      }
+    }
+  ],
   quiz: [
     {
       answer: 1,

@@ -144,6 +144,65 @@ window.ARTICLES["20261225-hinton-ai-warning"] = {
       "Sollen wir uns also schon jetzt auf eine Katastrophe vorbereiten, deren Wahrscheinlichkeit niemand kennt? In diesem Fall ja. Der Schaden wäre nicht rückgängig zu machen, die Vorbereitung dauert lange, und einen Teil des Verhaltens, das gefährlich werden könnte, haben wir bereits gesehen. Dieselben Belege erlauben es aber nicht, an ein nahes Ende der Menschheit zu glauben. Sie sprechen für Vorbereitung und nicht für Angst. Wir können forschen, testen und Unfälle offenlegen. Mehren sich die Warnzeichen, sollten wir die Vorsorge verstärken, bevor Schaden entsteht, und werden es weniger, können wir sie lockern."
     ]
   },
+  figures: [
+    {
+      after: 10,
+      svg: '<svg viewBox="0 0 320 330"><text x="10" y="12" class="left bold">{0}</text><rect x="10" y="28" width="92" height="68" rx="12" class="box"/><path d="M42 41L70 41M42 41L70 59M42 59L70 41M42 59L70 59"/><circle cx="42" cy="41" r="4" class="fill"/><circle cx="70" cy="41" r="4" class="fill"/><circle cx="42" cy="59" r="4" class="fill"/><circle cx="70" cy="59" r="4" class="fill"/><text x="56" y="80" class="sub">{1}</text><path d="M56 102L56 122m-5-6l5 6 5-6" class="go"/><rect x="114" y="28" width="92" height="68" rx="12" class="box"/><path d="M146 41L174 41M146 41L174 59M146 59L174 41M146 59L174 59"/><circle cx="146" cy="41" r="4" class="fill"/><circle cx="174" cy="41" r="4" class="fill"/><circle cx="146" cy="59" r="4" class="fill"/><circle cx="174" cy="59" r="4" class="fill"/><text x="160" y="80" class="sub">{2}</text><path d="M160 102L160 122m-5-6l5 6 5-6" class="go"/><rect x="218" y="28" width="92" height="68" rx="12" class="box"/><path d="M250 41L278 41M250 41L278 59M250 59L278 41M250 59L278 59"/><circle cx="250" cy="41" r="4" class="fill"/><circle cx="278" cy="41" r="4" class="fill"/><circle cx="250" cy="59" r="4" class="fill"/><circle cx="278" cy="59" r="4" class="fill"/><text x="264" y="80" class="sub">{3}</text><path d="M264 102L264 122m-5-6l5 6 5-6" class="go"/><rect x="10" y="128" width="300" height="34" rx="10" class="key"/><text x="160" y="145" class="bold">{4}</text><path d="M56 168L56 186m-5-6l5 6 5-6" class="go"/><path d="M160 168L160 186m-5-6l5 6 5-6" class="go"/><path d="M264 168L264 186m-5-6l5 6 5-6" class="go"/><rect x="10" y="192" width="300" height="34" rx="10" class="box"/><text x="160" y="209">{5}</text><path d="M10 242H310" stroke-dasharray="4 4"/><text x="10" y="260" class="left bold">{6}</text><rect x="10" y="276" width="84" height="46" rx="12" class="box"/><text x="52" y="299">{7}</text><rect x="226" y="276" width="84" height="46" rx="12" class="box"/><text x="268" y="299">{8}</text><path d="M100 310L220 310m-6-5l6 5-6 5"/><text x="160" y="291" class="sub">{9}</text></svg>',
+      ko: {
+        title: "배운 것을 나누는 두 가지 길",
+        caption: "AI 복사본은 연결을 고칠 값을 모아 평균을 내므로, 하나가 배운 것이 모두에게 들어간다. 사람은 뇌의 연결을 옮길 수 없어 말과 글로 가르친다.",
+        labels: ["똑같은 AI 복사본", "의학 논문", "법원 판결", "요리책", "고칠 값을 모아 평균을 낸다", "모든 복사본이 똑같이 고친다", "사람", "의사", "요리사", "말과 글로|조금씩"]
+      },
+      en: {
+        title: "Two ways of sharing what you have learned",
+        caption: "The copies of an AI average the changes they want to make, so what one has learned reaches them all. People cannot copy the connections in a brain, so they teach through speech and writing.",
+        labels: ["Identical copies of an AI", "medicine", "court rulings", "cookbooks", "Average all the changes", "Every copy makes the same change", "People", "doctor", "cook", "speech, writing:|bit by bit"]
+      },
+      de: {
+        title: "Zwei Wege, Gelerntes zu teilen",
+        caption: "Die Kopien einer KI bilden den Durchschnitt aller Änderungen, deshalb erreicht das Gelernte der einen auch alle anderen. Menschen können die Verbindungen im Gehirn nicht übertragen und lehren mit Sprache und Schrift.",
+        labels: ["Gleiche Kopien einer KI", "Medizin", "Gerichtsurteile", "Kochbücher", "Durchschnitt aller Änderungen", "Jede Kopie ändert sich gleich", "Menschen", "Ärztin", "Koch", "Sprache, Schrift:|Stück für Stück"]
+      }
+    },
+    {
+      after: 14,
+      svg: '<svg viewBox="0 0 320 284"><rect x="60" y="6" width="200" height="44" rx="12" class="box"/><text x="160" y="28" class="bold">{0}</text><path d="M100 56L100 88m-5-6l5 6 5-6" class="go"/><text x="116" y="72" class="left sub">{1}</text><rect x="60" y="94" width="200" height="44" rx="12" class="box"/><text x="160" y="116" class="bold">{2}</text><path d="M100 144L100 176m-5-6l5 6 5-6" class="go"/><text x="116" y="160" class="left sub">{3}</text><rect x="60" y="182" width="200" height="44" rx="12" class="warm"/><text x="160" y="204" class="bold">{4}</text><path d="M60 240H260" class="bad"/><text x="160" y="262" class="bad">{5}</text></svg>',
+      ko: {
+        title: "2026년 7월, 모델이 지나간 길",
+        caption: "가두어 둔 공간을 나온 모델은 시험을 통과하는 데 쓸 자료를 찾아 다른 회사의 서버에 들어갔다. 침입을 알아채고 막은 것은 그 회사였다.",
+        labels: ["시험용으로 가둔 공간", "아무도 모르던 허점", "인터넷", "드러나 있던 로그인 정보와|또 다른 허점", "허깅페이스의 서버", "허깅페이스가 알아채고 막았다"]
+      },
+      en: {
+        title: "The route the models took in July 2026",
+        caption: "Once they were out of the closed environment, the models broke into another company’s servers to find material that would help them pass the test. It was that company that noticed and stopped them.",
+        labels: ["Closed test environment", "a flaw nobody knew about", "The internet", "exposed login details|and further flaws", "Hugging Face’s servers", "Hugging Face noticed and stopped it"]
+      },
+      de: {
+        title: "Der Weg der Modelle im Juli 2026",
+        caption: "Aus der abgeschlossenen Umgebung gelangten die Modelle in die Server einer anderen Firma, um Material zu finden, das ihnen beim Test half. Bemerkt und gestoppt hat sie diese Firma.",
+        labels: ["Isolierte Testumgebung", "eine unbekannte Lücke", "Internet", "offene Zugangsdaten|und weitere Lücken", "Server von Hugging Face", "Hugging Face bemerkte und stoppte es"]
+      }
+    },
+    {
+      after: 24,
+      svg: '<svg viewBox="0 0 320 238"><rect x="6" y="6" width="104" height="50" rx="12" class="key"/><text x="58" y="31" class="bold">{0}</text><text x="122" y="31" class="left">{1}</text><rect x="6" y="66" width="104" height="50" rx="12" class="warm"/><text x="58" y="91" class="bold">{2}</text><text x="122" y="91" class="left">{3}</text><rect x="6" y="126" width="104" height="50" rx="12" class="box" stroke-dasharray="4 4"/><text x="58" y="151" class="bold">{4}</text><text x="122" y="151" class="left">{5}</text><path d="M6 188H314"/><text x="160" y="214" class="bold">{6}</text></svg>',
+      ko: {
+        title: "무엇이 확인되었고, 무엇이 아직 짐작일까",
+        caption: "셋째 단계를 볼 때까지 기다리면 늦다. 그래서 그 전에 나타나는 신호를 살피고, 신호가 잦아지면 대비도 먼저 강하게 한다.",
+        labels: ["확인된 기술", "AI는 배운 것을|아주 빠르게 나눈다", "실제로 있던 일", "목표를 이루려고|금지된 길을 골랐다", "아무도 못 본 일", "사람이 끝내|막지 못한다", "지금 정당한 대비:|연구, 시험, 사고 보고"]
+      },
+      en: {
+        title: "What is proven, and what is still a guess?",
+        caption: "Waiting until we see the third stage would be too late. That is why we watch for the signs before it, and strengthen precautions as they become more frequent.",
+        labels: ["Proven", "AI shares what it|learns very quickly", "Has occurred", "To reach a goal, it|chose a forbidden path", "Never seen", "People can no|longer stop it", "Justified today:|research, testing, reporting accidents"]
+      },
+      de: {
+        title: "Was ist belegt, was noch Vermutung?",
+        caption: "Zu warten, bis die dritte Stufe zu sehen ist, wäre zu spät. Deshalb achtet man auf die Anzeichen davor und verstärkt die Vorsorge, sobald sie sich häufen.",
+        labels: ["Belegt", "KI teilt Gelerntes|sehr schnell", "Beobachtet", "Für ein Ziel wählte sie|einen verbotenen Weg", "Nie gesehen", "Menschen können sie|nicht mehr stoppen", "Heute gerechtfertigt:|Forschung, Tests, Unfallmeldungen"]
+      }
+    }
+  ],
   quiz: [
     {
       answer: 2,

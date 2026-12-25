@@ -43,7 +43,7 @@ window.makeMarker = function ({ el, t, getLang, save }) {
     const sel = getSelection();
     if (!current || !sel.rangeCount || sel.isCollapsed) return [];
     const range = sel.getRangeAt(0);
-    return [...current.box.children].flatMap((p, i) => {
+    return [...current.box.children].filter((n) => n.tagName !== "FIGURE").flatMap((p, i) => {
       if (p.tagName !== "P" || !range.intersectsNode(p)) return [];
       const part = document.createRange();
       part.selectNodeContents(p);

@@ -250,6 +250,8 @@
     const s = session;
 
     const body = Marker.body(id, `body ${size} ${font}`, a.body[lang]);
+    const paragraphs = [...body.children];
+    for (const f of a.figures || []) paragraphs[f.after].after(figure(f));
 
     return [el("article", { className: "read" },
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
@@ -265,6 +267,27 @@
       a.summary ? summary(a) : null,
       a.facts ? facts(a) : null,
       el("section", {}, el("h2", {}, t().wordsIn), wordList(id, a)))];
+  }
+
+  // 본문 중간 그림: 그림 하나에 세 언어의 낱말을 끼운다. {0}은 labels[0]이고 "|"에서 줄을 바꾼다
+  function figure(f) {
+    const { title, caption, labels } = f[lang];
+    const box = document.createElement("template");
+    box.innerHTML = f.svg;
+    const svg = box.content.firstElementChild;
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", [title, ...labels].join(". ").replaceAll("|", " "));
+    for (const text of svg.querySelectorAll("text")) {
+      const lines = text.textContent.replace(/\{(\d+)\}/g, (_, i) => labels[i]).split("|");
+      text.replaceChildren(...lines.map((line, i) => {
+        const part = document.createElementNS("http://www.w3.org/2000/svg", "tspan");
+        part.setAttribute("x", text.getAttribute("x"));
+        part.setAttribute("dy", (i ? 1.3 : 0.35 - 0.65 * (lines.length - 1)) + "em"); // y가 글 덩어리의 한가운데다
+        part.textContent = line;
+        return part;
+      }));
+    }
+    return el("figure", {}, el("strong", {}, title), svg, el("figcaption", {}, caption));
   }
 
   function bookmark(id) {
@@ -456,7 +479,7 @@
 
     const why = (q) => el("div", { className: "why" }, el("p", {}, q[lang].why),
       el("button", { type: "button", onclick: () => {
-        const p = body.children[q.paragraph];
+        const p = body.querySelectorAll(":scope > :not(figure)")[q.paragraph];
         p.scrollIntoView({ block: "center" });
         p.classList.add("flash");
         setTimeout(() => p.classList.remove("flash"), 2500);

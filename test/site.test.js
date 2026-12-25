@@ -30,6 +30,19 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
         assert.ok(q.answer >= 0 && q.answer < 4 && q.paragraph < a.body.en.length);
       }
     }
+    // 본문 중간 그림. 2026-12-26부터 만드는 글에는 2개 이상 있어야 한다
+    if (meta.date >= "2026-12-26") assert.ok((a.figures || []).length >= 2, "본문 그림 2개 이상");
+    for (const f of a.figures || []) {
+      assert.ok(a.body.en[f.after] && !a.body.en[f.after].startsWith("## "), "그림은 문단 뒤에 온다: " + f.after);
+      assert.match(f.svg, /^<svg viewBox="0 0 320 \d+">.*<\/svg>$/);
+      assert.ok(!/<script|<image|href|\son/.test(f.svg), "그림에는 도형과 글자만 쓴다");
+      const used = new Set([...f.svg.matchAll(/\{(\d+)\}/g)].map((m) => Number(m[1])));
+      for (const l of LANGS) {
+        assert.ok(f[l].title && f[l].caption, `${l} 그림 제목·설명`);
+        assert.equal(f[l].labels.length, used.size, `${l} 그림 낱말 수: ${f[l].title}`);
+        f[l].labels.forEach((x, i) => assert.ok(x && used.has(i), `${l} 그림 낱말 ${i}`));
+      }
+    }
     if (a.summary) {
       for (const l of LANGS) {
         assert.equal(a.summary.gist[l].length, a.summary.gist.en.length, `${l} 한눈에 보기`);
