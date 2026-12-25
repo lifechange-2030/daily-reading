@@ -300,7 +300,7 @@ window.ARTICLE_INDEX = [
     video: "ll9x3zY9qZY",
     published: "2024-04-28",
     date: "2026-12-21",
-    size: { ko: 16397, en: 6917, de: 6445 },
+    size: { ko: 18286, en: 7755, de: 6976 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "김주환 교수의 내면소통명상 강연 4시간 풀 버전",
@@ -313,12 +313,12 @@ window.ARTICLE_INDEX = [
     video: "0t_DD5568RA",
     published: "2026-02-05",
     date: "2026-12-20",
-    size: { ko: 6005, en: 2272, de: 2140 },
+    size: { ko: 10178, en: 3914, de: 3471 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "인지 저하 전문가: 30대에 시작되어 70대에 목숨을 앗아 가는 병",
       en: "Cognitive Decline Expert: The Disease That Starts in Your 30s but Kills You in Your 70s",
-      de: "Expertin für geistigen Abbau: Die Krankheit, die mit 30 beginnt und mit 70 tötet"
+      de: "Expertin für geistigen Abbau: Die Krankheit, die in den Dreißigern beginnt und in den Siebzigern tötet"
     }
   },
   {
@@ -326,7 +326,7 @@ window.ARTICLE_INDEX = [
     video: "w3dTmyZq4Qk",
     published: "2026-01-26",
     date: "2026-12-20",
-    size: { ko: 5401, en: 2175, de: 1981 },
+    size: { ko: 10806, en: 4146, de: 3581 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "장내 미생물 의사: 의사들이 틀렸다! 완벽한 장 건강을 위해 먹어야 할 3가지 음식",
