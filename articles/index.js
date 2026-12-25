@@ -133,7 +133,7 @@ window.ARTICLE_INDEX = [
     video: "PyhmvAL-iYw",
     published: "2026-03-30",
     date: "2026-12-23",
-    size: { ko: 13950, en: 5542, de: 4944 },
+    size: { ko: 14824, en: 5746, de: 5117 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "노화 방지 전문가: 영수증을 당장 그만 만져라! 내장지방을 빨리 줄이는 법!",
@@ -146,7 +146,7 @@ window.ARTICLE_INDEX = [
     video: "DnvWAP99r3Y",
     published: "2026-03-23",
     date: "2026-12-23",
-    size: { ko: 13209, en: 5275, de: 4726 },
+    size: { ko: 13642, en: 5539, de: 4883 },
     field: { ko: "과학", en: "Science", de: "Wissenschaft" },
     title: {
       ko: "데이비드 싱클레어 박사: 노화를 되돌릴 수 있을까? 8주 뒤 시험에서 세포가 75% 젊어 보였다!",
@@ -159,7 +159,7 @@ window.ARTICLE_INDEX = [
     video: "9uSXOr-AdAU",
     published: "2026-03-19",
     date: "2026-12-23",
-    size: { ko: 13943, en: 5590, de: 5137 },
+    size: { ko: 13609, en: 5261, de: 4724 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "체이스 휴스: 누구의 마음이든 읽는 세 가지 ‘다크 심리학’ 기술!",
