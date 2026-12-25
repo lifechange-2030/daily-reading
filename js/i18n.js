@@ -1,6 +1,9 @@
 // 화면 문구 3개 언어(한국어·영어·독일어)
 window.UI = {
   ko: {
+    bodyAt: (p) => `본문 ${p}`, bodyEnd: "본문 끝", weekRank: "7일 대결", place: (n) => `${n}위`, pause: "잠시 멈추기", resume: "이어서 재기", resting: "일시정지 · 화면을 누르거나 스크롤하면 이어집니다.",
+    recapTitle: "오늘도 한 편 쌓였어요", length: (n) => `${n}자`, took: (h, m, s) => (h ? `${h}시간 ${m}분` : m ? `${m}분 ${s}초` : `${s}초`), readNext: "이어서 읽기", total: "전체",
+    weekPlace: (n, p) => `최근 7일 대결 방 ${n}명 중 ${p}위`, streakLine: (n) => `${n}일째 읽었어요. 내일도 한 편 이어 가요.`, seeRecord: "나의 독서 기록 보기", toQuiz: "이해 확인 문제 풀기",
     todayBook: "오늘의 문학", duel: "대결", saveText: "저장", savedText: "저장됨",
     duration: (h, m, s) => (h ? `${h}시간 ${m}분` : m || !s ? `${m}분` : "1분 미만"), charUnit: "자",
     signUpNote: "아이디와 비밀번호만 정하면 됩니다. 이메일은 필요 없습니다.",
@@ -19,7 +22,7 @@ window.UI = {
     inviteFriend: "친구 초대", codeNote: "이 주소나 코드를 받은 사람은 누구나 참여할 수 있으니 친구에게만 보내세요.", sendInvite: "초대 주소 보내기", copied: "초대 주소를 복사했습니다.",
     leave: "방 나가기", leaveAsk: "방에서 나갈까요? 이 방에 올린 내 요약이 지워집니다. 내 기록은 그대로 남습니다.",
     heading: "오늘의 독서", challenge: "오늘 도전할", minutes: (n) => `약 ${n}분`,
-    all: "전체", back: "뒤로", textTools: "글자 크기와 읽기 도구", sizes: { small: "작게", normal: "기본", large: "크게", xlarge: "아주 크게" }, textSize: "글자 크기", font: "글꼴", fonts: { serif: "나눔명조", sans: "고딕" }, timeCancel: "측정 취소", timeStart: "다시 재기", week: "일주일간 독서량", minSec: (m, s) => `${m}분 ${s}초`, toHome: "홈으로", thisText: "이번 글", seeNotebook: "기록함에서 보기", unmarked: "형광펜을 지웠습니다.", markedHere: "이 기기에 저장했습니다.", theme: "화면 밝기 전환", fold: "독서 바 접기·펴기",
+    all: "전체", back: "뒤로", textTools: "글자 크기와 읽기 도구", sizes: { small: "작게", normal: "기본", large: "크게", xlarge: "아주 크게" }, textSize: "글자 크기", font: "글꼴", fonts: { serif: "나눔명조", sans: "고딕" }, timeCancel: "측정 취소", timeStart: "다시 재기", week: "일주일간 독서량", minSec: (m, s) => `${m}분 ${s}초`, toHome: "홈으로", seeNotebook: "기록함에서 보기", unmarked: "형광펜을 지웠습니다.", markedHere: "이 기기에 저장했습니다.", theme: "화면 밝기 전환", fold: "독서 바 접기·펴기",
     name: "오늘의 독해", home: "읽기", words: "단어장", me: "내 기록", langLabel: "언어 선택",
     today: "오늘의 글", published: (d) => `유튜브 공개 ${d}`, done: "읽음",
     mark: "문단에 형광펜", markHint: "칠할 문단을 누르세요.", dragHint: "읽으며 문장을 드래그해 보세요.", marked: "기록함에 저장했습니다.", undo: "되돌리기", close: "닫기", cancel: "취소", unmark: "형광펜 지우기", finish: "다 읽었어요", source: "출처",
@@ -45,6 +48,9 @@ window.UI = {
     }
   },
   en: {
+    bodyAt: (p) => `Text ${p}`, bodyEnd: "End of text", weekRank: "7-day duel", place: (n) => `No. ${n}`, pause: "Pause", resume: "Resume", resting: "Paused · Tap the page or scroll to go on.",
+    recapTitle: "One more text finished", length: (n) => `${n} words`, took: (h, m, s) => (h ? `${h} h ${m} min` : m ? `${m} min ${s} s` : `${s} s`), readNext: "Read next", total: "All time",
+    weekPlace: (n, p) => `Last 7 days: no. ${p} of ${n} in your duel room`, streakLine: (n) => `Day ${n} in a row. Read another one tomorrow.`, seeRecord: "See my reading record", toQuiz: "Go to the quiz",
     todayBook: "Today’s literature", duel: "Duel", saveText: "Save", savedText: "Saved",
     duration: (h, m, s) => (h ? `${h} h ${m} min` : m || !s ? `${m} min` : "< 1 min"), charUnit: " chars",
     signUpNote: "Just choose a user name and a password. No email needed.",
@@ -63,7 +69,7 @@ window.UI = {
     inviteFriend: "Invite a friend", codeNote: "Anyone who has this link or code can join, so send it only to friends.", sendInvite: "Send invitation", copied: "Invitation link copied.",
     leave: "Leave room", leaveAsk: "Leave the room? Your summary in this room will be deleted. Your own record stays.",
     heading: "Today’s reading", challenge: "Today’s challenge", minutes: (n) => `about ${n} min`,
-    all: "All", back: "Back", textTools: "Text size and reading tools", sizes: { small: "Small", normal: "Normal", large: "Large", xlarge: "Extra large" }, textSize: "Text size", font: "Font", fonts: { serif: "Serif", sans: "Sans serif" }, timeCancel: "Cancel timing", timeStart: "Start timing again", week: "Read in the last 7 days", minSec: (m, s) => `${m} min ${s} s`, toHome: "Home", thisText: "This text", seeNotebook: "See my notebook", unmarked: "Highlight removed.", markedHere: "Saved on this device.", theme: "Switch light or dark", fold: "Fold or unfold the reading bar",
+    all: "All", back: "Back", textTools: "Text size and reading tools", sizes: { small: "Small", normal: "Normal", large: "Large", xlarge: "Extra large" }, textSize: "Text size", font: "Font", fonts: { serif: "Serif", sans: "Sans serif" }, timeCancel: "Cancel timing", timeStart: "Start timing again", week: "Read in the last 7 days", minSec: (m, s) => `${m} min ${s} s`, toHome: "Home", seeNotebook: "See my notebook", unmarked: "Highlight removed.", markedHere: "Saved on this device.", theme: "Switch light or dark", fold: "Fold or unfold the reading bar",
     name: "Daily Reading", home: "Read", words: "Vocabulary", me: "My record", langLabel: "Choose language",
     today: "Today’s read", published: (d) => `On YouTube since ${d}`, done: "Read",
     mark: "Highlight a paragraph", markHint: "Tap the paragraph.", dragHint: "Drag across any words as you read.", marked: "Saved to your notebook.", undo: "Undo", close: "Close", cancel: "Cancel", unmark: "Remove highlight", finish: "I’ve finished", source: "Source",
@@ -89,6 +95,9 @@ window.UI = {
     }
   },
   de: {
+    bodyAt: (p) => `Text ${p}`, bodyEnd: "Textende", weekRank: "Duell, 7 Tage", place: (n) => `Platz ${n}`, pause: "Pause", resume: "Weiter", resting: "Pause · Zum Fortsetzen tippen oder scrollen.",
+    recapTitle: "Wieder ein Text geschafft", length: (n) => `${n} Wörter`, took: (h, m, s) => (h ? `${h} Std. ${m} Min.` : m ? `${m} Min. ${s} Sek.` : `${s} Sek.`), readNext: "Weiterlesen", total: "Gesamt",
+    weekPlace: (n, p) => `Letzte 7 Tage: Platz ${p} von ${n} im Duell`, streakLine: (n) => `Tag ${n} in Folge. Lies auch morgen einen Text.`, seeRecord: "Mein Leseprotokoll ansehen", toQuiz: "Zu den Fragen",
     todayBook: "Literatur des Tages", duel: "Duell", saveText: "Merken", savedText: "Gemerkt",
     duration: (h, m, s) => (h ? `${h} Std. ${m} Min.` : m || !s ? `${m} Min.` : "< 1 Min."), charUnit: " Zeichen",
     signUpNote: "Sie brauchen nur einen Benutzernamen und ein Passwort, keine E-Mail-Adresse.",
@@ -107,7 +116,7 @@ window.UI = {
     inviteFriend: "Freunde einladen", codeNote: "Wer diesen Link oder Code hat, kann mitmachen. Schicken Sie ihn nur an Freunde.", sendInvite: "Einladung senden", copied: "Einladungslink kopiert.",
     leave: "Raum verlassen", leaveAsk: "Raum verlassen? Ihre Übersicht in diesem Raum wird gelöscht. Ihr eigener Verlauf bleibt erhalten.",
     heading: "Heute lesen", challenge: "Für heute", minutes: (n) => `ca. ${n} Min.`,
-    all: "Alle", back: "Zurück", textTools: "Schriftgröße und Lesewerkzeuge", sizes: { small: "Klein", normal: "Normal", large: "Groß", xlarge: "Sehr groß" }, textSize: "Schriftgröße", font: "Schrift", fonts: { serif: "Serif", sans: "Serifenlos" }, timeCancel: "Zeitmessung abbrechen", timeStart: "Neu messen", week: "In 7 Tagen gelesen", minSec: (m, s) => `${m} Min. ${s} Sek.`, toHome: "Startseite", thisText: "Dieser Text", seeNotebook: "Im Leseheft ansehen", unmarked: "Markierung gelöscht.", markedHere: "Auf diesem Gerät gespeichert.", theme: "Hell oder dunkel", fold: "Leseleiste ein- oder ausklappen",
+    all: "Alle", back: "Zurück", textTools: "Schriftgröße und Lesewerkzeuge", sizes: { small: "Klein", normal: "Normal", large: "Groß", xlarge: "Sehr groß" }, textSize: "Schriftgröße", font: "Schrift", fonts: { serif: "Serif", sans: "Serifenlos" }, timeCancel: "Zeitmessung abbrechen", timeStart: "Neu messen", week: "In 7 Tagen gelesen", minSec: (m, s) => `${m} Min. ${s} Sek.`, toHome: "Startseite", seeNotebook: "Im Leseheft ansehen", unmarked: "Markierung gelöscht.", markedHere: "Auf diesem Gerät gespeichert.", theme: "Hell oder dunkel", fold: "Leseleiste ein- oder ausklappen",
     name: "Täglich lesen", home: "Lesen", words: "Wortschatz", me: "Mein Verlauf", langLabel: "Sprache wählen",
     today: "Text des Tages", published: (d) => `Auf YouTube seit ${d}`, done: "Gelesen",
     mark: "Absatz markieren", markHint: "Tippen Sie auf den Absatz.", dragHint: "Streichen Sie beim Lesen einfach über die Wörter.", marked: "Im Leseheft gespeichert.", undo: "Rückgängig", close: "Schließen", cancel: "Abbrechen", unmark: "Markierung löschen", finish: "Fertig gelesen", source: "Quelle",

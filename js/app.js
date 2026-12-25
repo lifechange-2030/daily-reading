@@ -29,7 +29,11 @@
     home: '<path d="M4 11 12 4l8 7M6 9.5V20h4v-6h4v6h4V9.5"/>',
     save: '<path d="M6 3h12v18l-6-4-6 4z"/>',
     back: '<path d="m15 5-7 7 7 7"/>',
-    down: '<path d="m6 9 6 6 6-6"/>'
+    down: '<path d="m6 9 6 6 6-6"/>',
+    next: '<path d="m9 6 6 6-6 6"/>',
+    pause: '<path d="M9 6v12M15 6v12"/>',
+    play: '<path d="M8 5v14l11-7z"/>',
+    close: '<path d="M6 6l12 12M18 6 6 18"/>'
   };
   function icon(name) {
     const box = document.createElement("template");
@@ -241,7 +245,8 @@
     const m = INDEX.find((x) => x.id === id);
     if (!m) throw new Error("없는 글: " + id);
     const a = await loadArticle(id);
-    if (!session || session.id !== id) session = { id, seconds: 0, running: true, counted: {}, picks: [], checked: false };
+    if (!session || session.id !== id) session = { id, seconds: 0, running: true, counted: {}, picks: [], checked: false, ...(isDone(id) ? {} : unfinished(id)) };
+    if (!rivals && Store.roomCode()) loadRivals();
     const s = session;
 
     const body = Marker.body(id, `body ${size} ${font}`, a.body[lang]);
@@ -279,7 +284,6 @@
   // 영상 순서대로는 접어 둔다. 화면을 다시 그려도 펼친 상태를 지키려고 펼친 글을 기억한다
   let flowOpen = null;
   function summary(a) {
-    const clock = (s) => (s >= 3600 ? Math.floor(s / 3600) + ":" : "") + Core.formatTime(s % 3600);
     return el("section", { id: "summary" }, el("h2", {}, t().summary),
       el("p", { className: "meta" }, t().summaryNote),
       el("h3", {}, t().gist),
@@ -303,10 +307,41 @@
         el("ul", {}, ...f.links.map((x) => el("li", {}, el("a", { href: x.url, target: "_blank", rel: "noopener" }, x.title)))))));
   }
 
-  // 읽는 중 시계. 로그인했으면 오늘 읽은 시간을 모두 더해 보여 준다
-  function clock() {
-    const today = (Store.records()["day-" + Core.dateKey(new Date())] || {}).seconds || 0;
-    return Core.formatTime(Store.userId() ? today + pending : session.seconds);
+  const clock = (s) => (s >= 3600 ? Math.floor(s / 3600) + ":" : "") + Core.formatTime(s % 3600);
+
+  // 아직 저장하지 않은 시간까지 더한 오늘·전체·최근 7일 읽은 시간
+  function sums() {
+    const now = new Date();
+    const days = Core.daily(Store.records(), INDEX);
+    const from = (d) => Core.total(days, d, Core.dateKey(now)).seconds + pending;
+    return { today: from(Core.dateKey(now)), all: from(null), week: from(Core.daysAgo(now, 6)) };
+  }
+
+  // 대결 방 친구들의 최근 7일 읽은 시간. 내 순위를 매길 때 쓴다
+  let rivals = null;
+  async function loadRivals() {
+    rivals = [];
+    try {
+      const from = Core.daysAgo(new Date(), 6);
+      rivals = (await Store.members()).filter((x) => !x.mine)
+        .map((x) => Object.entries(x.days).reduce((n, [d, v]) => n + (d >= from ? v.s : 0), 0));
+      tick();
+    } catch (e) { console.error(e); }
+  }
+  const place = (week) => 1 + rivals.filter((s) => s > week).length;
+
+  // 다 읽지 않고 나간 글은 하루 안에 돌아오면 재던 시간을 이어서 잰다
+  const TIMING_KEY = "daily-reading:timing";
+  const timings = () => JSON.parse(localStorage.getItem(TIMING_KEY) || "{}");
+  function unfinished(id) {
+    const x = timings()[id];
+    return x && Date.now() - x.at < 86400000 ? { seconds: x.seconds, counted: x.counted } : {};
+  }
+  function keepTiming(on) {
+    const all = Object.fromEntries(Object.entries(timings()).filter(([, x]) => Date.now() - x.at < 86400000));
+    delete all[session.id];
+    if (on) all[session.id] = { seconds: session.seconds, counted: session.counted, at: Date.now() };
+    localStorage.setItem(TIMING_KEY, JSON.stringify(all));
   }
 
   // 측정 취소: 이 글에서 잰 시간을 오늘 기록에서도 뺀다. 다시 누르면 처음부터 잰다
@@ -319,18 +354,73 @@
     }
     session.counted = {};
     session.seconds = 0;
+    keepTiming(false);
     draw();
   }
 
   function dock(m) {
     const box = el("div", { className: "dock" + (session.folded ? " folded" : "") },
-      el("button", { type: "button", className: "round", "aria-label": t().fold, onclick: () => {
+      el("a", { className: "live", href: "#/me" }, ...["today", "all", "week"].map((k) => el("span", {}, el("span", {}), el("strong", { className: k })))),
+      el("button", { type: "button", className: "round fold", "aria-label": t().fold, onclick: () => {
         session.folded = !session.folded;
         box.classList.toggle("folded", session.folded);
       } }, icon("down")),
-      el("div", {}, el("span", {}, Store.userId() ? t().todayShort : t().thisText), el("span", { className: "time" }, clock())),
-      el("button", { type: "button", className: "btn", onclick: () => finish(m.id) }, t().finish));
+      el("div", {}, el("span", { className: "pos" }), el("span", { className: "time", role: "timer" })),
+      session.stopped ? null : el("button", { type: "button", className: "round pause", onclick: () => {
+        const stop = !resting();
+        session.paused = stop ? Date.now() : 0;
+        lastMove = Date.now();
+        tick();
+      } }),
+      el("button", { type: "button", className: "btn", onclick: () => finish(m.id) }, t().finish),
+      el("small", { role: "status" }));
+    tick(box);
     return box;
+  }
+
+  // 읽는 중 막대의 시간을 새로 적는다
+  function tick(box = main.querySelector(".dock")) {
+    if (!box || !session) return;
+    const x = sums();
+    const rest = resting() && !session.stopped;
+    const race = rivals && rivals.length;
+    const put = (at, text) => { const n = box.querySelector(at); if (n.textContent !== text) n.textContent = text; };
+    const cell = (k, label, value) => { put(`.live span:has(> .${k}) > span`, label); put(".live ." + k, value); };
+    cell("today", t().todayShort, clock(x.today));
+    cell("all", t().allTime, clock(x.all));
+    cell("week", race ? t().weekRank : t().periods.week, race ? t().place(place(x.week)) : clock(x.week));
+    put(".time", (rest ? "Ⅱ " : "") + clock(session.seconds));
+    put("small", rest ? t().resting : "");
+    const button = box.querySelector(".pause");
+    if (button && button.dataset.rest !== String(rest)) {
+      button.dataset.rest = rest;
+      button.title = rest ? t().resume : t().pause;
+      button.setAttribute("aria-label", button.title);
+      button.replaceChildren(icon(rest ? "play" : "pause"));
+    }
+  }
+
+  // 다 읽었어요를 누르면 이번 글, 오늘, 전체 기록을 창으로 보여 준다. 닫으면 퀴즈가 나온다
+  function recap(m, seconds) {
+    const x = sums();
+    const took = (s) => t().took(Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60);
+    const next = INDEX.find((o) => !isDone(o.id) && o.id !== m.id);
+    const streak = Core.streak(INDEX.filter((o) => isDone(o.id)).map((o) => Store.records()[o.id].date), new Date());
+    const box = el("dialog", { id: "recap", "aria-labelledby": "recap-title", onclose: () => box.remove(), onclick: (e) => { if (e.target === box || e.target.closest("a")) box.close(); } },
+      el("div", { className: "inner" },
+        el("button", { type: "button", className: "round", "aria-label": t().close, onclick: () => box.close() }, icon("close")),
+        el("div", { className: "title" }, el("img", { src: "icons/apple-touch-icon.png", alt: "", width: 48, height: 48 }), el("h2", { id: "recap-title" }, t().recapTitle)),
+        el("p", {}, m.title[lang]),
+        el("p", { className: "facts" }, t().length(m.size[lang].toLocaleString(lang)) + (seconds ? " · " + took(seconds) : "")),
+        next ? el("a", { className: "readnext", href: "#/read/" + next.id }, el("span", {}, t().readNext), el("strong", {}, next.title[lang]), icon("next")) : null,
+        el("div", { className: "sums" },
+          el("p", {}, `${t().todayShort} ${took(x.today)} · ${t().total} ${took(x.all)}`),
+          el("p", {}, rivals && rivals.length ? t().weekPlace(rivals.length + 1, place(x.week)) : `${t().periods.week} ${took(x.week)}`),
+          el("p", {}, t().streakLine(streak))),
+        el("a", { className: "btn", href: "#/me" }, t().seeRecord),
+        el("button", { type: "button", className: "btn quiet", onclick: () => box.close() }, t().toQuiz)));
+    document.body.append(box);
+    box.showModal();
   }
 
   async function finish(id) {
@@ -339,8 +429,10 @@
     flushTime();
     // 다시 읽어도 처음 읽은 날과 시간을 남긴다. 다시 읽은 시간은 날짜별 시간에 더해진다
     if (!before.date) save(id, { date: Core.dateKey(new Date()), seconds: session.seconds, lang });
+    keepTiming(false);
     await draw();
     document.getElementById("quiz").scrollIntoView();
+    recap(INDEX.find((x) => x.id === id), session.seconds);
   }
 
   function quiz(a, body) {
@@ -398,7 +490,7 @@
     const [page, id] = route();
     document.documentElement.lang = lang;
     document.title = t().name;
-    if (page !== "read") session = null;
+    if (page !== "read") session = rivals = null;
     let nodes;
     try {
       nodes = page === "read" ? await read(id) : page === "words" ? await words() : page === "me" ? Pages.me()
@@ -420,21 +512,31 @@
     const r = body.getBoundingClientRect();
     const done = Math.round(Math.min(1, Math.max(0, (innerHeight - r.top) / r.height)) * 100) + "%";
     document.querySelector(".track i").style.width = done;
+    const pos = main.querySelector(".dock .pos");
+    if (pos) pos.textContent = done === "100%" ? t().bodyEnd : t().bodyAt(done);
   }
 
-  // 읽은 시간을 재서 오늘 기록에 더한다. 3분 동안 아무 움직임이 없으면 자리를 비운 것으로 보고 멈춘다
-  const IDLE = 180000;
+  // 읽은 시간을 재서 오늘 기록에 더한다. 90초 동안 아무 움직임이 없거나 멈춤 버튼을 누르면 멈추고, 화면을 누르거나 스크롤하면 잇는다
+  const IDLE = 90000;
   let lastMove = Date.now();
   let pending = 0;
-  for (const name of ["scroll", "pointermove", "pointerdown", "keydown", "touchstart"]) {
-    addEventListener(name, () => { lastMove = Date.now(); }, { passive: true });
+  const resting = () => Boolean(session && session.paused) || Date.now() - lastMove > IDLE;
+  function moved(e) {
+    if (e.target.closest && e.target.closest(".pause")) return; // 멈춤 버튼은 스스로 처리한다
+    if (e.type === "scroll" && session && Date.now() - session.paused < 800) return; // 멈춘 직후 남은 관성 스크롤
+    const rested = resting();
+    lastMove = Date.now();
+    if (session) session.paused = 0;
+    if (rested) tick();
   }
+  for (const name of ["scroll", "pointerdown", "keydown", "touchstart"]) addEventListener(name, moved, { passive: true });
   function flushTime() {
     if (!pending || Store.status() === "loading") return;
     const day = "day-" + Core.dateKey(new Date());
     Store.addSeconds(day, pending).catch((e) => { console.error(e); });
     if (session) session.counted[day] = (session.counted[day] || 0) + pending;
     pending = 0;
+    if (session && session.running) keepTiming(true);
     shareSoon();
   }
   document.addEventListener("visibilitychange", () => { if (document.hidden) flushTime(); else refreshIndex(); });
@@ -454,11 +556,12 @@
   }
 
   setInterval(() => {
-    if (!session || !session.running || session.stopped || document.hidden || Date.now() - lastMove > IDLE) return;
-    session.seconds++;
-    if (++pending >= 30) flushTime();
-    const time = main.querySelector(".dock .time");
-    if (time) time.textContent = clock();
+    if (!session || !session.running || session.stopped || document.hidden) return;
+    if (!resting()) {
+      session.seconds++;
+      if (++pending >= 30) flushTime();
+    }
+    tick();
   }, 1000);
 
   // 가가 메뉴는 바깥을 누르거나 Esc를 누르면 닫는다
