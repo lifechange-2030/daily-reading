@@ -339,7 +339,7 @@ window.ARTICLE_INDEX = [
     video: "FoeQUNASmTU",
     published: "2026-01-12",
     date: "2026-12-20",
-    size: { ko: 5645, en: 2244, de: 2046 },
+    size: { ko: 10520, en: 4261, de: 3884 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "자동 수입 전문가: 집을 사면 세 들어 살 때보다 가난해진다!",
@@ -352,7 +352,7 @@ window.ARTICLE_INDEX = [
     video: "C7LL7VwP8Nc",
     published: "2026-01-08",
     date: "2026-12-20",
-    size: { ko: 5656, en: 2243, de: 2094 },
+    size: { ko: 9412, en: 3705, de: 3384 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "인슐린 전문가: 간에 쌓인 지방을 빼는 법",
@@ -365,7 +365,7 @@ window.ARTICLE_INDEX = [
     video: "ohHNqhi52VQ",
     published: "2026-07-22",
     date: "2026-12-20",
-    size: { ko: 5376, en: 2161, de: 1981 },
+    size: { ko: 10630, en: 4297, de: 3708 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "독일의 추락에서 이익을 얻는 법",
