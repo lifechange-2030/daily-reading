@@ -456,7 +456,7 @@ window.ARTICLE_INDEX = [
     video: "9UfsMYCzwuQ",
     published: "2026-12-07",
     date: "2026-12-20",
-    size: { ko: 5478, en: 2111, de: 1995 },
+    size: { ko: 11423, en: 4336, de: 3975 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "운을 연구하는 신경과학자: 작은 습관이 당신의 미래를 결정한다! | 티나 실리그",
@@ -469,7 +469,7 @@ window.ARTICLE_INDEX = [
     video: "H09zz0PMOIQ",
     published: "2026-12-03",
     date: "2026-12-20",
-    size: { ko: 5107, en: 2026, de: 1856 },
+    size: { ko: 11421, en: 4353, de: 3843 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "2027년에 닥칠 AI발 금융 붕괴, 준비되어 있는가?",
@@ -482,7 +482,7 @@ window.ARTICLE_INDEX = [
     video: "mdYvVIWqg_8",
     published: "2026-12-17",
     date: "2026-12-20",
-    size: { ko: 5597, en: 2151, de: 2108 },
+    size: { ko: 11934, en: 4599, de: 4177 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "세계 최고 CEO들의 코치: 뇌가 목표를 포기하게 만든다, 해결책은 이것! | 조 허드슨",
