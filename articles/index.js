@@ -44,7 +44,7 @@ window.ARTICLE_INDEX = [
     video: "4qfxHfBJ3Mw",
     published: "2025-10-23",
     date: "2026-12-25",
-    size: { ko: 11200, en: 4420, de: 4077 },
+    size: { ko: 13649, en: 5147, de: 4664 },
     field: { ko: "심리", en: "Psychology", de: "Psychologie" },
     title: {
       ko: "오즈 펄먼(멘털리스트): 이 작은 실수가 당신을 미움받게 한다! 이렇게 하면 거짓말하는 것이다!",
@@ -57,7 +57,7 @@ window.ARTICLE_INDEX = [
     video: "giT0ytynSqg",
     published: "2025-06-16",
     date: "2026-12-25",
-    size: { ko: 11178, en: 4379, de: 4097 },
+    size: { ko: 12415, en: 4938, de: 4294 },
     field: { ko: "과학", en: "Science", de: "Wissenschaft" },
     title: {
       ko: "AI의 대부: 그들은 계속 내 입을 막지만, 나는 경고하려 한다!",
@@ -81,7 +81,7 @@ window.ARTICLE_INDEX = [
     video: "xxu6uc6Xxdc",
     published: "2026-12-21",
     date: "2026-12-24",
-    size: { ko: 14395, en: 5633, de: 5167 },
+    size: { ko: 18249, en: 6824, de: 6017 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "패시브 인컴 전문가들: 2027년의 이 기회를 아직 아무도 보지 못한다! | 대니얼 프리스틀리 & 크리스 코너",
