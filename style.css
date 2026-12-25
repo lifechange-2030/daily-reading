@@ -166,6 +166,13 @@ main > p + section { margin-top: 24px; }
 .part h4 { margin: 0; font-size: 17px; line-height: 1.5; }
 .part p { grid-column: 2; line-height: 1.8; }
 
+/* 글쓴이(Claude)의 의견: 본문과 다른 바탕과 고딕으로 구별한다 */
+.only { margin-top: 20px; padding: 12px 16px; border-left: 2px solid var(--green); color: var(--muted); font-size: 15px; line-height: 1.65; }
+#opinion { padding: 24px; border: 1px solid var(--c2-line); border-radius: 20px; background: var(--c2); }
+#opinion h3 { margin: 32px 0 -8px; font-size: 18px; line-height: 1.5; }
+#opinion .body p { margin-top: 20px; }
+#opinion figure { background: var(--card); }
+
 /* 사실 확인 */
 .fact { padding: 20px 0; border-top: 1px solid var(--line); }
 .fact:first-of-type { margin-top: 16px; }
@@ -313,7 +320,7 @@ html:has(#recap[open]) { overflow: hidden; }
 #recap .btn + .btn { margin-top: 8px; }
 
 @media (max-width: 640px) {
-  #summary { padding: 20px 16px; }
+  #summary, #opinion { padding: 20px 16px; }
   .part p { grid-column: 1 / -1; }
   .bar { height: 56px; padding: 0 16px; }
   .brand { font-size: 18px; }

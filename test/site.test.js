@@ -32,8 +32,9 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
     }
     // 본문 중간 그림. 2026-12-26부터 만드는 글에는 2개 이상 있어야 한다
     if (meta.date >= "2026-12-26") assert.ok((a.figures || []).length >= 2, "본문 그림 2개 이상");
-    for (const f of a.figures || []) {
-      assert.ok(a.body.en[f.after] && !a.body.en[f.after].startsWith("## "), "그림은 문단 뒤에 온다: " + f.after);
+    const figures = [...(a.figures || []).map((f) => [f, a.body.en]), ...((a.opinion || {}).figures || []).map((f) => [f, a.opinion.en])];
+    for (const [f, text] of figures) {
+      assert.ok(text[f.after] && !text[f.after].startsWith("## "), "그림은 문단 뒤에 온다: " + f.after);
       assert.match(f.svg, /^<svg viewBox="0 0 320 \d+">.*<\/svg>$/);
       assert.ok(!/<script|<image|href|\son/.test(f.svg), "그림에는 도형과 글자만 쓴다");
       const used = new Set([...f.svg.matchAll(/\{(\d+)\}/g)].map((m) => Number(m[1])));
@@ -49,6 +50,14 @@ for (const meta of ctx.window.ARTICLE_INDEX) {
         for (const p of a.summary.parts) assert.ok(p[l].h && p[l].p, `${l} 요약 ${p.at}`);
       }
       a.summary.parts.forEach((p, i, all) => assert.ok(i === 0 || p.at > all[i - 1].at, "요약 시각 순서"));
+    }
+    // 본문은 영상 내용만, Claude의 의견은 opinion에 따로 둔다. 2026-12-26부터 만드는 유튜브 글에는 있어야 한다
+    if (meta.video && meta.date >= "2026-12-26") assert.ok(a.opinion, "의견 따로 두기");
+    if (a.opinion) {
+      for (const l of LANGS) {
+        assert.equal(a.opinion[l].length, a.opinion.en.length, `${l} 의견 문단 수`);
+        a.opinion[l].forEach((p, i) => assert.equal(p.startsWith("## "), a.opinion.en[i].startsWith("## "), `${l} 의견 소제목 위치 ${i}`));
+      }
     }
     // 2026-12-24부터 만드는 유튜브 글에는 사실 확인이 있어야 한다
     if (meta.video && meta.date >= "2026-12-24") assert.ok(a.facts && a.facts.length >= 5, "사실 확인 5개 이상");

@@ -5,7 +5,7 @@ window.ARTICLE_INDEX = [
     video: "FRoQOzZRcpw",
     published: "2026-11-12",
     date: "2026-12-25",
-    size: { ko: 12082, en: 4810, de: 4433 },
+    size: { ko: 11478, en: 4414, de: 3919 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "지금 당신의 뇌를 망가뜨리는 다섯 가지 생활 습관은 무엇인가?",

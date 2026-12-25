@@ -257,6 +257,7 @@
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
       el("h1", {}, m.title[lang], minutes(m)),
       el("p", { className: "meta" }, a.source.publisher + (m.published ? " · " + t().published(m.published) : "")),
+      a.opinion ? el("p", { className: "only" }, t().videoOnly) : null,
       body,
       el("p", { className: "source meta" }, t().source + ": ",
         el("a", { href: a.source.url, target: "_blank", rel: "noopener" }, a.source.title),
@@ -265,6 +266,7 @@
       s.running ? null : quiz(a, body),
       s.running ? null : el("section", {}, el("h2", {}, t().note), Pages.noteBox(id)),
       a.summary ? summary(a) : null,
+      a.opinion ? opinion(a) : null,
       a.facts ? facts(a) : null,
       el("section", {}, el("h2", {}, t().wordsIn), wordList(id, a)))];
   }
@@ -317,6 +319,14 @@
         el("a", { href: `${a.source.url}&t=${p.at}s`, target: "_blank", rel: "noopener", "aria-label": t().watchFrom(clock(p.at)) }, clock(p.at)),
         el("h4", {}, p[lang].h),
         el("p", {}, p[lang].p)))));
+  }
+
+  // 글쓴이(Claude)의 의견: 영상 내용만 담은 본문과 섞이지 않게 따로 둔다
+  function opinion(a) {
+    const parts = a.opinion[lang].map((p) => p.startsWith("## ") ? el("h3", {}, p.slice(3)) : el("p", {}, p));
+    const box = el("div", { className: `body ${size} sans` }, ...parts);
+    for (const f of a.opinion.figures || []) parts[f.after].after(figure(f));
+    return el("section", { id: "opinion" }, el("h2", {}, t().opinion), el("p", { className: "meta" }, t().opinionNote), box);
   }
 
   // 사실 확인: 영상의 주장마다 판정과 근거 링크
