@@ -18,7 +18,7 @@ window.ARTICLE_INDEX = [
     video: "6VTSAs4Rsck",
     published: "2026-10-26",
     date: "2026-12-25",
-    size: { ko: 11716, en: 4648, de: 4304 },
+    size: { ko: 9539, en: 3683, de: 3298 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "마크 큐번: 다음 시장 폭락에 관한 냉혹한 진실!",
@@ -31,7 +31,7 @@ window.ARTICLE_INDEX = [
     video: "GlaSnROMqRY",
     published: "2026-10-19",
     date: "2026-12-25",
-    size: { ko: 8311, en: 3214, de: 3005 },
+    size: { ko: 10716, en: 4183, de: 3864 },
     field: { ko: "삶", en: "Life", de: "Leben" },
     title: {
       ko: "나는 죽음을 앞둔 1,500명을 인터뷰했다, 내가 알아낸 것은 이것이다: 크리스토퍼 커 박사",
