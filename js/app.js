@@ -257,7 +257,7 @@
       el("p", { className: "meta" }, el("span", { className: "chip" }, m.field[lang]), m.date + (isDone(id) ? " · " + t().done : ""), bookmark(id)),
       el("h1", {}, m.title[lang], minutes(m)),
       el("p", { className: "meta" }, a.source.publisher + (m.published ? " · " + t().published(m.published) : "")),
-      a.opinion ? el("p", { className: "only" }, t().videoOnly(a.facts)) : null,
+      a.opinion ? el("p", { className: "only" }, t().videoOnly(a.facts) + (a.caution ? " " + a.caution[lang] : "")) : null,
       body,
       el("p", { className: "source meta" }, t().source + ": ",
         el("a", { href: a.source.url, target: "_blank", rel: "noopener" }, a.source.title),

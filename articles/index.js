@@ -250,7 +250,7 @@ window.ARTICLE_INDEX = [
     video: "opB7_JXL0LA",
     published: "2026-05-21",
     date: "2026-12-23",
-    size: { ko: 12616, en: 4988, de: 4661 },
+    size: { ko: 11275, en: 4332, de: 4006 },
     field: { ko: "과학", en: "Science", de: "Wissenschaft" },
     title: {
       ko: "세계적인 물리학자: 그들은 UFO와 현실에 대해 거짓말을 하고 있다 | 미치오 카쿠",
@@ -263,7 +263,7 @@ window.ARTICLE_INDEX = [
     video: "zc8Nh4TMB1s",
     published: "2026-05-18",
     date: "2026-12-23",
-    size: { ko: 14220, en: 5855, de: 5334 },
+    size: { ko: 12469, en: 5057, de: 4484 },
     field: { ko: "건강", en: "Health", de: "Gesundheit" },
     title: {
       ko: "지방간 전문가: 소리 없이 간을 지방으로 채우는 독성 재료 | 데이비드 언윈 박사",
@@ -276,7 +276,7 @@ window.ARTICLE_INDEX = [
     video: "jLFG_FZKbks",
     published: "2026-04-30",
     date: "2026-12-23",
-    size: { ko: 12921, en: 5163, de: 4838 },
+    size: { ko: 11761, en: 4685, de: 4083 },
     field: { ko: "경제", en: "Economy", de: "Wirtschaft" },
     title: {
       ko: "주식 전문가: 부자가 되는 것은 간단하지만, 당신은 하지 않을 것이다!",
