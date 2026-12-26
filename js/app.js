@@ -173,7 +173,11 @@
     const cover = (m) => {
       const drawn = "articles/" + m.id + ".svg";
       const img = el("img", { src: m.video ? `https://i.ytimg.com/vi/${m.video}/hq720.jpg` : drawn, alt: "" });
-      if (m.video) img.addEventListener("error", () => { img.src = drawn; }, { once: true });
+      if (m.video) {
+        img.addEventListener("error", () => { img.src = drawn; }, { once: true });
+        // 큰 썸네일이 없는 영상(생방송 등)은 폭 120의 회색 그림이 오므로 작은 썸네일로 바꾼다
+        img.addEventListener("load", () => { if (img.naturalWidth === 120) img.src = `https://i.ytimg.com/vi/${m.video}/hqdefault.jpg`; }, { once: true });
+      }
       return img;
     };
     const tile = (m) => el("li", {}, el("a", { href: "#/read/" + m.id },

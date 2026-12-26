@@ -1,0 +1,23 @@
+<!-- 불안과 내면소통 명상 글 표지: 창밖에는 비구름과 멧돼지, 방 안에는 몸을 느끼며 천천히 걷는 사람 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#efe6d6"/>
+  <path d="M0 372h640v88H0z" fill="#cdb591"/>
+  <rect x="52" y="48" width="536" height="236" rx="16" fill="#f8f4ea"/>
+  <rect x="66" y="62" width="508" height="208" rx="8" fill="#7f95a6"/>
+  <path d="M66 236c70-34 150-22 220-6s180 22 288-14v46a8 8 0 0 1-8 8H74a8 8 0 0 1-8-8z" fill="#4f6a5c"/>
+  <g fill="#5d7183"><circle cx="150" cy="106" r="28"/><circle cx="188" cy="96" r="34"/><circle cx="228" cy="110" r="26"/><rect x="132" y="104" width="112" height="32" rx="16"/><circle cx="430" cy="100" r="26"/><circle cx="466" cy="92" r="32"/><circle cx="504" cy="106" r="24"/><rect x="412" y="98" width="108" height="30" rx="15"/></g>
+  <path d="M148 150l-8 20M182 150l-8 20M216 150l-8 20M428 144l-8 20M462 144l-8 20M496 144l-8 20" stroke="#c9d6de" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#3f342d"><ellipse cx="484" cy="212" rx="50" ry="27"/><ellipse cx="434" cy="217" rx="25" ry="18"/><path d="M420 206l4-21 14 15zM446 192l12-12 10 10 12-13 10 11 13-10 6 14-60 8z"/><rect x="450" y="228" width="10" height="25" rx="4"/><rect x="470" y="230" width="10" height="24" rx="4"/><rect x="500" y="230" width="10" height="24" rx="4"/><rect x="516" y="226" width="10" height="26" rx="4"/><rect x="405" y="212" width="14" height="13" rx="5"/></g>
+  <circle cx="430" cy="212" r="3" fill="#f8f4ea"/><path d="M414 226c-4 2-7-1-8-7" stroke="#f8f4ea" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M320 48v236" stroke="#f8f4ea" stroke-width="12"/>
+  <ellipse cx="236" cy="420" rx="120" ry="16" fill="#b6533f"/>
+  <circle cx="232" cy="236" r="96" fill="#f3c66b" opacity=".4"/><circle cx="232" cy="236" r="66" fill="#f3c66b" opacity=".5"/>
+  <path d="M236 196c22 14 32 34 44 56" stroke="#4b757a" stroke-width="18" stroke-linecap="round" fill="none"/><circle cx="282" cy="258" r="10" fill="#e3b591"/>
+  <path d="M226 296l-14 58-30 48" stroke="#2b4056" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M170 410l28 6" stroke="#3f342d" stroke-width="15" stroke-linecap="round"/>
+  <path d="M238 296l24 54 12 56" stroke="#36506a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M274 414h26" stroke="#3f342d" stroke-width="15" stroke-linecap="round"/>
+  <path d="M204 204c0-20 12-30 30-30s30 12 30 32v92c-18 8-44 8-60 0z" fill="#5d8c92"/>
+  <path d="M224 200c-12 20-18 38-32 58" stroke="#6fa0a5" stroke-width="18" stroke-linecap="round" fill="none"/><circle cx="188" cy="264" r="10" fill="#e3b591"/>
+  <rect x="225" y="156" width="20" height="24" rx="8" fill="#e3b591"/><circle cx="238" cy="132" r="32" fill="#e3b591"/><circle cx="270" cy="138" r="5" fill="#e3b591"/>
+  <path d="M206 144c-8-34 8-50 34-50 18 0 30 10 30 26-16 0-30-2-38-6-2 12-8 24-14 36-6 0-10-2-12-6z" fill="#3f342d"/>
+  <circle cx="256" cy="133" r="3.2" fill="#3f342d"/><path d="M248 148q7 4 13-1" stroke="#3f342d" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261226-inner-communication-anxiety",
+    video: "VNakGz33isM",
+    published: "2026-10-04",
+    date: "2026-12-26",
+    size: { ko: 14519, en: 5850, de: 5358 },
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "불안과 분노를 다스리는 3단계 내면소통 명상 훈련",
+      en: "Three-Stage Inner Communication Meditation Training for Managing Anxiety and Anger",
+      de: "Das dreistufige Meditationstraining der inneren Kommunikation gegen Angst und Wut"
+    }
+  },
+  {
     id: "20261225-perlmutter-brain-habits",
     video: "FRoQOzZRcpw",
     published: "2026-11-12",
