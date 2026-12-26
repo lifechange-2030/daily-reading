@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261226-unexpected-reunion",
+    date: "2026-12-26",
+    size: { ko: 5987, en: 2367, de: 2162 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "50년 만에 돌아온 신랑",
+      en: "The Bridegroom Who Came Back After Fifty Years",
+      de: "Der Bräutigam, der nach fünfzig Jahren zurückkam"
+    }
+  },
+  {
     id: "20261226-inner-communication-anxiety",
     video: "VNakGz33isM",
     published: "2026-10-04",
