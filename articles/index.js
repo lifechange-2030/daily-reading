@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261226-love-and-respect-persuasion",
+    date: "2026-12-26",
+    size: { ko: 9169, en: 3608, de: 3376 },
+    video: "G98Ohak4py0",
+    published: "2026-09-05",
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "타인을 내가 원하는 방향으로 이끄는 능력, 어떻게 기를 수 있는가",
+      en: "The Ability to Lead Others in the Direction I Want: How Can We Develop It?",
+      de: "Die Fähigkeit, andere in die gewünschte Richtung zu führen: Wie kann man sie entwickeln?"
+    }
+  },
+  {
     id: "20261226-unexpected-reunion",
     date: "2026-12-26",
     size: { ko: 5987, en: 2367, de: 2162 },
