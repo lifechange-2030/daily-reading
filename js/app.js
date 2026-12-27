@@ -11,7 +11,7 @@
   let field = null; // 홈에서 고른 분야(null이면 전체)
   let size = localStorage.getItem("daily-reading:size") || "normal";
   let font = localStorage.getItem("daily-reading:font") || "serif";
-  let wordFilter = localStorage.getItem("daily-reading:words") || "unknown"; // 단어장에서 볼 것: unknown | known | all
+  let wordFilter = localStorage.getItem("daily-reading:words") || "unknown"; // 단어장에서 볼 것: unknown | learn | known | all
   document.documentElement.dataset.theme = localStorage.getItem("daily-reading:theme") || "dark";
 
   const ICONS = {
@@ -193,34 +193,45 @@
     ];
   }
 
-  // 아는 단어는 글마다 "words-글번호" 기록의 marks에 단어로 저장한다(Firestore 규칙이 허용하는 칸)
-  const knownWords = (id) => (Store.records()["words-" + id] || {}).marks || [];
+  // 아는 단어는 글마다 "words-글번호", 외울 단어는 "learn-글번호" 기록의 marks에 저장한다(Firestore 규칙이 허용하는 칸)
+  const WORD_RECORD = { known: "words-", learn: "learn-" };
+  const wordMarks = (kind, id) => (Store.records()[WORD_RECORD[kind] + id] || {}).marks || [];
   // 저장된 목록을 받기 전에 누르면 덮어쓰게 되므로 그동안은 막는다
   const canCheck = () => Store.status() !== "loading" && !(Store.status() === "error" && Store.userId());
 
   function wordList(id, a, onToggle) {
     const row = (w) => {
-      const known = knownWords(id).includes(w.term);
-      const toggle = (e) => {
-        const rest = knownWords(id).filter((x) => x !== w.term);
-        save("words-" + id, { marks: e.target.checked ? [...rest, w.term] : rest });
-        e.target.closest(".word").classList.toggle("known", e.target.checked);
-        if (onToggle) onToggle();
+      const boxes = {};
+      const set = (kind, on) => {
+        const marks = wordMarks(kind, id);
+        if (marks.includes(w.term) !== on) save(WORD_RECORD[kind] + id, { marks: on ? [...marks, w.term] : marks.filter((x) => x !== w.term) });
+        boxes[kind].checked = on;
+        node.classList.toggle(kind, on);
+      };
+      // 한 단어는 외울 단어이거나 아는 단어이거나 둘 중 하나다
+      const check = (kind, other) => {
+        boxes[kind] = el("input", { type: "checkbox", disabled: !canCheck(), checked: wordMarks(kind, id).includes(w.term), "aria-label": t()[kind] + ": " + w.term, onchange: (e) => {
+          set(kind, e.target.checked);
+          if (e.target.checked) set(other, false);
+          if (onToggle) onToggle();
+        } });
+        return el("label", {}, boxes[kind], t()[kind]);
       };
       const pair = (code, text) => el("dd", {}, el("span", { className: "tag" }, code), el("span", { lang: code.toLowerCase() }, text));
-      return el("div", { className: "word" + (known ? " known" : "") },
+      const node = el("div", { className: "word" },
         el("dt", { lang: "en" }, w.term),
-        el("dd", { className: "know" }, el("label", {},
-          el("input", { type: "checkbox", checked: known, disabled: !canCheck(), "aria-label": t().know + ": " + w.term, onchange: toggle }), t().know)),
-        ...(lang === "en" ? [el("dd", {}, w.en)] : [pair("DE", w.de), pair("KO", w.ko)]),
+        el("dd", { className: "know" }, check("learn", "known"), check("known", "learn")),
+        pair("EN", w.en), pair("KO", w.ko), pair("DE", w.de),
         el("dd", { className: "ex", lang: "en" }, Core.sentenceWith(a.body.en, w.inText)));
+      for (const kind in boxes) node.classList.toggle(kind, boxes[kind].checked);
+      return node;
     };
     return el("dl", { className: "words" }, ...a.words.map(row));
   }
 
   async function words() {
     const all = await Promise.all(INDEX.map((m) => loadArticle(m.id)));
-    const tabs = ["unknown", "known", "all"].map((v) => el("button", { type: "button", onclick: () => {
+    const tabs = ["unknown", "learn", "known", "all"].map((v) => el("button", { type: "button", onclick: () => {
       wordFilter = v;
       localStorage.setItem("daily-reading:words", v);
       refresh();
@@ -230,19 +241,20 @@
     const refresh = () => {
       const total = box.querySelectorAll(".word").length;
       const known = box.querySelectorAll(".word.known").length;
-      const count = { unknown: total - known, known, all: total };
+      const count = { unknown: total - known, learn: box.querySelectorAll(".word.learn").length, known, all: total };
       box.setAttribute("data-show", wordFilter);
       Object.keys(count).forEach((v, i) => {
-        tabs[i].textContent = `${t().wordTabs[v]} ${count[v]}`;
+        tabs[i].replaceChildren(t().wordTabs[v] + " ", el("span", {}, String(count[v])));
         tabs[i].setAttribute("aria-pressed", String(v === wordFilter));
       });
+      empty.textContent = wordFilter === "learn" ? t().learnEmpty : t().wordsEmpty;
       empty.hidden = count[wordFilter] > 0;
     };
-    const empty = el("p", {}, t().wordsEmpty);
+    const empty = el("p", {});
     box.append(...INDEX.map((m, i) => el("section", {},
       el("h2", {}, el("a", { href: "#/read/" + m.id }, m.title[lang])), wordList(m.id, all[i], refresh))));
     refresh();
-    return [el("h1", {}, t().words), el("div", { className: "tabs" }, ...tabs), empty, box];
+    return [el("h1", {}, t().words), el("div", { className: "tabs counts" }, ...tabs), empty, box];
   }
 
   async function read(id) {
