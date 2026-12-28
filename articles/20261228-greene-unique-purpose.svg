@@ -1,0 +1,25 @@
+<!-- 그린 목적 글 표지: 땅속 층을 파 내려간 사람과 묻혀 있는 나침반, 땅 위의 여러 갈래 길 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#f1e6cf"/>
+  <circle cx="520" cy="82" r="42" fill="#e6a94b"/>
+  <path d="M0 176L110 120 210 164 330 104 450 160 640 112V230H0z" fill="#cfd8bd"/>
+  <path d="M0 190h640v270H0z" fill="#8fa77b"/>
+  <path d="M0 222h640v238H0z" fill="#c08a55"/>
+  <path d="M0 296c120-18 240 16 360 0s200-14 280 0v164H0z" fill="#a36c40"/>
+  <path d="M0 374c140 16 260-16 390 0s180 10 250-4v90H0z" fill="#7b4c30"/>
+  <path d="M190 190h260l-34 116-16 104H240l-16-104z" fill="#4f3023"/>
+  <g stroke="#f1e6cf" stroke-width="9" stroke-linecap="round" fill="none"><path d="M470 190C520 178 540 160 588 150M470 190C500 170 498 150 512 132M170 190C120 180 92 164 44 158M170 190C150 172 150 152 132 136"/></g>
+  <circle cx="356" cy="372" r="42" fill="#e6a94b"/>
+  <circle cx="356" cy="372" r="32" fill="#fbf5e6"/>
+  <path d="M374 346L364 380 338 398 348 364z" fill="#b5493a"/>
+  <path d="M348 364L364 380 338 398z" fill="#36506a"/>
+  <circle cx="356" cy="372" r="4" fill="#fbf5e6"/>
+  <path d="M254 408V338c0-22 12-34 30-34s30 12 30 34v70h-22v-40h-14v40z" fill="#36506a"/>
+  <circle cx="288" cy="278" r="24" fill="#e2b48f"/>
+  <path d="M262 274c0-22 14-32 30-30 14 1 22 12 22 24z" fill="#d8c08a"/>
+  <path d="M254 270h66v8h-66z" fill="#c3a869"/>
+  <path d="M296 326L322 344" stroke="#36506a" stroke-width="15" stroke-linecap="round"/>
+  <path d="M330 296L318 356" stroke="#e8cfa3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M308 352h20l-4 24-10 8-8-10z" fill="#c9cdc9"/>
+  <g fill="#f1e6cf"><path d="M66 322l44 16-3 8-44-16z"/><circle cx="66" cy="322" r="7"/><circle cx="62" cy="332" r="7"/><circle cx="110" cy="338" r="7"/><circle cx="106" cy="348" r="7"/><path d="M520 398l46-10 2 8-46 10z"/><circle cx="520" cy="398" r="7"/><circle cx="523" cy="408" r="7"/><circle cx="566" cy="387" r="7"/><circle cx="569" cy="397" r="7"/></g>
+</svg>

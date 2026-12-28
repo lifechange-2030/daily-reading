@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261228-greene-unique-purpose",
+    date: "2026-12-28",
+    size: { ko: 12659, en: 5032, de: 4702 },
+    video: "50BZQRT1dAg",
+    published: "2023-12-04",
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "나만의 고유한 목적을 찾고 이루는 과정 | 로버트 그린",
+      en: "A Process for Finding & Achieving Your Unique Purpose | Robert Greene",
+      de: "Ein Weg, die eigene, einzigartige Bestimmung zu finden und zu verwirklichen | Robert Greene"
+    }
+  },
+  {
     id: "20261228-a-lucky-day",
     date: "2026-12-28",
     size: { ko: 6060, en: 2622, de: 2416 },
