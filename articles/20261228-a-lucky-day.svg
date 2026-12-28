@@ -1,0 +1,22 @@
+<!-- 운수 좋은 날 표지: 비 내리는 저녁 골목에 세워 둔 빈 인력거와 김이 나는 설렁탕 한 그릇 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#53636e"/>
+  <path d="M0 214q60-60 150-34t170-20 170 6 150-14v150H0z" fill="#465661"/>
+  <path d="M340 176q150-34 300-22v34q-150-10-300 14z" fill="#2c363e"/>
+  <path d="M368 198q140-20 272-14v152H368z" fill="#8b7a66"/>
+  <path d="M430 226h84v110h-84z" fill="#5d4a3a"/>
+  <path d="M552 230h60v50h-60z" fill="#f0c578"/>
+  <path d="M582 230v50M552 255h60" stroke="#5d4a3a" stroke-width="4"/>
+  <rect y="336" width="640" height="124" fill="#3a454d"/>
+  <path d="M40 420h210l24 10H60zM330 372h150l16 8H342z" fill="#586873"/>
+  <path d="M128 176q88-46 132 34l-14 70H140z" fill="#23292e"/>
+  <path d="M146 262h112v36H146z" fill="#a8483c"/>
+  <path d="M138 294h132l118 48" fill="none" stroke="#1d2226" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="190" cy="338" r="54" fill="none" stroke="#1d2226" stroke-width="8"/>
+  <path d="M190 284v108M136 338h108M152 300l76 76M228 300l-76 76" stroke="#1d2226" stroke-width="3"/>
+  <circle cx="190" cy="338" r="9" fill="#b99570"/>
+  <path d="M432 384h136q-4 50-44 54h-48q-40-4-44-54z" fill="#e8e0d2"/>
+  <ellipse cx="500" cy="384" rx="68" ry="13" fill="#faf6ec"/>
+  <path d="M478 362q-12-16 0-30t0-30M506 362q-12-16 0-30t0-30" fill="none" stroke="#e8e0d2" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M60 40l-12 44M150 90l-12 44M250 30l-12 44M330 96l-12 44M420 40l-12 44M520 88l-12 44M600 30l-12 44M40 230l-12 44M320 250l-12 44M96 150l-12 44M400 270l-12 44M620 300l-12 44" stroke="#b9c6cd" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>

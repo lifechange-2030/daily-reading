@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261228-a-lucky-day",
+    date: "2026-12-28",
+    size: { ko: 6060, en: 2622, de: 2416 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "설렁탕을 사 들고 돌아온 날",
+      en: "The Day He Came Home with the Soup",
+      de: "Der Tag, an dem er mit der Suppe heimkam"
+    }
+  },
+  {
     id: "20261226-love-and-respect-persuasion",
     date: "2026-12-26",
     size: { ko: 9169, en: 3608, de: 3376 },
