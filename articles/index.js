@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261229-mandarins",
+    date: "2026-12-29",
+    size: { ko: 6342, en: 2625, de: 2410 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "겨울 기차에서 창문을 연 소녀",
+      en: "The Girl Who Opened the Train Window",
+      de: "Das Mädchen, das im Zug das Fenster öffnete"
+    }
+  },
+  {
     id: "20261228-greene-unique-purpose",
     date: "2026-12-28",
     size: { ko: 12659, en: 5032, de: 4702 },

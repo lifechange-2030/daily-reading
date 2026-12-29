@@ -1,0 +1,24 @@
+<!-- 귤 표지: 흐린 겨울 저녁, 기차 창문에서 건널목의 세 아이에게 떨어지는 귤 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#8b929a"/>
+  <path d="M0 210q90-90 200-40t210-50 230 30v170H0z" fill="#6f767c"/>
+  <path d="M0 270q120-50 260-14t380-26v130H0z" fill="#7d7a66"/>
+  <rect y="346" width="640" height="114" fill="#5a5b57"/>
+  <path d="M330 292l60-34 60 34zM340 292h100v54H340z" fill="#4f4a44"/>
+  <path d="M0 90h286q22 0 22 22v204H0z" fill="#33393f"/>
+  <path d="M0 90h286q22 0 22 22v8H0z" fill="#23282d"/>
+  <rect x="34" y="146" width="88" height="84" rx="6" fill="#e6c988"/>
+  <rect x="172" y="146" width="96" height="84" rx="6" fill="#e6c988"/>
+  <path d="M0 252h308v12H0z" fill="#7c3f38"/>
+  <circle cx="60" cy="326" r="30" fill="#1f2327"/><circle cx="140" cy="326" r="30" fill="#1f2327"/><circle cx="252" cy="326" r="30" fill="#1f2327"/>
+  <path d="M0 358h640" stroke="#2b2e31" stroke-width="6"/>
+  <circle cx="238" cy="182" r="21" fill="#e3a08a"/>
+  <path d="M216 180q0-28 24-26 22 2 20 24-20-12-44 2z" fill="#23211f"/>
+  <path d="M212 204q26-10 52 0v26h-52z" fill="#9db25b"/>
+  <path d="M258 212l54-20" stroke="#e3a08a" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#f08a24"><circle cx="350" cy="168" r="14"/><circle cx="404" cy="190" r="14"/><circle cx="446" cy="236" r="14"/><circle cx="496" cy="222" r="14"/><circle cx="548" cy="272" r="14"/></g>
+  <g fill="#4c5156"><path d="M438 436l8-66h36l8 66zM506 436l8-60h34l8 60zM570 436l8-68h36l8 68z"/></g>
+  <g stroke="#4c5156" stroke-width="10" stroke-linecap="round"><path d="M448 378l-16-40M480 378l14-36M516 384l-12-36M546 384l12-38M580 376l-12-38M612 376l14-38"/></g>
+  <g fill="#dfa088"><circle cx="464" cy="350" r="19"/><circle cx="531" cy="358" r="18"/><circle cx="596" cy="348" r="19"/></g>
+  <path d="M445 348q2-22 19-20 18 0 19 20-18-12-38 0zM513 356q2-21 18-19 17 0 18 19-17-11-36 0zM577 346q2-22 19-20 18 0 19 20-18-12-38 0z" fill="#23211f"/>
+</svg>
