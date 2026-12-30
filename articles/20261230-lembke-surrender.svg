@@ -1,0 +1,25 @@
+<!-- 렘키 내려놓기 글 표지: 이른 아침 창밖의 주황빛 과일나무 정원과, 꽉 쥐었던 끈을 놓아 떠오르는 연 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#f6dcb8"/>
+  <circle cx="470" cy="236" r="70" fill="#f3b65f"/>
+  <path d="M0 276C110 226 210 250 320 262s210-32 320-8v206H0z" fill="#a9bf9a"/>
+  <path d="M0 326c140-32 260-6 380 0s190-14 260-4v138H0z" fill="#6f9479"/>
+  <path d="M0 392c160-20 300 8 640-8v76H0z" fill="#4c7262"/>
+  <g fill="#7a5a42"><path d="M424 300h12v78h-12zM520 312h12v72h-12zM600 304h10v76h-10z"/></g>
+  <g fill="#3f6b57"><circle cx="430" cy="284" r="42"/><circle cx="526" cy="298" r="36"/><circle cx="606" cy="288" r="38"/></g>
+  <g fill="#ea8a3c"><circle cx="412" cy="272" r="7"/><circle cx="440" cy="262" r="7"/><circle cx="450" cy="292" r="7"/><circle cx="422" cy="304" r="7"/><circle cx="512" cy="288" r="7"/><circle cx="540" cy="284" r="7"/><circle cx="528" cy="314" r="7"/><circle cx="596" cy="274" r="7"/><circle cx="616" cy="298" r="7"/></g>
+  <path d="M244 206C252 194 248 182 268 168s30-34 56-46" stroke="#fbf5e6" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M352 48l46 44-62 46-26-52z" fill="#c9553f"/>
+  <path d="M352 48l-16 90-26-52z" fill="#dd7a58"/>
+  <path d="M352 48l-16 90M310 86l88 6" stroke="#fbf5e6" stroke-width="3"/>
+  <path d="M112 420l6-74h52l8 74h-24l-8-44-10 44z" fill="#2f4858"/>
+  <path d="M110 268c0-22 14-34 34-34s34 12 34 34v88h-68z" fill="#5a7f9a"/>
+  <path d="M168 262l34-22" stroke="#5a7f9a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M120 262l-20 52" stroke="#4d7089" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="98" cy="322" r="10" fill="#e6b893"/>
+  <circle cx="208" cy="236" r="10" fill="#e6b893"/>
+  <path d="M212 228l8-10M217 233l11-6M218 239h12" stroke="#e6b893" stroke-width="5" stroke-linecap="round"/>
+  <rect x="136" y="218" width="16" height="22" fill="#e6b893"/>
+  <circle cx="146" cy="198" r="28" fill="#e6b893"/>
+  <path d="M116 206c-6-32 10-42 32-40 16 1 26 10 26 22-14 2-26-2-34-8 0 12-4 22-8 40-8 0-14-6-16-14z" fill="#4a3529"/>
+</svg>

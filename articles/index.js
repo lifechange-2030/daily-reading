@@ -1,6 +1,19 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261230-lembke-surrender",
+    date: "2026-12-30",
+    size: { ko: 15253, en: 5793, de: 5252 },
+    video: "IxI3B_XdulQ",
+    published: "2026-12-28",
+    field: { ko: "심리", en: "Psychology", de: "Psychologie" },
+    title: {
+      ko: "당신 안에는 죽음 직전에 켜지는 숨은 스위치가 있다! | 애나 렘키 박사",
+      en: "There’s a Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke",
+      de: "In dir gibt es einen verborgenen Schalter, der kurz vor dem Tod anspringt! | Dr. Anna Lembke"
+    }
+  },
+  {
     id: "20261230-piece-of-string",
     date: "2026-12-30",
     size: { ko: 6289, en: 2553, de: 2337 },
