@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261230-piece-of-string",
+    date: "2026-12-30",
+    size: { ko: 6289, en: 2553, de: 2337 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "끈 한 토막을 주운 노인",
+      en: "The Old Man Who Picked Up a Piece of String",
+      de: "Der alte Mann, der ein Stück Schnur aufhob"
+    }
+  },
+  {
     id: "20261229-mandarins",
     date: "2026-12-29",
     size: { ko: 6342, en: 2625, de: 2410 },

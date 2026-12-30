@@ -1,0 +1,24 @@
+<!-- 끈 표지: 장날 길에서 허리를 굽혀 끈을 줍는 노인과 문간에서 지켜보는 이웃 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#cfd8d6"/>
+  <path d="M0 220q80-40 170-14t240-18 230 10v160H0z" fill="#9fae8c"/>
+  <path d="M60 250v-62l44-34 44 34v62zM190 256v-48l36-28 36 28v48z" fill="#b98f6d"/>
+  <path d="M50 192l54-42 54 42zM182 212l44-34 44 34z" fill="#7a4c3a"/>
+  <rect y="250" width="640" height="210" fill="#b89c78"/>
+  <path d="M0 330q160-26 320 0t320-6v136H0z" fill="#a88a66"/>
+  <path d="M410 60h230v262H410z" fill="#e4d6bb"/>
+  <path d="M390 66L450 14h190v52z" fill="#7a4c3a"/>
+  <path d="M410 66h12v256h-12zM410 140h230v10H410zM600 66h12v256h-12z" fill="#8a5f45"/>
+  <rect x="462" y="168" width="96" height="154" fill="#3b2f2a"/>
+  <path d="M480 322v-66q0-28 30-28t30 28v66z" fill="#5b4a6b"/>
+  <circle cx="510" cy="206" r="21" fill="#e0a98a"/>
+  <path d="M486 200q2-26 24-26t24 26z" fill="#2d2523"/>
+  <path d="M484 262l24 18 28-18" fill="none" stroke="#4a3b59" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M258 392v-66M294 392v-66" stroke="#4a4038" stroke-width="20" stroke-linecap="round"/>
+  <path d="M314 350h-76q-4-34-28-44l-58 6q-16-30 6-48 60-22 112-2 46 22 44 88z" fill="#4f7396"/>
+  <circle cx="130" cy="290" r="25" fill="#e0a98a"/>
+  <path d="M104 284q-2-34 30-34 28 2 26 30-26-8-56 4z" fill="#33312f"/>
+  <path d="M168 306l-10 74" stroke="#456788" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="157" cy="390" r="10" fill="#e0a98a"/>
+  <path d="M157 396q-22 24-46 12t-44 10q-14 12-30 2" fill="none" stroke="#f4ead2" stroke-width="6" stroke-linecap="round"/>
+</svg>
