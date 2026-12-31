@@ -1,0 +1,24 @@
+<!-- 고향 표지: 보름달 아래 바닷가 수박밭, 은목걸이를 하고 작살을 든 소년과 그 앞을 지나는 길 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#1f3b63"/>
+  <circle cx="452" cy="116" r="104" fill="#f3c44e" opacity=".14"/>
+  <circle cx="452" cy="116" r="62" fill="#f3c44e"/>
+  <path d="M0 236h640v60H0z" fill="#2f5d86"/>
+  <path d="M404 252h96M418 266h68M432 280h40" stroke="#f3c44e" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M0 290q160-26 330-6t310-8v184H0z" fill="#6f9a6a"/>
+  <path d="M0 356q180-26 350-4t290-10v118H0z" fill="#5b8757"/>
+  <path d="M386 460q-6-54 60-88t28-88l12-1q26 58-20 98t-20 79z" fill="#e3d3a6"/>
+  <g fill="#2f6b43">
+    <ellipse cx="74" cy="342" rx="36" ry="25"/><ellipse cx="146" cy="414" rx="46" ry="31"/><ellipse cx="318" cy="410" rx="40" ry="27"/><ellipse cx="560" cy="336" rx="34" ry="23"/><ellipse cx="566" cy="420" rx="46" ry="31"/><ellipse cx="350" cy="322" rx="26" ry="17"/>
+  </g>
+  <path d="M60 320q-10 22 0 44M88 320q10 22 0 44M130 386q-12 28 0 56M164 386q12 28 0 56M304 386q-10 24 0 48M332 386q10 24 0 48M548 316q-8 20 0 40M574 316q8 20 0 40M550 392q-12 28 0 56M584 392q12 28 0 56" fill="none" stroke="#8fc08a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M216 318l-20 62M240 318l22 60" stroke="#2b3350" stroke-width="19" stroke-linecap="round"/>
+  <path d="M202 238q26-14 52 0l6 88h-64z" fill="#b5483c"/>
+  <circle cx="228" cy="196" r="32" fill="#d99a78"/>
+  <path d="M194 190q2-36 34-36t34 36q-34-14-68 0z" fill="#23232b"/>
+  <path d="M208 232q20 20 40 0" fill="none" stroke="#e8edf2" stroke-width="7" stroke-linecap="round"/>
+  <path d="M150 298l200-62" stroke="#c9d2da" stroke-width="7" stroke-linecap="round"/>
+  <path d="M350 236l30-22M350 236l36-11M350 236l34 4" stroke="#c9d2da" stroke-width="5" stroke-linecap="round"/>
+  <path d="M208 252l-18 32M248 252l40 4" stroke="#b5483c" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="188" cy="286" r="9" fill="#d99a78"/><circle cx="292" cy="255" r="9" fill="#d99a78"/>
+</svg>

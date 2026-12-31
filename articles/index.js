@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20270101-my-old-home",
+    date: "2027-01-01",
+    size: { ko: 7296, en: 3095, de: 2856 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "달빛 아래 수박밭을 지키던 소년",
+      en: "The Boy Who Guarded the Watermelons by Moonlight",
+      de: "Der Junge, der im Mondlicht Melonen bewachte"
+    }
+  },
+  {
     id: "20261231-little-match-girl",
     date: "2026-12-31",
     size: { ko: 5798, en: 2315, de: 2151 },
