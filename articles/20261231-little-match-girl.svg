@@ -1,0 +1,28 @@
+<!-- 성냥팔이 소녀 표지: 눈 내리는 밤, 두 집 사이 구석에 앉아 성냥불을 켠 아이 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#26364f"/>
+  <path d="M300 60h340v340H300z" fill="#4b5a75"/>
+  <path d="M288 66L330 14h310v52z" fill="#dfe7ef"/>
+  <path d="M0 40h300v350H0z" fill="#5f6f8c"/>
+  <path d="M0 46V0h286l28 46z" fill="#eef3f7"/>
+  <path d="M52 110h84v104H52zM176 110h84v104h-84zM500 116h84v96h-84z" fill="#f6c667"/>
+  <path d="M94 110v104M52 162h84M218 110v104M176 162h84M542 116v96M500 164h84" stroke="#3a4866" stroke-width="7"/>
+  <path d="M0 384q150-18 300 4 170-44 340-22v94H0z" fill="#eef3f7"/>
+  <path d="M0 424q180-20 340 2t300-10v44H0z" fill="#d5dfe9"/>
+  <circle cx="428" cy="262" r="112" fill="#f6c667" opacity=".22"/>
+  <circle cx="428" cy="262" r="66" fill="#f9d98c" opacity=".4"/>
+  <path d="M316 388q-6-92 40-104 50 6 62 60l22 44z" fill="#8a5a55"/>
+  <path d="M344 388q0-44 26-56 34 14 44 56z" fill="#d9cdb8"/>
+  <path d="M328 252q0-38 34-38t34 38q4 30-6 48h-54q-12-20-8-48z" fill="#e0b45c"/>
+  <circle cx="366" cy="256" r="25" fill="#f0c3a4"/>
+  <path d="M340 250q4-28 28-26 22 2 24 24-28-10-52 2z" fill="#e0b45c"/>
+  <path d="M374 318l48-20" stroke="#8a5a55" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="427" cy="296" r="9" fill="#f0c3a4"/>
+  <path d="M428 292v-22" stroke="#b98f5a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M428 236q17 22 0 38-17-16 0-38z" fill="#fff3c4"/>
+  <path d="M420 384h26M428 392h26" stroke="#e59a8c" stroke-width="13" stroke-linecap="round"/>
+  <path d="M490 398l40-10M496 404l40-4M488 392l34-14" stroke="#b98f5a" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#fff">
+    <circle cx="30" cy="90" r="4"/><circle cx="156" cy="74" r="5"/><circle cx="282" cy="150" r="4"/><circle cx="156" cy="260" r="5"/><circle cx="60" cy="300" r="4"/><circle cx="236" cy="320" r="5"/><circle cx="320" cy="110" r="4"/><circle cx="440" cy="100" r="5"/><circle cx="610" cy="96" r="4"/><circle cx="470" cy="180" r="4"/><circle cx="560" cy="270" r="5"/><circle cx="614" cy="330" r="4"/><circle cx="110" cy="350" r="4"/>
+  </g>
+</svg>

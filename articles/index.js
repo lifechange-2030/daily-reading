@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20261231-little-match-girl",
+    date: "2026-12-31",
+    size: { ko: 5798, en: 2315, de: 2151 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "한 해의 마지막 밤에 켠 성냥",
+      en: "The Matches Lit on the Last Night of the Year",
+      de: "Die Streichhölzer in der letzten Nacht des Jahres"
+    }
+  },
+  {
     id: "20261230-lembke-surrender",
     date: "2026-12-30",
     size: { ko: 15253, en: 5793, de: 5252 },
