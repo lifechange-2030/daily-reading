@@ -1,0 +1,21 @@
+<!-- 미스 브릴 표지: 노란 잎이 지는 바닷가 공원, 긴 벤치 한쪽 끝에 모피를 두르고 혼자 앉은 여자의 뒷모습 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="460" fill="#a9cfe3"/>
+  <circle cx="500" cy="84" r="40" fill="#f6dc8b"/>
+  <path d="M40 92q40-26 84 0zM300 66q44-28 92 0z" fill="#f4ead2"/>
+  <path d="M0 214h640v50H0z" fill="#4f8fae"/>
+  <path d="M60 232h70M250 240h90M470 230h80" stroke="#a9cfe3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M0 256h640v204H0z" fill="#b9c48a"/>
+  <path d="M0 372h640v88H0z" fill="#e0d2ab"/>
+  <path d="M92 380V150M574 380V140" stroke="#6b5140" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#e5b445"><circle cx="92" cy="104" r="68"/><circle cx="36" cy="140" r="46"/><circle cx="150" cy="142" r="46"/><circle cx="574" cy="98" r="66"/><circle cx="518" cy="138" r="42"/><circle cx="626" cy="138" r="44"/></g>
+  <g fill="#d1902f"><ellipse cx="236" cy="176" rx="11" ry="6" transform="rotate(28 236 176)"/><ellipse cx="398" cy="200" rx="11" ry="6" transform="rotate(-32 398 200)"/><ellipse cx="312" cy="124" rx="10" ry="5" transform="rotate(50 312 124)"/><ellipse cx="200" cy="424" rx="13" ry="6"/><ellipse cx="452" cy="436" rx="13" ry="6"/><ellipse cx="330" cy="416" rx="12" ry="5"/></g>
+  <path d="M414 330q-4-74 46-78q50 4 46 78z" fill="#5a4a63"/>
+  <circle cx="460" cy="216" r="28" fill="#b9a99b"/>
+  <path d="M424 206q4-36 36-36t36 36z" fill="#3f3447"/>
+  <path d="M420 208h80" stroke="#3f3447" stroke-width="8" stroke-linecap="round"/>
+  <path d="M428 256q32 20 64 0" fill="none" stroke="#a5622f" stroke-width="20" stroke-linecap="round"/>
+  <path d="M490 258q20 18 12 46" fill="none" stroke="#a5622f" stroke-width="15" stroke-linecap="round"/>
+  <path d="M502 300l-1 10" stroke="#f0dfc0" stroke-width="12" stroke-linecap="round"/>
+  <g stroke="#3d6b52" stroke-linecap="round"><path d="M140 296h396M140 322h396M140 348h396" stroke-width="15"/><path d="M168 286v124M508 286v124" stroke-width="11"/></g>
+</svg>

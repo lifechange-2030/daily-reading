@@ -1,6 +1,17 @@
 // 글 목록(최신 글이 위). 홈 화면은 이 파일만 읽고 본문은 열 때 불러온다
 window.ARTICLE_INDEX = [
   {
+    id: "20270102-miss-brill",
+    date: "2027-01-02",
+    size: { ko: 5957, en: 2330, de: 2172 },
+    field: { ko: "문학", en: "Literature", de: "Literatur" },
+    title: {
+      ko: "공원 벤치의 ‘특별한’ 자리",
+      en: "Her “Special” Seat on the Park Bench",
+      de: "Ihr „besonderer“ Platz auf der Parkbank"
+    }
+  },
+  {
     id: "20270101-my-old-home",
     date: "2027-01-01",
     size: { ko: 7296, en: 3095, de: 2856 },
